@@ -1,0 +1,10 @@
+{
+  "aroma": "suess",
+  "effekte": [
+    {
+      "effekt": "farm_and_charm:satiation",
+      "hoechststufe": 2,
+      "dauer": 1.0
+    }
+  ]
+}

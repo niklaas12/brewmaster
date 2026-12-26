@@ -1,0 +1,18 @@
+{
+  "gegenstaende": [
+    "veggiesdelight:sweet_potato",
+    "#c:crops/sweet_potato"
+  ],
+  "profil": {
+    "gruppe": "gemuese",
+    "aromen": {
+      "suess": 0.7,
+      "malzig": 0.2
+    },
+    "ebc": 8,
+    "fluechtig": 0.5,
+    "zucker": 0.15,
+    "staerke": 0.6,
+    "belastung": 0.5
+  }
+}

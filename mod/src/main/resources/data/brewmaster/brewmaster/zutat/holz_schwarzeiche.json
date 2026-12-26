@@ -1,0 +1,14 @@
+{
+  "gegenstaende": [
+    "#minecraft:dark_oak_logs"
+  ],
+  "profil": {
+    "gruppe": "holz",
+    "aromen": {
+      "roestig": 0.6,
+      "malzig": 0.5
+    },
+    "ebc": 3,
+    "fluechtig": 0
+  }
+}

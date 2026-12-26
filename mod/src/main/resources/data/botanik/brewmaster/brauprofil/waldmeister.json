@@ -1,0 +1,9 @@
+{
+  "gruppe": "kraut",
+  "aromen": {
+    "blumig": 1.2,
+    "suess": 0.5
+  },
+  "ebc": 3,
+  "fluechtig": 0.8
+}

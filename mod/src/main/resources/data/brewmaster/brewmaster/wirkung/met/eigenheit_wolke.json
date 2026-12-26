@@ -1,0 +1,16 @@
+{
+  "art": "met",
+  "eigenheit": "wolke",
+  "effekte": [
+    {
+      "effekt": "minecraft:slow_falling",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    },
+    {
+      "effekt": "minecraft:weakness",
+      "hoechststufe": 0,
+      "dauer": 0.4
+    }
+  ]
+}

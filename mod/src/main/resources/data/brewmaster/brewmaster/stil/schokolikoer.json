@@ -1,0 +1,15 @@
+{
+  "prioritaet": 16,
+  "werte": {
+    "rest": [
+      8,
+      100
+    ]
+  },
+  "quellen": [
+    "brewmaster:zutat/kakao"
+  ],
+  "arten": [
+    "schnaps"
+  ]
+}

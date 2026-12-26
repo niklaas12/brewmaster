@@ -1,0 +1,17 @@
+{
+  "prioritaet": 9,
+  "werte": {
+    "alkohol": [
+      6.5,
+      30
+    ]
+  },
+  "hefen": [
+    "brewmaster:weizenhefe"
+  ],
+  "quellen": [
+    "botanik:sorte/weizen",
+    "botanik:sorte/dinkel",
+    "botanik:sorte/hartweizen"
+  ]
+}

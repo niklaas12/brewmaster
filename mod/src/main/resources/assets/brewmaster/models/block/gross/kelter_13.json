@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "brewmaster:block/gross_dauben",
+  "eisen": "minecraft:block/anvil"
+ },
+ "elements": [
+  {
+   "from": [
+    6.5,
+    0,
+    6.5
+   ],
+   "to": [
+    9.5,
+    16,
+    9.5
+   ],
+   "faces": {
+    "east": {
+     "texture": "#eisen"
+    },
+    "south": {
+     "texture": "#eisen"
+    },
+    "north": {
+     "texture": "#eisen"
+    },
+    "west": {
+     "texture": "#eisen"
+    }
+   }
+  }
+ ]
+}

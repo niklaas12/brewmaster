@@ -1,0 +1,15 @@
+{
+  "gegenstaende": [
+    "minecraft:sugar_cane"
+  ],
+  "profil": {
+    "gruppe": "suess",
+    "aromen": {
+      "suess": 0.4,
+      "fruchtig": 0.2
+    },
+    "ebc": 3,
+    "fluechtig": 0.2,
+    "zucker": 0.4
+  }
+}

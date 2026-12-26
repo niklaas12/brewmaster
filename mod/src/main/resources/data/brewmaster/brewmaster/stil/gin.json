@@ -1,0 +1,15 @@
+{
+  "prioritaet": 12,
+  "leit": [
+    "wuerzig",
+    "blumig",
+    "fruchtig",
+    "sauer"
+  ],
+  "quellen": [
+    "botanik:sorte/wacholder"
+  ],
+  "arten": [
+    "schnaps"
+  ]
+}

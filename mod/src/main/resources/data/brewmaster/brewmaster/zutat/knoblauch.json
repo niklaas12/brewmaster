@@ -1,0 +1,17 @@
+{
+  "gegenstaende": [
+    "veggiesdelight:garlic",
+    "veggiesdelight:garlic_clove",
+    "minecolonies:garlic",
+    "#c:crops/garlic"
+  ],
+  "profil": {
+    "gruppe": "gemuese",
+    "aromen": {
+      "wuerzig": 1.4
+    },
+    "ebc": 3,
+    "fluechtig": 0.5,
+    "belastung": 5
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "prioritaet": 9,
+  "werte": {
+    "klar": [
+      100,
+      100
+    ],
+    "tage": [
+      8,
+      100
+    ]
+  },
+  "arten": [
+    "wein"
+  ],
+  "perlt": true
+}

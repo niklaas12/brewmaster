@@ -1,0 +1,77 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "lack": "minecraft:block/red_terracotta",
+  "particle": "minecraft:block/red_terracotta"
+ },
+ "elements": [
+  {
+   "from": [
+    7.6,
+    7.2,
+    0
+   ],
+   "to": [
+    8.4,
+    11.2,
+    0.3
+   ],
+   "faces": {
+    "north": {
+     "texture": "#lack",
+     "uv": [
+      0,
+      0,
+      0.8000000000000007,
+      3.999999999999999
+     ]
+    },
+    "east": {
+     "texture": "#lack",
+     "uv": [
+      0,
+      0,
+      0.3,
+      3.999999999999999
+     ]
+    },
+    "south": {
+     "texture": "#lack",
+     "uv": [
+      0,
+      0,
+      0.8000000000000007,
+      3.999999999999999
+     ]
+    },
+    "west": {
+     "texture": "#lack",
+     "uv": [
+      0,
+      0,
+      0.3,
+      3.999999999999999
+     ]
+    },
+    "up": {
+     "texture": "#lack",
+     "uv": [
+      0,
+      0,
+      0.8000000000000007,
+      0.3
+     ]
+    },
+    "down": {
+     "texture": "#lack",
+     "uv": [
+      0,
+      0,
+      0.8000000000000007,
+      0.3
+     ]
+    }
+   }
+  }
+ ]
+}

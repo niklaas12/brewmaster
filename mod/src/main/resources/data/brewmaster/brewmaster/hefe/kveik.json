@@ -1,0 +1,19 @@
+{
+  "min_temperatur": 30,
+  "max_temperatur": 40,
+  "vergaerung": 0.8,
+  "alkoholgrenze": 11.0,
+  "tage": 0.4,
+  "reifung": 0.8,
+  "aromen": {
+    "fruchtig": 3.4,
+    "sauer": 0.3
+  },
+  "farbe": 15239752,
+  "fund": {
+    "min_temperatur": 27,
+    "max_temperatur": 60,
+    "gewicht": 20,
+    "naehe": []
+  }
+}

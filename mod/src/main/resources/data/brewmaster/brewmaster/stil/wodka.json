@@ -1,0 +1,20 @@
+{
+  "prioritaet": 5,
+  "werte": {
+    "durchgaenge": [
+      3,
+      3
+    ]
+  },
+  "ohne": [
+    "gruppe/holz",
+    "gruppe/kraut",
+    "gruppe/hopfen"
+  ],
+  "arten": [
+    "schnaps"
+  ],
+  "basis": [
+    "bier"
+  ]
+}

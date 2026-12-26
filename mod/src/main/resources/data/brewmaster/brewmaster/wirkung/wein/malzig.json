@@ -1,0 +1,11 @@
+{
+  "art": "wein",
+  "aroma": "malzig",
+  "effekte": [
+    {
+      "effekt": "farm_and_charm:sustenance",
+      "hoechststufe": 2,
+      "dauer": 1.0
+    }
+  ]
+}

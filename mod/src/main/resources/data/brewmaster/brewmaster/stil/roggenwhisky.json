@@ -1,0 +1,15 @@
+{
+  "prioritaet": 9,
+  "quellen": [
+    "gruppe/holz"
+  ],
+  "haupt": [
+    "botanik:sorte/roggen"
+  ],
+  "arten": [
+    "schnaps"
+  ],
+  "basis": [
+    "bier"
+  ]
+}

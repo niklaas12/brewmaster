@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "minecraft:cocoa_beans"
+  ],
+  "profil": {
+    "gruppe": "nuss",
+    "aromen": {
+      "roestig": 0.9,
+      "bitter": 0.4,
+      "suess": 0.4
+    },
+    "ebc": 60,
+    "fluechtig": 0.15,
+    "bitterkraft": 1.5
+  }
+}

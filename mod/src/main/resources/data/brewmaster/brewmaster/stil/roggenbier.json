@@ -1,0 +1,12 @@
+{
+  "prioritaet": 9,
+  "werte": {
+    "wuerzig": [
+      20,
+      100
+    ]
+  },
+  "quellen": [
+    "botanik:sorte/roggen"
+  ]
+}

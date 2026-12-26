@@ -1,0 +1,15 @@
+{
+  "gegenstaende": [
+    "moresnifferflowers:sour_spice"
+  ],
+  "profil": {
+    "gruppe": "frucht",
+    "aromen": {
+      "sauer": 1.8,
+      "fruchtig": 0.4
+    },
+    "ebc": 3,
+    "fluechtig": 0.4,
+    "belastung": 1
+  }
+}

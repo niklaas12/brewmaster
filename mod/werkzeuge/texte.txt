@@ -1,0 +1,549 @@
+// Feste Texte des Mods: schluessel | deutsch | englisch. Namen von Zutaten, Hefen und Stilen stehen in daten.py.
+itemGroup.brewmaster | Braumeister | Brewmaster
+block.brewmaster.malztenne | Malztenne | Malting Floor
+block.brewmaster.darre | Darre | Malt Kiln
+block.brewmaster.maischbottich | Maischbottich | Mash Tun
+block.brewmaster.sudkessel | Sudkessel | Brew Kettle
+block.brewmaster.gaerbottich | Gärbottich | Fermenter
+block.brewmaster.reifefass | Reifefass | Conditioning Cask
+block.brewmaster.kelter | Kelter | Wine Press
+block.brewmaster.ruettelpult | Rüttelpult | Riddling Rack
+block.brewmaster.brennblase | Brennblase | Pot Still
+block.brewmaster.fangglas | Fangglas | Yeast Trap
+block.brewmaster.bier | Bier | Beer
+block.brewmaster.flasche | Weinflasche | Bottle of Wine
+block.brewmaster.schnaps | Schnaps | Spirit
+block.brewmaster.kesselblech | Kesselblech | Vessel Plate
+block.brewmaster.gross_maischbottich | Großer Maischbottich | Large Mash Tun
+block.brewmaster.gross_sudkessel | Großer Sudkessel | Large Brew Kettle
+block.brewmaster.gross_gaerbottich | Großer Gärbottich | Large Fermenter
+block.brewmaster.gross_reifefass | Großes Reifefass | Large Conditioning Cask
+block.brewmaster.gross_kelter | Große Kelter | Large Wine Press
+block.brewmaster.gross_brennblase | Große Brennblase | Large Pot Still
+block.brewmaster.rohr | Rohr | Pipe
+block.brewmaster.ventil | Ventil | Valve
+block.brewmaster.pumpe | Pumpe | Pump
+block.brewmaster.welle | Welle | Drive Shaft
+block.brewmaster.getriebe | Getriebe | Gearbox
+block.brewmaster.wasserrad | Wasserrad | Water Wheel
+block.brewmaster.stirlingmotor | Stirlingmotor | Stirling Engine
+item.brewmaster.bier | Bier | Beer
+item.brewmaster.gruenmalz | Grünmalz | Green Malt
+item.brewmaster.gruenmalz.von | Grünmalz (%s) | Green Malt (%s)
+item.brewmaster.malz | Malz | Malt
+item.brewmaster.malz.von | Malz (%s) | Malt (%s)
+item.brewmaster.roestgut | Röstgut | Roasted Goods
+item.brewmaster.roestgut.von | %s, geröstet | Roasted %s
+item.brewmaster.hefe | Hefe | Yeast
+item.brewmaster.sudkanne | Sudkanne | Brew Can
+item.brewmaster.sudkanne.voll | Sudkanne (%s) | Brew Can (%s)
+item.brewmaster.kuehlaufsatz | Kühlaufsatz | Cooling Jacket
+item.brewmaster.heizaufsatz | Heizaufsatz | Heating Jacket
+item.brewmaster.flasche | Weinflasche | Bottle of Wine
+item.brewmaster.schnaps | Schnaps | Spirit
+item.brewmaster.schnapsflasche | Leere Schnapsflasche | Empty Spirit Bottle
+item.brewmaster.rezeptkarte | Rezeptkarte | Recipe Card
+item.brewmaster.rezeptkarte.von | Rezept: %s | Recipe: %s
+item.brewmaster.braubuch | Braubuch | Brewing Journal
+ware.brewmaster.einschlag | %s mit %s-Einschlag | %s with a Touch of %s
+sud.brewmaster.phase.0 | Würze | Wort
+sud.brewmaster.phase.1 | Gekochte Würze | Boiled Wort
+sud.brewmaster.phase.2 | Jungbier | Young Beer
+sud.brewmaster.most.0 | Most | Must
+sud.brewmaster.most.1 | Gekochter Most | Boiled Must
+sud.brewmaster.most.2 | Jungwein | Young Wine
+sud.brewmaster.met.0 | Honigwasser | Honey Water
+sud.brewmaster.met.1 | Gekochtes Honigwasser | Boiled Honey Water
+sud.brewmaster.met.2 | Jungmet | Young Mead
+sud.brewmaster.schnaps | Schnaps | Spirit
+effect.brewmaster.sprunghaft | Sprunghaft | Skittish
+effect.brewmaster.feuerzunge | Feuerzunge | Fire Tongue
+effect.brewmaster.bienenfreund | Bienenfreund | Friend of the Bees
+effect.brewmaster.bienenfreund.description | Bienen bleiben friedlich, und um dich herum wachsen Pflanzen etwas schneller. | Bees stay peaceful, and crops around you grow a little faster.
+effect.brewmaster.magenputzer | Magenputzer | Digestif
+effect.brewmaster.magenputzer.description | Gift verfliegt nach spätestens einer Sekunde. | Poison wears off within a second.
+aroma.brewmaster.malzig | malzig | malty
+aroma.brewmaster.suess | süß | sweet
+aroma.brewmaster.bitter | bitter | bitter
+aroma.brewmaster.roestig | röstig | roasty
+aroma.brewmaster.rauchig | rauchig | smoky
+aroma.brewmaster.fruchtig | fruchtig | fruity
+aroma.brewmaster.blumig | blumig | floral
+aroma.brewmaster.wuerzig | würzig | spicy
+aroma.brewmaster.sauer | sauer | sour
+name.brewmaster.aroma.malzig | Malziges | Malty
+name.brewmaster.aroma.suess | Süßes | Sweet
+name.brewmaster.aroma.bitter | Bitteres | Bitter
+name.brewmaster.aroma.roestig | Röstiges | Roasty
+name.brewmaster.aroma.rauchig | Rauchiges | Smoky
+name.brewmaster.aroma.fruchtig | Fruchtiges | Fruity
+name.brewmaster.aroma.blumig | Blumiges | Floral
+name.brewmaster.aroma.wuerzig | Würziges | Spicy
+name.brewmaster.aroma.sauer | Saures | Sour
+name.brewmaster.farbe.hell | helles | Pale
+name.brewmaster.farbe.bernstein | bernsteinfarbenes | Amber
+name.brewmaster.farbe.dunkel | dunkles | Dark
+name.brewmaster.farbe.schwarz | schwarzes | Black
+name.brewmaster.bier | %s %s Bier | %s %s Beer
+name.brewmaster.bier.mit | %s %s Bier mit %s | %s %s Beer with %s
+name.brewmaster.maennlich.malzig | Malziger | Malty
+name.brewmaster.maennlich.suess | Süßer | Sweet
+name.brewmaster.maennlich.bitter | Herber | Bitter
+name.brewmaster.maennlich.roestig | Röstiger | Roasty
+name.brewmaster.maennlich.rauchig | Rauchiger | Smoky
+name.brewmaster.maennlich.fruchtig | Fruchtiger | Fruity
+name.brewmaster.maennlich.blumig | Blumiger | Floral
+name.brewmaster.maennlich.wuerzig | Würziger | Spicy
+name.brewmaster.maennlich.sauer | Saurer | Sour
+name.brewmaster.wein.rot | %s Rotwein | %s Red Wine
+name.brewmaster.wein.rot.mit | %s Rotwein mit %s | %s Red Wine with %s
+name.brewmaster.wein.rose | %s Rosé | %s Rosé
+name.brewmaster.wein.rose.mit | %s Rosé mit %s | %s Rosé with %s
+name.brewmaster.wein.weiss | %s Weißwein | %s White Wine
+name.brewmaster.wein.weiss.mit | %s Weißwein mit %s | %s White Wine with %s
+name.brewmaster.obstwein | %s Obstwein | %s Fruit Wine
+name.brewmaster.obstwein.mit | %s Obstwein mit %s | %s Fruit Wine with %s
+name.brewmaster.met | %s Met | %s Mead
+name.brewmaster.met.mit | %s Met mit %s | %s Mead with %s
+name.brewmaster.schnaps.bier | %s Kornbrand | %s Grain Spirit
+name.brewmaster.schnaps.bier.mit | %s Kornbrand mit %s | %s Grain Spirit with %s
+name.brewmaster.schnaps.wein | %s Traubenbrand | %s Grape Spirit
+name.brewmaster.schnaps.wein.mit | %s Traubenbrand mit %s | %s Grape Spirit with %s
+name.brewmaster.schnaps.obstwein | %s Obstbrand | %s Fruit Brandy
+name.brewmaster.schnaps.obstwein.mit | %s Obstbrand mit %s | %s Fruit Brandy with %s
+name.brewmaster.schnaps.met | %s Honigbrand | %s Honey Spirit
+name.brewmaster.schnaps.met.mit | %s Honigbrand mit %s | %s Honey Spirit with %s
+art.brewmaster.bier | Bier | Beer
+art.brewmaster.wein | Wein | Wine
+art.brewmaster.obstwein | Obstwein | Fruit wine
+art.brewmaster.met | Met | Mead
+art.brewmaster.schnaps | Schnaps | Spirit
+art.brewmaster.sekt | Sekt | Sparkling
+weinfarbe.brewmaster.rot | rot | red
+weinfarbe.brewmaster.rose | rosé | rosé
+weinfarbe.brewmaster.weiss | weiß | white
+weinfarbe.brewmaster.golden | hell | pale
+schnapsfarbe.brewmaster.klar | klar | clear
+schnapsfarbe.brewmaster.gold | golden | golden
+schnapsfarbe.brewmaster.bernstein | bernstein | amber
+schnapsfarbe.brewmaster.rot | rot | red
+suesse.brewmaster.trocken | trocken | dry
+suesse.brewmaster.halbtrocken | halbtrocken | off-dry
+suesse.brewmaster.lieblich | lieblich | medium sweet
+suesse.brewmaster.suess | süß | sweet
+jahreszeit.brewmaster.fruehling | Frühling | spring
+jahreszeit.brewmaster.sommer | Sommer | summer
+jahreszeit.brewmaster.herbst | Herbst | autumn
+jahreszeit.brewmaster.winter | Winter | winter
+jahreszeit.brewmaster.immer | ganzjährig | all year
+tooltip.brewmaster.ertrag | Ertrag | Yield
+tooltip.brewmaster.wuchs | Wuchs | Growth
+tooltip.brewmaster.aroma | Aroma | Aroma
+tooltip.brewmaster.staerke | Stärke | Strength
+tooltip.brewmaster.klima | Wächst gut: %s, %s bis %s °C | Grows well: %s, %s to %s °C
+tooltip.brewmaster.einschlag | Einschlag: %s | Touch of: %s
+tooltip.brewmaster.klasse.1 | Einfache Ware | Plain grade
+tooltip.brewmaster.klasse.2 | Gute Ware | Good grade
+tooltip.brewmaster.klasse.3 | Beste Ware | Finest grade
+tooltip.brewmaster.keim | %s Min. gekeimt | Germinated for %s min
+tooltip.brewmaster.roestung | %s Min. bei %s °C | %s min at %s °C
+tooltip.brewmaster.roestung.rauch | %s Min. bei %s °C über Holzfeuer | %s min at %s °C over a wood fire
+tooltip.brewmaster.enzym | Enzymkraft %s %% | Enzyme power %s %%
+tooltip.brewmaster.feucht | Noch feucht: länger oder heißer darren | Still damp: kiln longer or hotter
+tooltip.brewmaster.verbrannt | Verbrannt: bitter und rauchig | Burnt: bitter and smoky
+tooltip.brewmaster.farbe | %s Farbe %s EBC | %s Colour %s EBC
+tooltip.brewmaster.extrakt | Stammwürze %s °P | Original extract %s °P
+tooltip.brewmaster.bitter | Bittere %s IBU | Bitterness %s IBU
+tooltip.brewmaster.alkohol | %s %% Alkohol | %s %% ABV
+tooltip.brewmaster.werte | %s %% Alkohol, %s IBU | %s %% ABV, %s IBU
+tooltip.brewmaster.weinwerte | %s %% Alkohol, %s | %s %% ABV, %s
+tooltip.brewmaster.schnapswerte | %s %% Alkohol, %s× gebrannt | %s %% ABV, distilled %s×
+tooltip.brewmaster.kater | Vorlauf nicht abgetrennt: Davon wird dir übel | Foreshots left in: This will make you queasy
+tooltip.brewmaster.weinfarbe | %s Farbe %s | %s Colour %s
+tooltip.brewmaster.gerbstoff | Gerbstoff %s | Tannin %s
+tooltip.brewmaster.jahrgang | Jahrgang %s | Vintage %s
+tooltip.brewmaster.perlage | Perlage %s bar, %s Tage auf der Hefe | %s bar of fizz, %s days on the yeast
+tooltip.brewmaster.trueb | Hefetrüb | Cloudy with yeast
+tooltip.brewmaster.grundwein | Aus: %s | From: %s
+tooltip.brewmaster.guete | Güte %s von 100 | Quality %s of 100
+tooltip.brewmaster.gebraut | Gebraut von %s, Tag %s, %s Tage gereift | Brewed by %s, day %s, aged %s days
+tooltip.brewmaster.braumeister | Von %s | By %s
+tooltip.brewmaster.portionen | Reicht für %s Krüge oder Flaschen | Enough for %s mugs or bottles
+tooltip.brewmaster.sudkanne | Trägt einen Sud von Gerät zu Gerät | Carries a brew from vessel to vessel
+tooltip.brewmaster.rezeptkarte | Leer. Am gefüllten Reifefass beschreiben | Blank. Write it at a filled conditioning cask
+tooltip.brewmaster.gefuellt | Gefüllt | Filled
+tooltip.brewmaster.generation | %s. Generation | Generation %s
+tooltip.brewmaster.hefe.fenster | Fühlt sich wohl bei %s bis %s °C | Happy at %s to %s °C
+tooltip.brewmaster.hefe.grenze | Schafft bis %s %% Alkohol | Tolerates up to %s %% ABV
+tooltip.brewmaster.hefe.aromen | Schmeckt %s | Tastes %s
+tooltip.brewmaster.geraet.malztenne | Lässt Getreide keimen | Germinates grain
+tooltip.brewmaster.geraet.darre | Darrt Malz und röstet Zutaten, x Minuten bei y Grad | Kilns malt and roasts ingredients, x minutes at y degrees
+tooltip.brewmaster.geraet.maischbottich | Macht aus Schüttung und Wasser Würze. Braucht Hitze darunter | Turns grist and water into wort. Needs heat below
+tooltip.brewmaster.geraet.sudkessel | Kocht Würze mit Hopfen und Zutaten. Braucht Hitze darunter | Boils wort with hops and extras. Needs heat below
+tooltip.brewmaster.geraet.gaerbottich | Vergärt Würze oder Most mit Hefe | Ferments wort or must with yeast
+tooltip.brewmaster.geraet.reifefass | Lässt Bier und Wein reifen und schenkt sie aus | Ages beer and wine and serves them
+tooltip.brewmaster.lese.spaetlese | Spätlese: süßer und milder | Late harvest: sweeter and milder
+tooltip.brewmaster.lese.eiswein | Gefroren gelesen: sehr süß | Picked frozen: very sweet
+tooltip.brewmaster.geraet.kelter | Presst Trauben und Obst zu Most. Braucht weder Wasser noch Hitze | Presses grapes and fruit into must. Needs neither water nor heat
+tooltip.brewmaster.geraet.ruettelpult | Macht aus 12 Flaschen Wein, Obstwein oder Met Sekt. Braucht Zucker und Hefe. Geduckt mit leerer Hand eine fertige Flasche öffnen | Turns 12 bottles of wine, fruit wine or mead into sparkling wine. Needs sugar and yeast. Sneak with an empty hand to open a finished bottle
+tooltip.brewmaster.geraet.brennblase | Brennt Jungbier, Jungwein oder Jungmet zu Schnaps. Braucht Hitze darunter und Kühlwasser | Distils young beer, wine or mead into spirit. Needs heat below and cooling water
+tooltip.brewmaster.kesselblech | Baue einen vollen Würfel, 3 × 3 × 3, und klicke ihn mit Maischbottich, Kelter, Sudkessel, Gärbottich oder Reifefass an | Build a solid cube, 3 × 3 × 3, and click it with a mash tun, press, brew kettle, fermenter or conditioning cask
+tooltip.brewmaster.rohr | Verbindet Pumpen mit den Stutzen großer Geräte, unten in der Mitte jeder Seite | Connects pumps to the ports of large vessels, at the bottom centre of each side
+tooltip.brewmaster.ventil | Sperrt eine Leitung, von Hand oder durch ein Redstonesignal | Shuts a pipe, by hand or with a redstone signal
+tooltip.brewmaster.pumpe | Pumpt fertigen Sud in Pfeilrichtung von einem großen Gerät ins nächste. Braucht Antrieb. Geduckt mit leerer Hand umdrehen | Pumps finished brew along the arrow from one large vessel to the next. Needs drive power. Sneak with an empty hand to reverse
+tooltip.brewmaster.pumpe.wasser | Mit einer Wasserquelle direkt dahinter füllt sie Wasser nach | With a water source right behind it, it refills water
+tooltip.brewmaster.welle | Gibt die Drehung geradeaus weiter | Passes rotation straight on
+tooltip.brewmaster.getriebe | Gibt die Drehung in alle Richtungen weiter | Passes rotation on in every direction
+tooltip.brewmaster.wasserrad | Dreht sich, wenn Wasser daran vorbeifließt. Braucht 3 × 3 Blöcke Platz | Turns when water flows past. Needs 3 × 3 blocks of space
+tooltip.brewmaster.stirlingmotor | Dreht sich, solange darunter Feuer brennt. Die Welle sitzt vorn | Turns while a fire burns below. The shaft is at the front
+hindernis.brewmaster.kern_gefuellt | Das Gerät ist noch gefüllt, bitte erst leeren | The vessel is still filled, please empty it first
+hindernis.brewmaster.wuerfel | Für den Würfel fehlen noch %s Kesselbleche | The cube still needs %s vessel plates
+hindernis.brewmaster.laeuft | Hier läuft schon etwas | Already running
+hindernis.brewmaster.wasser | Wasser fehlt (Wassereimer) | Needs water (water bucket)
+hindernis.brewmaster.korn | Getreide fehlt | Needs grain
+hindernis.brewmaster.roestgut | Malz oder Röstgut fehlt | Needs malt or something to roast
+hindernis.brewmaster.brennstoff | Zu wenig Brennstoff | Not enough fuel
+hindernis.brewmaster.schuettung | Schüttung fehlt | Needs grist
+hindernis.brewmaster.obst | Trauben oder Obst fehlen | Needs grapes or fruit
+hindernis.brewmaster.flasche | Das gehört in eine leere Weinflasche | This belongs in an empty wine bottle
+hindernis.brewmaster.krug | Bier gehört in einen leeren Bierkrug | Beer belongs in an empty beer mug
+hindernis.brewmaster.schnapsflasche | Schnaps gehört in eine leere Schnapsflasche | Spirit belongs in an empty spirit bottle
+hindernis.brewmaster.vergorenes | Jungbier, Jungwein oder Jungmet fehlt | Needs young beer, wine or mead
+hindernis.brewmaster.gebrannt | Fertig gebrannt, bitte abfüllen | Already distilled, please drain
+hindernis.brewmaster.alkohol | Zu wenig Alkohol zum Brennen | Not enough alcohol to distil
+hindernis.brewmaster.zu_wenig | Mindestens 2 Portionen nötig | Needs at least 2 portions
+hindernis.brewmaster.kuehlwasser | Kühlwasser fehlt (Wassereimer) | Needs cooling water (water bucket)
+hindernis.brewmaster.waerme | Feuer darunter fehlt | Needs fire below
+hindernis.brewmaster.voll | Hier ist noch ein Sud drin | There is still a brew inside
+hindernis.brewmaster.wuerze | Würze fehlt (Sudkanne) | Needs wort (brew can)
+hindernis.brewmaster.gekocht | Fertig gekocht, bitte abfüllen | Already boiled, please drain
+hindernis.brewmaster.vergoren | Fertig vergoren, bitte abfüllen | Already fermented, please drain
+hindernis.brewmaster.jungbier | Jungbier oder Jungwein fehlt (Sudkanne) | Needs young beer or wine (brew can)
+hindernis.brewmaster.zugabe | Nichts eingelegt | Nothing added
+hindernis.brewmaster.zugaben_voll | Mehr als 6 Zugaben fasst das Fass nicht | The cask takes no more than 6 additions
+hindernis.brewmaster.holz_da | Es liegt schon Holz im Fass | There is already wood in the cask
+hindernis.brewmaster.fass_reift | Das Fass reift schon. Geduckt klicken leert es trotzdem | This cask is already maturing. Sneak-click to drain it anyway
+hindernis.brewmaster.gaben_voll | Mehr Zugaben fasst der Kessel nicht | The kettle takes no more additions
+hindernis.brewmaster.falsche_phase | Dieser Sud gehört in ein anderes Gerät | This brew belongs in another vessel
+hindernis.brewmaster.karte_leer | Die Karte ist noch leer | The card is still blank
+hindernis.brewmaster.flaschen | Weinflaschen fehlen | Needs bottles of wine
+hindernis.brewmaster.zucker | Zucker fehlt | Needs sugar
+hindernis.brewmaster.zu_still | Zu wenig Zucker | Too little sugar
+hindernis.brewmaster.hefe | Hefe fehlt | Needs yeast
+hindernis.brewmaster.hefe_schwach | Zu stark für die Hefe | Too strong for the yeast
+hindernis.brewmaster.geruettelt | Heute gerüttelt | Riddled today
+hindernis.brewmaster.klar | Klar gerüttelt | Riddled clear
+hindernis.brewmaster.nicht_zu | Hier ist noch nichts verkorkt | Nothing is corked here yet
+hindernis.brewmaster.pult_voll | Das Pult ist voll | The rack is full
+knopf.brewmaster.waerme | Feuer fehlt | Needs fire
+knopf.brewmaster.wuerze | Würze fehlt | Needs wort
+knopf.brewmaster.gekocht | Fertig | Done
+knopf.brewmaster.vergoren | Fertig vergoren | Fermented
+knopf.brewmaster.jungbier | Fass ist leer | Cask is empty
+knopf.brewmaster.zugaben_voll | Fass ist voll | Cask is full
+knopf.brewmaster.holz_da | Holz ist drin | Has wood
+knopf.brewmaster.vergorenes | Sud fehlt | Needs a brew
+knopf.brewmaster.gebrannt | Fertig | Done
+knopf.brewmaster.alkohol | Zu schwach | Too weak
+knopf.brewmaster.kuehlwasser | Wasser fehlt | Needs water
+knopf.brewmaster.zu_wenig | Zu wenig | Too little
+knopf.brewmaster.hefe_schwach | Zu stark | Too strong
+meldung.brewmaster.gabe | %s× %s bei %s °C zugegeben | Added %s× %s at %s °C
+meldung.brewmaster.geruettelt | Gerüttelt: %s von %s | Riddled: %s of %s
+meldung.brewmaster.gross_gebaut | Fertig: %s | Done: %s
+meldung.brewmaster.ventil.auf | Ventil offen | Valve open
+meldung.brewmaster.ventil.zu | Ventil geschlossen | Valve closed
+meldung.brewmaster.kraft | Kraft %s | Power %s
+meldung.brewmaster.trieb.dreht | Dreht sich | Turning
+meldung.brewmaster.trieb.steht | Steht still, der Antrieb fehlt | Not turning, no drive power
+meldung.brewmaster.rad.platz | Das Rad stößt an: Es braucht 3 × 3 Blöcke Platz | The wheel is blocked: it needs 3 × 3 blocks of space
+meldung.brewmaster.rad.wasser | Hier fließt kein Wasser am Rad vorbei | No water flows past the wheel here
+meldung.brewmaster.pumpe.gedreht | Pumprichtung umgekehrt | Pump direction reversed
+meldung.brewmaster.pumpe.foerdert | Fördert %s Krüge je Sekunde | Pumping %s mugs per second
+meldung.brewmaster.pumpe.kraft | Kein Antrieb: Wasserrad oder Stirlingmotor anschließen | No power: connect a water wheel or a Stirling engine
+meldung.brewmaster.pumpe.gesperrt | Durch ein Redstonesignal angehalten | Stopped by a redstone signal
+meldung.brewmaster.pumpe.ziel | Am Ausgang hängt kein großes Gerät | No large vessel at the outlet
+meldung.brewmaster.pumpe.quelle | Am Eingang hängt weder ein großes Gerät noch Wasser | Neither a large vessel nor water at the inlet
+meldung.brewmaster.pumpe.wartet | Wartet: Nichts ist fertig, oder das Ziel nimmt nichts an | Waiting: nothing is finished, or the target accepts nothing
+meldung.brewmaster.rezept.uebernommen | Einstellungen aus dem Rezept übernommen | Settings taken from the recipe
+meldung.brewmaster.rezept.nichts | Das Rezept stellt an diesem Gerät nichts ein | The recipe has no settings for this vessel
+meldung.brewmaster.rezept.geschrieben | Rezept aufgeschrieben | Recipe written down
+meldung.brewmaster.entdeckt.hefe | Neue Hefe im Braubuch: %s | New yeast in the journal: %s
+meldung.brewmaster.entdeckt.stil | Neuer Stil im Braubuch: %s | New style in the journal: %s
+meldung.brewmaster.fangglas.leer | Mit Würze oder Most aus der Sudkanne füllen | Fill with wort or must from a brew can
+meldung.brewmaster.fangglas.warten | Noch hat sich keine Hefe angesiedelt | No yeast has settled yet
+rezept.brewmaster.ohne_namen | Namenloser Sud | Unnamed brew
+rezept.brewmaster.maische | Maischen: %s °C, %s Min. | Mash: %s °C, %s min
+rezept.brewmaster.kelter | Keltern: %s Min. Standzeit, Druck %s | Press: %s min on the skins, pressure %s
+rezept.brewmaster.kochen | Kochen | Boil
+rezept.brewmaster.bei | , %s °C, %s Min. | , %s °C, %s min
+rezept.brewmaster.gaerung | Gären: %s bei %s °C | Ferment: %s at %s °C
+rezept.brewmaster.brand | Brennen: %s×, Feuer %s, Vorlauf %s %%, Nachlauf %s %% | Distil: %s×, fire %s, foreshots %s %%, tails %s %%
+rezept.brewmaster.kalt | Kalt zugegeben | Added cold
+rezept.brewmaster.reife | Reifen: %s Tage | Condition: %s days
+rezept.brewmaster.darre | , %s °C, %s Min. gedarrt | , kilned at %s °C for %s min
+rezept.brewmaster.darre.rauch | , %s °C, %s Min. über Holz gedarrt | , kilned at %s °C for %s min over wood
+befehl.brewmaster.unbekannt | Unbekannt: %s | Unknown: %s
+befehl.brewmaster.kein_geraet | Dort steht kein Gerät des Braumeisters | There is no brewmaster device there
+befehl.brewmaster.fertig | Vorgang abgeschlossen | Process finished
+befehl.brewmaster.reife | Das Bier ist jetzt %s Tage alt | The beer is now %s days old
+befehl.brewmaster.reife.sekt | Die Flaschen liegen jetzt %s Tage auf der Hefe | The bottles have now been on the yeast for %s days
+// Bildschirme
+regler.brewmaster.temperatur | Temperatur: %s °C | Temperature: %s °C
+regler.brewmaster.dauer | Dauer: %s Min. | Time: %s min
+regler.brewmaster.standzeit | Standzeit: %s Min. | On skins: %s min
+regler.brewmaster.druck | Pressdruck: %s von 5 | Pressure: %s of 5
+regler.brewmaster.zucker | Zucker %s g je Liter | Sugar %s g per litre
+regler.brewmaster.durchgaenge | %s× brennen | Distil %s×
+regler.brewmaster.feuer | Feuer: %s von 5 | Fire: %s of 5
+regler.brewmaster.vorlauf | Vorlauf: %s %% | Foreshots: %s %%
+regler.brewmaster.nachlauf | Nachlauf: %s %% | Tails: %s %%
+regler.brewmaster.keimdauer | Keimen: %s Min. | Germinate: %s min
+regler.brewmaster.aufsatz.heizt | Aufsatz heizt +%s °C | Jacket heats +%s °C
+regler.brewmaster.aufsatz.kuehlt | Aufsatz kühlt -%s °C | Jacket cools -%s °C
+regler.brewmaster.aufsatz.ohne | Kein Aufsatz eingelegt | No jacket inserted
+platz.brewmaster.korn | Getreide zum Keimen | Grain to germinate
+platz.brewmaster.roestgut | Grünmalz oder etwas zum Rösten | Green malt or something to roast
+platz.brewmaster.brennstoff | Brennstoff. Holz macht Rauch, Kohle nicht | Fuel. Wood makes smoke, coal does not
+platz.brewmaster.zutat | Zutat: Malz, Korn, Hopfen, Früchte, fast alles Essbare | Ingredient: malt, grain, hops, fruit, almost anything edible
+platz.brewmaster.obst | Trauben, Beeren, Obst oder süßes Gemüse | Grapes, berries, fruit or sweet vegetables
+platz.brewmaster.hefe | Hefe | Yeast
+platz.brewmaster.aufsatz | Kühl- oder Heizaufsatz | Cooling or heating jacket
+platz.brewmaster.holz | Holz für das Fassaroma | Wood for cask flavour
+platz.brewmaster.flasche | Eine Flasche Wein, Obstwein oder Met | One bottle of wine, fruit wine or mead
+platz.brewmaster.zucker | Zucker, Sirup oder Honig für die Kohlensäure | Sugar, syrup or honey for the fizz
+platz.brewmaster.ausgabe | Fertiges | Output
+gui.brewmaster.name | Eigener Name | Your own name
+gui.brewmaster.zugeben | Zugeben | Add
+gui.brewmaster.start.malztenne | Keimen lassen | Germinate
+gui.brewmaster.start.darre | Darren | Kiln
+gui.brewmaster.start.maischbottich | Maischen | Mash
+gui.brewmaster.start.kelter | Keltern | Press
+gui.brewmaster.start.sudkessel | Kochen | Boil
+gui.brewmaster.start.gaerbottich | Gären lassen | Ferment
+gui.brewmaster.start.ruettelpult | Verkorken | Cork
+gui.brewmaster.start.brennblase | Brennen | Distil
+gui.brewmaster.korb | Aromakorb | Botanicals
+gui.brewmaster.brennen.leer | Jungbier, Jungwein oder Jungmet einfüllen | Pour in young beer, wine or mead
+gui.brewmaster.schnaps | %s %% Alkohol, %s Flaschen | %s %% ABV, %s bottles
+gui.brewmaster.brennen.gut | Sauber eingestellt | Cleanly set
+gui.brewmaster.brennen.kater | Zu wenig Vorlauf: macht übel | Too few foreshots cut: queasy
+gui.brewmaster.brennen.feuer | Feuer zu stark: brenzlig | Fire too strong: scorched
+gui.brewmaster.brennen.nachlauf | Viel Nachlauf: dumpf | Many tails: dull
+gui.brewmaster.brennen.vorlauf | Viel Vorlauf: Duft geht verloren | Many foreshots cut: aroma lost
+gui.brewmaster.ruetteln | Rütteln | Riddle
+gui.brewmaster.degorgieren | Degorgieren | Disgorge
+gui.brewmaster.pult.flaschen | Flaschen | Bottles
+gui.brewmaster.pult.zucker | Zucker | Sugar
+gui.brewmaster.pult.leer | Weinflaschen einlegen | Insert bottles of wine
+gui.brewmaster.pult.tage | Tag %s, ideal %s | Day %s, ideal %s
+gui.brewmaster.pult.bedarf | braucht %s | needs %s
+gui.brewmaster.pult.grad | hier %s °C | %s °C here
+gui.brewmaster.pult.druck | Druck %s von %s bar | Pressure %s of %s bar
+gui.brewmaster.pult.platzen | Es platzen: %s! | Will burst: %s!
+gui.brewmaster.pult.gaert | Gärt in der Flasche | Fermenting in the bottle
+gui.brewmaster.pult.antrieb | dreht selbst | self-turning
+gui.brewmaster.pult.geruettelt | Gerüttelt %s von %s | Riddled %s of %s
+gui.brewmaster.rest | noch %s | %s left
+gui.brewmaster.keim | Enzyme %s %%, Korn %s %% | Enzymes %s %%, grain %s %%
+gui.brewmaster.farbe | Farbe %s EBC | Colour %s EBC
+gui.brewmaster.darre.leer | Malz oder Zutat einlegen | Insert malt or an ingredient
+gui.brewmaster.darre.feucht | bleibt zu feucht | stays too damp
+gui.brewmaster.darre.verbrannt | verbrennt | will burn
+gui.brewmaster.maische.leer | Schüttung einlegen | Insert grist
+gui.brewmaster.kelter.leer | Obst einlegen | Insert fruit
+gui.brewmaster.most | %s °P, %s | %s °P, %s
+gui.brewmaster.extrakt | %s °P, %s EBC | %s °P, %s EBC
+gui.brewmaster.bittere | %s IBU, %s EBC | %s IBU, %s EBC
+gui.brewmaster.schaetzung | wird etwa %s %% stark | about %s %% ABV
+gui.brewmaster.jetzt | Jetzt %s °C | Now %s °C
+gui.brewmaster.verlauf | Temperatur im Kessel | Kettle temperature
+gui.brewmaster.verlauf.striche | Jeder Strich ist eine Gabe | Each line is one addition
+gui.brewmaster.gabe.bei | bei %s °C für %s Min. | at %s °C for %s min
+gui.brewmaster.gabe.drin | ist im Kessel | is in the kettle
+gui.brewmaster.gabe.kommt | kommt in %s Min. | goes in after %s min
+gui.brewmaster.hefe | Hefe | Yeast
+gui.brewmaster.ernte | geerntete Hefe | harvested yeast
+gui.brewmaster.hefe.wenig | Besser %s Hefe je Platz, sonst dauert es | Better %s yeast per slot, or it takes longer
+gui.brewmaster.menge | %s/%s Krüge | %s/%s mugs
+gui.brewmaster.menge.flaschen | %s/%s Flaschen | %s/%s bottles
+gui.brewmaster.kalt | Kalt dazu | Add cold
+gui.brewmaster.aufsatz | Aufsatz | Jacket
+gui.brewmaster.umgebung | Umgebung | Ambient
+gui.brewmaster.umgebung.grad | %s °C | %s °C
+gui.brewmaster.holz | Holz | Wood
+gui.brewmaster.gaert | Gärt bei %s °C | Ferments at %s °C
+gui.brewmaster.spontan | Ohne Hefe: gärt wild | No yeast: ferments wild
+gui.brewmaster.passt | Die Hefe fühlt sich wohl | The yeast is happy
+gui.brewmaster.hungrig | Hefe hungert: Obst, Malz, Wabe | Yeast needs fruit or malt
+gui.brewmaster.passt_nicht | Hefe braucht %s bis %s °C | Yeast needs %s to %s °C
+gui.brewmaster.fass.leer | Jungbier oder Jungwein mit der Sudkanne einfüllen | Pour in young beer or wine with a brew can
+gui.brewmaster.reife | Tag %s, am besten bei %s | Day %s, best at %s
+gui.brewmaster.guete | Güte %s | Quality %s
+gui.brewmaster.kruege | %s Krüge | %s mugs
+gui.brewmaster.flaschen | %s Flaschen | %s bottles
+gui.brewmaster.lagert | Lagert auf %s | Resting on %s
+// Braubuch
+buch.brewmaster.kapitel.anleitung | Anleitung | Guide
+buch.brewmaster.kapitel.sorten | Sorten | Varieties
+buch.brewmaster.kapitel.hefen | Hefen | Yeasts
+buch.brewmaster.kapitel.zutaten | Zutaten | Extras
+buch.brewmaster.kapitel.stile | Stile | Styles
+buch.brewmaster.kapitel.rezepte | Rezepte | Recipes
+buch.brewmaster.unbekannt | ??? | ???
+buch.brewmaster.suche | Suchen … | Search …
+buch.brewmaster.alle | Alle | All
+buch.brewmaster.entdeckt | Entdeckt: %s von %s | Discovered: %s of %s
+buch.brewmaster.nichts | Dazu steht hier nichts. | Nothing here about that.
+buch.brewmaster.leer | Noch keine Rezepte. Beschreibe eine Rezeptkarte an einem gefüllten Reifefass, dann steht das Rezept auch hier. | No recipes yet. Write a recipe card at a filled conditioning cask and it will show up here too.
+buch.brewmaster.geschmack | Geschmack | Flavour
+buch.brewmaster.anbau | Anbau | Growing
+buch.brewmaster.herbarium | Klima, Fundort und Kreuzungen stehen im Herbarium. | Climate, habitat and crosses are in the herbarium.
+buch.brewmaster.herbarium.unbekannt | Noch nicht entdeckt. Woher das Saatgut kommt oder welche Kreuzung es ergibt, steht im Herbarium. | Not yet discovered. The herbarium tells you where its seeds come from or which cross creates it.
+buch.brewmaster.bitterkraft | Bitterkraft %s | Bittering power %s
+buch.brewmaster.zucker | Zucker %s je Stück | Sugar %s each
+buch.brewmaster.staerke | Stärke %s je Stück, braucht Malz | Starch %s each, needs malt
+buch.brewmaster.gaerdauer | Gärt etwa %s Spieltage | Ferments for about %s days
+buch.brewmaster.fund | Fundort | Where to find
+buch.brewmaster.tipp | Tipp | Tip
+buch.brewmaster.tipp.holz | Lege einen Stamm ins Reifefass. Das Aroma zieht über einige Tage ein. | Put one log into the conditioning cask. The flavour soaks in over a few days.
+buch.brewmaster.tipp.heiss | Braucht Hitze: früh und heiß in den Sudkessel geben. | Needs heat: add it early and hot to the kettle.
+buch.brewmaster.tipp.kalt | Der Duft verfliegt in der Hitze: spät, kühl oder erst im Gärbottich zugeben. | The aroma escapes in heat: add it late, cool or only in the fermenter.
+buch.brewmaster.tipp.maische | Gehört zusammen mit hellem Malz in den Maischbottich. | Belongs in the mash tun together with pale malt.
+buch.brewmaster.tipp.egal | Verträgt Hitze und Kälte. | Copes with heat and cold.
+buch.brewmaster.eigenheit | Eigenheit | Quirk
+buch.brewmaster.zutat.unbekannt | Trinke ein Getränk mit dieser Zutat oder schreibe ein Rezept damit auf, um mehr zu erfahren. | Drink something made with this ingredient or write down a recipe with it to learn more.
+buch.brewmaster.leit | Stärkstes Aroma | Leading aroma
+buch.brewmaster.hefe | Hefe | Yeast
+buch.brewmaster.eine_von | Mit einer dieser Zutaten | With one of these
+buch.brewmaster.haupt | Hauptzutat | Main ingredient
+buch.brewmaster.grund | War vorher | Used to be
+buch.brewmaster.perlt | Mit Flaschengärung im Rüttelpult | Bottle-fermented in the riddling rack
+buch.brewmaster.basis | Gebrannt aus: %s | Distilled from: %s
+buch.brewmaster.ohne | Ohne | Without
+buch.brewmaster.ab | %s ab %s | %s from %s
+buch.brewmaster.bis | %s bis %s | %s up to %s
+buch.brewmaster.von_bis | %s %s bis %s | %s %s to %s
+wert.brewmaster.ebc | Farbe (EBC) | Colour (EBC)
+wert.brewmaster.alkohol | Alkohol (%) | Alcohol (%)
+wert.brewmaster.bitter | Bittere (IBU) | Bitterness (IBU)
+wert.brewmaster.rest | Restzucker (°P) | Residual sugar (°P)
+wert.brewmaster.rot | Rotfärbung (%) | Redness (%)
+wert.brewmaster.spaetlese | Im Herbst gelesen (%) | Picked in autumn (%)
+wert.brewmaster.eiswein | Gefroren gelesen (%) | Picked frozen (%)
+wert.brewmaster.druck | Druck (bar) | Pressure (bar)
+wert.brewmaster.klar | Klarheit (%) | Clarity (%)
+wert.brewmaster.tage | Tage auf der Hefe | Days on the yeast
+wert.brewmaster.durchgaenge | Durchgänge | Distillations
+wert.brewmaster.wuerzig | Würze (%) | Spice (%)
+wert.brewmaster.fruchtig | Frucht (%) | Fruit (%)
+wert.brewmaster.malzig | Malz (%) | Malt (%)
+gruppe.brewmaster.getreide | Getreide | Grain
+gruppe.brewmaster.hopfen | Hopfen | Hops
+gruppe.brewmaster.kraut | Kräuter | Herbs
+gruppe.brewmaster.beere | Beeren | Berries
+gruppe.brewmaster.traube | Trauben | Grapes
+gruppe.brewmaster.frucht | Früchte | Fruit
+gruppe.brewmaster.gemuese | Gemüse | Vegetables
+gruppe.brewmaster.nuss | Nüsse und Bohnen | Nuts and beans
+gruppe.brewmaster.suess | Zucker und Sirup | Sugar and syrup
+gruppe.brewmaster.honig | Honig | Honey
+gruppe.brewmaster.wild | Wildes | Wild things
+gruppe.brewmaster.holz | Fassholz | Cask wood
+eigenheit.brewmaster.chorus | Du springst ab und zu ein Stück zur Seite. Schleichen verhindert es. | You blink a short way now and then. Sneaking prevents it.
+eigenheit.brewmaster.leuchten | Du siehst im Dunkeln, leuchtest aber selbst. | You see in the dark but glow yourself.
+eigenheit.brewmaster.scharf | Flammen aus dem Mund und kurz Hunger. | Flames from your mouth and brief hunger.
+eigenheit.brewmaster.klebrig | Du springst höher, läufst aber langsamer. | You jump higher but walk slower.
+eigenheit.brewmaster.glut | Du bist schneller, bekommst aber Hunger. | You are faster but get hungry.
+eigenheit.brewmaster.nether | Zusätzliche Herzen, aber langsamer. | Extra hearts but slower.
+eigenheit.brewmaster.meer | Du atmest unter Wasser, baust aber langsamer ab. | You breathe under water but mine slower.
+eigenheit.brewmaster.pilz | Du fällst sanft, dir wird aber kurz schwindlig. | You fall softly but feel dizzy for a moment.
+eigenheit.brewmaster.waerme | Kälte schadet dir nicht, du bekommst aber Hunger. | Cold does not harm you but you get hungry.
+eigenheit.brewmaster.frost | Hitze schadet dir nicht, du bist aber kurz langsamer. | Heat does not harm you but you are slower for a moment.
+eigenheit.brewmaster.wolke | Du fällst sanft, schlägst aber schwächer zu. | You fall softly but hit weaker.
+eigenheit.brewmaster.bernstein | Du baust schneller ab, läufst aber langsamer. | You mine faster but walk slower.
+eigenheit.brewmaster.mond | Wesen der Fremde lassen dich in Ruhe, du leuchtest aber. | Creatures of the Fremde leave you alone but you glow.
+eigenheit.brewmaster.theriak | Gift wirkt nicht, dir wird aber kurz schwindlig. | Poison has no effect but you feel dizzy for a moment.
+eigenheit.brewmaster.gelb | Aberrationen und Jenseitige lassen dich in Ruhe. Der Preis ist Entrückung. | Aberrations and Otherworldly leave you alone. The price is Rapture.
+fund.brewmaster.backhefe | Die gewöhnliche Hefe aus dem Backtrog. | The common yeast from the baker's trough.
+fund.brewmaster.obergaerig | Siedelt sich unter freiem Himmel in gemäßigtem Klima an. | Settles under the open sky in temperate climates.
+fund.brewmaster.untergaerig | Lebt in kühlen Höhlen und tiefen Kellern. | Lives in cool caves and deep cellars.
+fund.brewmaster.weizenhefe | Lebt neben Weizenfeldern, eigenem Getreide und Strohballen. | Lives next to wheat, home-grown grain and hay bales.
+fund.brewmaster.klosterhefe | Lebt, wo Mönche lesen und läuten: neben Lesepult, Glocke oder Bücherregal mit Schnitzwerk. | Lives where monks read and ring: next to a lectern, a bell or a chiseled bookshelf.
+fund.brewmaster.kveik | Liebt die Hitze: Wüste, Savanne, Dschungel oder ein sehr warmer Sommer. | Loves heat: desert, savanna, jungle or a very hot summer.
+fund.brewmaster.wildhefe | Sitzt auf Beeren, Obstbäumen, Reben und an Bienenstöcken. | Sits on berries, fruit trees, vines and beehives.
+fund.brewmaster.milchsaeure | Lebt neben Komposter und Kessel, wo es warm ist. | Lives next to composters and cauldrons where it is warm.
+fund.brewmaster.weinhefe | Sitzt auf Weinreben und in alten Weinregalen. | Sits on grapevines and in old wine racks.
+fund.brewmaster.sekthefe | Lebt in kühlen Kellern aus Kalkstein: neben Kalzit oder Tropfstein. | Lives in cool limestone cellars: next to calcite or dripstone.
+fund.brewmaster.methefe | Lebt bei den Bienen, am Nest oder am Stock. | Lives with the bees, at a nest or a hive.
+buch.brewmaster.1.titel | Der Weg zum Bier | From grain to beer
+buch.brewmaster.1.text | Getreide keimt auf der Malztenne und wird in der Darre zu Malz. Der Maischbottich macht daraus mit Wasser Würze. Im Sudkessel kommen Hopfen und alles andere dazu. Im Gärbottich arbeitet die Hefe, im Reifefass wird das Bier rund.\n\nDie Sudkanne trägt den Sud von Gerät zu Gerät. Ein Sud reicht für 8 Krüge.\n\nDu entscheidest alles selbst: Fast alles Essbare darf ins Bier, und Fehler kosten nur Güte. | Grain germinates on the malting floor and becomes malt in the kiln. The mash tun turns it into wort with water. Hops and everything else go into the brew kettle. Yeast works in the fermenter, and the beer matures in the conditioning cask.\n\nThe brew can carries the brew from vessel to vessel. One brew fills 8 mugs.\n\nEverything is up to you: almost anything edible may go into beer, and mistakes only cost quality.
+buch.brewmaster.2.titel | Sorten züchten | Breeding varieties
+buch.brewmaster.2.text | Stelle einen Zuchtrahmen zwischen zwei reife Pflanzen. Darin wächst mit der Zeit ein Setzling. Auch Pflanzen anderer Mods zählen als Eltern.\n\nSaatgut hat vier Werte von 1 bis 10: Ertrag, Wuchs, Aroma und Stärke. Der Setzling bekommt die Mitte der Eltern und manchmal einen Punkt mehr.\n\nManche Paare ergeben eine neue Sorte. Welche, steht im Herbarium. Sehr ungleiche Paare geben selten einen Einschlag weiter, etwa Hopfen mit Chorus-Einschlag.\n\nHohe Werte ergeben gute oder beste Ware. Davon hängt ab, wie gut ein Bier höchstens werden kann. | Place a breeding frame between two ripe plants. A seedling grows inside over time. Plants from other mods count as parents too.\n\nSeeds have four values from 1 to 10: yield, growth, aroma and strength. The seedling gets the middle of its parents and sometimes one point more.\n\nSome pairs create a new variety. The herbarium tells you which. Very unlike pairs rarely pass on a touch, such as hops with a touch of chorus.\n\nHigh values give good or finest grade. That decides how good a beer can get at best.
+buch.brewmaster.3.titel | Keimen | Germinating
+buch.brewmaster.3.text | Gieße Wasser auf die Malztenne und lege Getreide ein. Beim Keimen entstehen Enzyme. Sie machen im Maischbottich aus Stärke Zucker.\n\nLänger keimen gibt mehr Enzyme, zehrt aber vom Korn. Vier Minuten sind ein guter Mittelweg. | Pour water onto the malting floor and add grain. Germination creates enzymes that turn starch into sugar in the mash tun.\n\nLonger germination gives more enzymes but uses up the grain. Four minutes is a good compromise.
+buch.brewmaster.4.titel | Darren und Rösten | Kilning and roasting
+buch.brewmaster.4.text | Du stellst Temperatur und Zeit frei ein. Heißer und länger macht dunkler: 15 Grad mehr wirken wie die doppelte Zeit.\n\nDer Geschmack hängt an der Temperatur: bis etwa 100 °C malzig, um 135 °C süß nach Karamell, ab 170 °C röstig.\n\nAb 85 °C leiden die Enzyme. Nimm deshalb vor allem helles Malz und nur etwas dunkles dazu.\n\nHolz als Brennstoff gibt Rauch, Kohle nicht. Auch Kaffee, Kakao, Nüsse, Früchte und Kräuter lassen sich rösten. | Set temperature and time freely. Hotter and longer means darker: 15 degrees more work like twice the time.\n\nFlavour follows temperature: malty up to about 100 °C, sweet caramel around 135 °C, roasty from 170 °C.\n\nEnzymes suffer above 85 °C, so use mostly pale malt and only a little dark malt.\n\nWood as fuel gives smoke, coal does not. Coffee, cocoa, nuts, fruit and herbs can be roasted too.
+buch.brewmaster.5.titel | Maischen | Mashing
+buch.brewmaster.5.text | Der Maischbottich braucht Wasser und Feuer darunter. Etwa 16 Korn ergeben ein normales Bier, mehr macht es stärker.\n\nUm 62 °C wird das Bier stark und trocken, um 72 °C süß und vollmundig. Über 75 °C und unter 58 °C bleibt viel Stärke übrig.\n\nKartoffeln, Kürbis und rohes Korn liefern Stärke, brauchen aber Malz, das sie umwandelt. | The mash tun needs water and fire below. About 16 grains make a normal beer, more make it stronger.\n\nAround 62 °C the beer turns strong and dry, around 72 °C sweet and full. Above 75 °C and below 58 °C much starch is left over.\n\nPotatoes, pumpkin and raw grain bring starch but need malt to convert it.
+buch.brewmaster.6.titel | Kochen und Hopfen | Boiling and hops
+buch.brewmaster.6.text | Jede der acht Gaben hat ihre eigene Temperatur und Zeit. Klicke unter einem Platz auf die Zahlen, um sie einzustellen. Der Kessel gibt alles von selbst zur rechten Zeit dazu, die Striche auf der Kurve zeigen, wann.\n\nBei 100 °C löst Hopfen seine ganze Bittere, das Aroma verfliegt. Bei 90 °C löst sich noch die Hälfte, bei 80 °C ein Fünftel, unter 60 °C fast nichts. Dafür bleibt das Aroma.\n\nWirfst du während des Kochens selbst etwas hinein, gilt die Temperatur in diesem Augenblick. | Each of the eight additions has its own temperature and time. Click the numbers below a slot to set them. The kettle adds everything by itself at the right moment, shown by the lines on the curve.\n\nAt 100 °C hops release all their bitterness and the aroma escapes. At 90 °C half is released, at 80 °C a fifth, below 60 °C almost nothing, but the aroma stays.\n\nIf you throw something in yourself while boiling, the current temperature counts.
+buch.brewmaster.7.titel | Hefe fangen | Catching yeast
+buch.brewmaster.7.text | Stelle ein Fangglas auf und fülle es mit Würze aus der Sudkanne. Nach einiger Zeit siedelt sich Hefe an. Welche, bestimmen Klima und Umgebung. Im Kapitel Hefen stehen Hinweise.\n\nJede Gärung gibt frische Hefe zurück. Bis zur fünften Generation wird sie besser, danach lässt sie nach. | Place a yeast trap and fill it with wort from a brew can. After a while yeast settles in. Climate and surroundings decide which one. See the yeast chapter for hints.\n\nEvery fermentation returns fresh yeast. It improves up to the fifth generation and declines after that.
+buch.brewmaster.8.titel | Gären | Fermenting
+buch.brewmaster.8.text | Jede Hefe hat ihr Temperaturfenster. Außerhalb arbeitet sie langsam und mit Fehlern. Im Keller ist es kühl, im Freien zählen Klima und Jahreszeit. Ein Kühl- oder Heizaufsatz verschiebt die Temperatur um bis zu 30 °C.\n\nBis zu drei Hefen arbeiten zusammen, zum Beispiel Milchsäurekultur und Backhefe für ein saures Bier.\n\nWas du kalt dazugibst, behält sein ganzes Aroma. | Every yeast has its temperature range. Outside of it, it works slowly and with flaws. Cellars are cool, outdoors climate and season count. A cooling or heating jacket shifts the temperature by up to 30 °C.\n\nUp to three yeasts work together, for example lactic culture and baker's yeast for a sour beer.\n\nWhatever you add cold keeps its full aroma.
+buch.brewmaster.9.titel | Reifen und Zapfen | Conditioning and serving
+buch.brewmaster.9.text | Fülle Jungbier ins Reifefass. Es reift von selbst und wird besser, bis der Höhepunkt erreicht ist. Starke und dunkle Biere brauchen länger.\n\nEin Holzstamm gibt ein Fassaroma. Kalter Hopfen schmeckt nach mehr als drei Tagen grasig.\n\nBeim Nachfüllen mischt sich das Alter nach Menge. Eine leere Sudkanne leert ein reifendes Fass nur geduckt.\n\nGib deinem Bier einen Namen und zapfe es mit einem leeren Bierkrug. Eine Rezeptkarte hält alles fest und stellt später die Geräte ein. | Pour young beer into the conditioning cask. It matures by itself and improves until its peak. Strong and dark beers take longer.\n\nA log adds cask flavour. Cold hops taste grassy after more than three days.\n\nTopping up averages the age by volume. An empty brew can drains a maturing cask only while sneaking.\n\nName your beer and serve it with an empty beer mug. A recipe card records everything and can set the vessels later.
+buch.brewmaster.10.titel | Geschmack und Wirkung | Flavour and effect
+buch.brewmaster.10.text | Das stärkste Aroma bestimmt die Wirkung:\nmalzig: Genährt\nsüß: Gesättigt\nbitter: Standhaft\nröstig: Schnelle Ausgrabungen\nrauchig: Feuerschutz\nfruchtig: Pint-Charisma\nblumig: Schneewittchen\nwürzig: Abstoßung\nsauer: Ausgeruht\n\nWein, Obstwein und Met wirken anders, siehe die Kapitel dazu.\n\nDie Güte bestimmt Dauer und Stufe: ab 50 Stufe II, ab 85 Stufe III. Ab 70 wirkt auch das zweitstärkste Aroma schwach mit.\n\nEin Getränk löst das vorige ab. Ein klares Leitaroma mit guten Begleitern schmeckt am besten, wildes Durcheinander nicht. | The strongest aroma decides the effect:\nmalty: Sustenance\nsweet: Satiation\nbitter: Stout Heart\nroasty: Mining\nsmoky: Fire Resistance\nfruity: Pint Charisma\nfloral: Snow White\nspicy: Repulsion\nsour: Rested\n\nWine, fruit wine and mead work differently, see their chapters.\n\nQuality decides duration and level: level II from 50, level III from 85. From 70 on the second aroma adds a weak effect.\n\nA new drink replaces the previous one. A clear leading aroma with good company tastes best, a wild jumble does not.
+buch.brewmaster.11.titel | Große Geräte | Large vessels
+buch.brewmaster.11.text | Für größere Mengen baust du einen vollen Würfel aus 27 Kesselblechen, 3 × 3 × 3. Klicke ihn mit einem leeren Maischbottich, einer Kelter, einer Brennblase, einem Sudkessel, Gärbottich oder Reifefass an. Die angeklickte Seite wird vorn.\n\nEin großes Gerät fasst 64 Krüge. Für denselben Geschmack braucht es die achtfache Menge an Zutaten, bei der Hefe acht je Sorte. Mit weniger Hefe dauert es länger. Ein Eimer Wasser reicht für einen Sud.\n\nFeuer genügt unter einem der neun unteren Blöcke. Trichter dürfen an jede Stelle.\n\nBrichst du einen Block heraus, bekommst du Bleche und Gerät zurück. Vom Sud bleiben höchstens 8 Krüge im Gerät. | For larger batches build a solid cube of 27 vessel plates, 3 × 3 × 3. Click it with an empty mash tun, press, brew kettle, fermenter or conditioning cask. The side you click becomes the front.\n\nA large vessel holds 64 mugs. The same flavour takes eight times the ingredients, and eight yeast per strain. With less yeast it takes longer. One bucket of water is enough for one batch.\n\nA fire below any of the nine bottom blocks is enough. Hoppers work anywhere.\n\nBreak one block and you get plates and vessel back. At most 8 mugs of the brew stay in the vessel.
+buch.brewmaster.12.titel | Pumpen und Antrieb | Pumps and power
+buch.brewmaster.12.text | Pumpen fördern fertigen Sud in Pfeilrichtung in das nächste große Gerät. Rohre setzen am Stutzen an, unten in der Mitte jeder Seite. Mit einfachen Geräten geht das nicht, dort hilft die Sudkanne.\n\nSteht direkt hinter der Pumpe eine Wasserquelle, füllt sie Wasser nach.\n\nEin Wasserrad dreht sich, wenn Wasser daran vorbeifließt. Je mehr Felder rundum fließen, desto stärker, bis Kraft 4. Stehendes Wasser zählt nicht. Ein Stirlingmotor braucht Feuer darunter und hat Kraft 3.\n\nWellen und Getriebe tragen die Drehung zur Pumpe. Jede Kraft pumpt einen Krug je Sekunde. Mehrere Pumpen teilen sie sich. | Pumps move finished brew along the arrow into the next large vessel. Pipes attach to the port at the bottom centre of each side. This does not work with simple vessels, use the brew can there.\n\nWith a water source right behind it, the pump refills water.\n\nA water wheel turns when water flows past. The more fields around it flow, the stronger it is, up to power 4. Still water does not count. A Stirling engine needs fire below and has power 3.\n\nShafts and gearboxes carry the rotation to the pump. Each power pumps one mug per second. Several pumps share it.
+buch.brewmaster.13.titel | Keltern | Pressing
+buch.brewmaster.13.text | Die Kelter presst Trauben, Beeren, Obst und süßes Gemüse zu Most, ohne Wasser und ohne Feuer. Etwa 24 Trauben ergeben einen Wein mit 12 % Alkohol. Mit weniger wird er dünn.\n\nDie Standzeit bringt Farbe, Aroma und Gerbstoff aus den Schalen. Rote Trauben ergeben ohne Standzeit weißen Wein, nach 2 Minuten Rosé, ab 4 Minuten Rotwein.\n\nMehr Druck gibt mehr Saft. Ab Stufe 4 wird der Most herb.\n\nMost darf nicht kochen: Er kommt gleich in den Gärbottich. Auch Traubensaft und Apfelsaft aus der Weinflasche kannst du dort hineingießen, geduckt den ganzen Stapel. Bequem, aber aus eigener bester Ernte wird der Wein besser. | The press turns grapes, berries, fruit and sweet vegetables into must, without water or fire. About 24 grapes make a wine with 12 % alcohol. With fewer it turns thin.\n\nTime on the skins brings colour, aroma and tannin. Red grapes give white wine without it, rosé after 2 minutes and red wine from 4 minutes.\n\nMore pressure gives more juice. From level 4 the must turns harsh.\n\nNever boil must: it goes straight into the fermenter. You can also pour in bottled grape juice or apple juice there, sneak for the whole stack. Handy, but your own finest harvest makes better wine.
+buch.brewmaster.14.titel | Wein und Obstwein | Wine and fruit wine
+buch.brewmaster.14.text | Die Mischung entscheidet, was daraus wird: viel Stärke aus Korn ergibt Bier, sonst zählt, woher der meiste Zucker kommt. Trauben ergeben Wein, Obst ergibt Obstwein, Honig ergibt Met. Reiner Zucker zählt nicht mit, macht aber stärker.\n\nWeinhefe vergärt fast allen Zucker. Bleibt mehr Zucker übrig, als die Hefe schafft, wird der Wein süß.\n\nWein reift länger als Bier und hält sich länger. Gerbstoff, Alkohol und Süße verschieben den Höhepunkt nach hinten. Fassholz schmeckt stärker durch, braucht aber etwa eine Woche.\n\nGezapft wird in leere Weinflaschen. Sie passen auch in Weinregale.\n\nWirkung nach stärkstem Aroma:\nfruchtig: Glück\nblumig: mehr Erfahrung\nsüß: mehr Herzen\nbitter: Rüstung\nröstig: Standfestigkeit\nwürzig: Klettern\nsauer: Wasserlaufen\nrauchig: Nachtsicht\nmalzig: Genährt | The mix decides what it becomes: plenty of starch from grain makes beer, otherwise it depends on where most of the sugar comes from. Grapes make wine, fruit makes fruit wine, honey makes mead. Plain sugar does not count but makes it stronger.\n\nWine yeast ferments almost all the sugar. If there is more than the yeast can handle, the wine turns sweet.\n\nWine matures longer than beer and keeps longer. Tannin, alcohol and sweetness push the peak back. Cask wood comes through more strongly but takes about a week.\n\nServe it into empty wine bottles. They fit into wine racks too.\n\nEffect by strongest aroma:\nfruity: luck\nfloral: more experience\nsweet: more hearts\nbitter: armour\nroasty: sturdiness\nspicy: climbing\nsour: water walking\nsmoky: night vision\nmalty: Sustenance
+buch.brewmaster.15.titel | Met | Mead
+buch.brewmaster.15.text | Met entsteht aus Honig und Wasser im Maischbottich. 16 Honigflaschen oder 4 Honigblöcke ergeben 8 Flaschen mit etwa 12 % Alkohol.\n\nKühl löst sich Honig langsam, behält aber seinen Blütenduft. Heiß geht es schnell, dafür verfliegt der Duft.\n\nKochen ist freiwillig: Der Met wird klar, das gleicht kleine Fehler aus, kostet aber Duft. Gewürze im Sudkessel ergeben Gewürzmet.\n\nHonig allein macht die Hefe nicht satt. Dann gärt sie doppelt so lang und der Met wird schlechter. Drei Stück Obst, Malz oder Honigwabe genügen, auch kalt im Gärbottich.\n\nMethefe lebt bei Bienen. Met reift am längsten von allen, bis zu 24 Tage, und wird in Weinflaschen gezapft.\n\nMehr Obst, Trauben, Äpfel oder Malz ergeben eigene Sorten. Der Honig muss aber überwiegen.\n\nWirkung nach stärkstem Aroma:\nsüß: schneller laufen\nblumig: Bienenfreund\nfruchtig: höher springen\nwürzig: Endermen bleiben friedlich\nsauer: schneller schwimmen\nbitter: Unterwasseratmung\nmalzig: Gesättigt\nröstig, rauchig: Feuerschutz | Mead is made from honey and water in the mash tun. 16 honey bottles or 4 honey blocks make 8 bottles with about 12 % alcohol.\n\nCool water dissolves honey slowly but keeps its floral scent. Hot water is quick, but the scent is lost.\n\nBoiling is optional: the mead turns clear, which makes up for small mistakes but costs scent. Spices in the kettle make metheglin.\n\nHoney alone does not feed the yeast. It then takes twice as long and the mead gets worse. Three pieces of fruit, malt or honeycomb are enough, even added cold in the fermenter.\n\nMead yeast lives with bees. Mead matures longest of all, up to 24 days, and is served into wine bottles.\n\nMore fruit, grapes, apples or malt make styles of their own, as long as honey prevails.\n\nEffect by strongest aroma:\nsweet: run faster\nfloral: friend of the bees\nfruity: jump higher\nspicy: endermen stay calm\nsour: swim faster\nbitter: water breathing\nmalty: Satiation\nroasty, smoky: fire resistance
+buch.brewmaster.16.titel | Rebsorten und Lese | Grape varieties and harvest
+buch.brewmaster.16.text | Die Reben von Vinery zählen im Zuchtrahmen als Eltern, wild, am Rebstock und am Rankgitter. Aus ihnen lassen sich sechs eigene Rebsorten züchten, etwa Riesling oder Muskateller. Wilde Reben geben beim Abbauen manchmal Saatgut.\n\nEigene Reben wachsen auf Acker und auf Erde. An einem Seil oder an einem Zaun direkt daneben klettern sie bis zu drei Blöcke hoch. Jeder Block trägt für sich.\n\nDie Jahreszeit bei der Ernte entscheidet mit:\nHerbst: Spätlese, süßer und milder.\nWinter: Wo es nachts friert, gefrieren die Trauben am Stock. Du erntest nur halb so viele, sie sind aber doppelt so süß. Daraus wird Eiswein.\nSonst: normale Lese.\n\nDas gilt nur für Reben aus dem Zuchtrahmen. Reife Trauben bleiben hängen, du kannst also warten. | Vinery's vines count as parents in the breeding frame, wild, on the stem and on the lattice. Six varieties of your own can be bred from them, such as Riesling or Muscat. Wild vines sometimes drop seeds when broken.\n\nYour own vines grow on farmland and on dirt. On a rope or beside a fence they climb up to three blocks high. Each block bears its own fruit.\n\nThe season you pick in matters:\nAutumn: late harvest, sweeter and milder.\nWinter: where nights are freezing, grapes freeze on the vine. You pick only half as many, but they are twice as sweet. They make ice wine.\nOtherwise: normal harvest.\n\nThis only applies to vines from the breeding frame. Ripe grapes stay on the vine, so you can wait.
+buch.brewmaster.17.titel | Sekt | Sparkling wine
+buch.brewmaster.17.text | Im Rüttelpult gärt fertiger Wein, Obstwein oder Met ein zweites Mal, diesmal in der Flasche. Lege bis zu 12 Flaschen ein, dazu Zucker und Hefe. Am besten ist Sekthefe in einem kühlen Keller.\n\nDer Zucker bestimmt den Druck. 24 Gramm geben etwa 6 bar. Süßer Wein bringt eigenen Zucker mit. Über 8 bar platzen die Flaschen, das Pult warnt dich davor.\n\nNach 2 bis 4 Tagen ist die Gärung vorbei. Rüttle nun einmal am Tag mit Rechtsklick, viermal insgesamt. Eine Welle an der linken oder rechten Seite übernimmt das für dich. Ungerüttelt bleibt der Sekt trüb und verliert Güte.\n\nAuf der Hefe wird er bis zum 10. Tag besser und bekommt einen Hauch Brioche. Danach öffne die Flaschen, einzeln geduckt mit leerer Hand oder alle im Menü.\n\nDas Hefelager verfeinert, rettet aber keinen mäßigen Wein: Stufe III gibt es nur, wenn schon der Grundwein Güte 85 hatte.\n\nPét-Nat: höchstens 4 bar, nicht rütteln und in den ersten 3 Tagen öffnen. Dann gehört die Trübung dazu.\n\nSekt wirkt wie sein Grundwein. Dazu sprühen kurz bei jedem Treffer bunte Funken. | In the riddling rack, finished wine, fruit wine or mead ferments a second time, now in the bottle. Insert up to 12 bottles, plus sugar and yeast. Sparkling wine yeast in a cool cellar works best.\n\nThe sugar decides the pressure. 24 grams give about 6 bar. Sweet wine brings sugar of its own. Above 8 bar the bottles burst, and the rack warns you.\n\nFermentation is over after 2 to 4 days. Now riddle once a day with a right click, four times in all. A shaft on the left or right side does it for you. Without riddling the wine stays cloudy and loses quality.\n\nOn the yeast it improves until day 10 and gains a touch of brioche. Then open the bottles, one by one sneaking with an empty hand or all at once in the menu.\n\nTime on the yeast refines, but it does not save a mediocre wine: tier III needs a base wine that already had quality 85.\n\nPét-nat: at most 4 bar, do not riddle, and open it within the first 3 days. Then the haze belongs there.\n\nSparkling wine has the effect of its base wine. For a short time every hit also throws colourful sparks.
+buch.brewmaster.18.titel | Brennen | Distilling
+buch.brewmaster.18.text | Die Brennblase macht aus Jungbier, Jungwein oder Jungmet Schnaps. Sie braucht Feuer darunter und Kühlwasser. Aus 8 Portionen werden 4 Flaschen.\n\nJeder Durchgang macht den Schnaps stärker und reiner, nimmt ihm aber Eigengeschmack. Nach dreien bleibt vom Korn fast nur der Alkohol.\n\nSanftes Feuer bewahrt den Duft und braucht Geduld. Ab Stufe 4 brennt es an.\n\nDer Vorlauf kommt zuerst und gehört weggegossen: 3 bis 4 % genügen. Bleibt er drin, wird dir nach dem Trinken übel.\n\nDer Nachlauf bringt Malz und Rauch. Bis 15 % schadet er nicht, danach wird der Schnaps dumpf.\n\nIn den Aromakorb kommen Kräuter, Hopfen oder Früchte. Wacholder ergibt Gin. | The pot still turns young beer, wine or mead into spirit. It needs fire below and cooling water. 8 portions make 4 bottles.\n\nEvery run makes the spirit stronger and cleaner but takes away character. After three, little more than alcohol is left of the grain.\n\nGentle fire keeps the aroma and takes patience. From level 4 it scorches.\n\nThe foreshots come first and should be poured away: 3 to 4 % is enough. Leave them in and drinking makes you queasy.\n\nThe tails bring malt and smoke. Up to 15 % does no harm, beyond that the spirit turns dull.\n\nHerbs, hops or fruit go into the botanicals basket. Juniper makes gin.
+buch.brewmaster.19.titel | Schnaps und Likör | Spirits and liqueurs
+buch.brewmaster.19.text | Fülle den Schnaps in ein Reifefass und zapfe ihn mit leeren Schnapsflaschen. Klar darfst du ihn gleich trinken.\n\nMit Holz im Fass wird aus Kornbrand Whisky und aus Traubenbrand Weinbrand. Der Schnaps nimmt die Farbe des Fasses an und wird je nach Stärke 5 bis 30 Tage lang besser. Danach verliert er kaum noch.\n\nZucker, Honig oder Früchte im Fass machen daraus Likör. Er ist süß und hat weniger Alkohol.\n\nSchnaps macht Mut: Malziger gibt Kraft, würziger flinke Hände, blumiger einen sanften Fall. Er steigt schnell zu Kopf. Schon ein Glas ab 40 % macht unsicher auf den Beinen. | Pour the spirit into an ageing barrel and serve it with empty spirit bottles. Clear spirit may be drunk at once.\n\nWith wood in the barrel, grain spirit becomes whisky and grape spirit becomes brandy. The spirit takes on the colour of the barrel and improves for 5 to 30 days depending on its strength. After that it hardly fades.\n\nSugar, honey or fruit in the barrel make a liqueur. It is sweet and has less alcohol.\n\nSpirit gives courage: malty for strength, spicy for quick hands, floral for a gentle fall. It goes to your head fast. A single glass of 40 % or more leaves you unsteady.
+// JEI und Jade
+jei.brewmaster.geraete | Brauen | Brewing
+jei.brewmaster.zutat | Brauzutat | Brewing ingredient
+jei.brewmaster.bitterkraft | Bitterkraft %s | Bittering %s
+jei.brewmaster.zucker | Zucker %s | Sugar %s
+jei.brewmaster.staerke | Stärke %s | Starch %s
+jei.brewmaster.schritt.malztenne | Getreide keimt auf der feuchten Tenne. Du bestimmst die Dauer. | Grain germinates on the wet floor. You choose how long.
+jei.brewmaster.schritt.darre | Grünmalz wird gedarrt. Temperatur und Zeit stellst du frei ein. | Green malt is kilned. Set temperature and time freely.
+jei.brewmaster.schritt.maischbottich | Malz und Wasser werden über Feuer zu Würze. Die Sudkanne nimmt sie auf. | Malt and water become wort over fire. Collect it with a brew can.
+jei.brewmaster.schritt.sudkessel | Bis zu 8 Gaben, jede mit eigener Temperatur und Zeit. | Up to 8 additions, each with its own temperature and time.
+jei.brewmaster.schritt.fangglas | Klima und Umgebung bestimmen, welche Hefe sich ansiedelt. | Climate and surroundings decide which yeast settles in.
+jei.brewmaster.schritt.gaerbottich | Bis zu 3 Hefen vergären den Sud. Jede mag ihre eigene Temperatur. | Up to 3 yeasts ferment the brew. Each has its favourite temperature.
+jei.brewmaster.schritt.reifefass | Jungbier reift von selbst. Mit einem leeren Bierkrug zapfen. | Young beer matures by itself. Serve it with an empty beer mug.
+jei.brewmaster.schritt.kelter | Obst wird zu Most gepresst. Standzeit bringt Farbe und Gerbstoff, Druck mehr Saft. | Fruit is pressed into must. Time on the skins brings colour and tannin, pressure more juice.
+jei.brewmaster.schritt.wein | Jungwein reift länger als Bier. Mit einer leeren Weinflasche zapfen. | Young wine matures longer than beer. Serve it with an empty wine bottle.
+jei.brewmaster.schritt.met | Honig löst sich im Wasser. Kühl und lange bleibt der Blütenduft. Danach gären und reifen wie Wein. | Honey dissolves in water. Cool and slow keeps the floral scent. Then ferment and mature it like wine.
+jei.brewmaster.schritt.ruettelpult | Zweite Gärung in der Flasche. Einmal am Tag rütteln, dann degorgieren. | Second fermentation in the bottle. Riddle once a day, then disgorge.
+jei.brewmaster.schritt.brennblase | Jungbier, Jungwein oder Jungmet wird gebrannt. Vorlauf abtrennen, Kräuter in den Aromakorb. | Young beer, wine or mead is distilled. Cut the foreshots, put herbs in the basket.
+jei.brewmaster.schritt.schnaps | Klar abfüllen oder mit Holz reifen lassen. Mit einer leeren Schnapsflasche zapfen. | Serve clear or age it on wood. Fill an empty spirit bottle.
+jade.brewmaster.laeuft | Läuft: %s %%, noch %s | Running: %s %%, %s left
+jade.brewmaster.portionen | Noch %s Krüge oder Flaschen | %s mugs or bottles left
+jade.brewmaster.pult.flaschen | %s Flaschen | %s bottles
+jade.brewmaster.pult.hefe | %s Tage auf der Hefe | %s days on the yeast
+jade.brewmaster.pult.faellig | Jetzt rütteln (Rechtsklick) | Riddle now (right click)
+jade.brewmaster.wasser | Mit Wasser gefüllt | Filled with water
+jade.brewmaster.fangglas.0 | Leer, braucht Würze | Empty, needs wort
+jade.brewmaster.fangglas.1 | Die Würze steht offen | The wort stands open
+jade.brewmaster.fangglas.2 | Es schäumt schon | It is already foaming
+jade.brewmaster.fangglas.3 | Hefe hat sich angesiedelt | Yeast has settled in
+config.jade.plugin_brewmaster.geraet | Braugeräte | Brewing vessels
+config.jade.plugin_brewmaster.pumpe | Pumpe | Pump
+config.jade.plugin_brewmaster.trieb | Antrieb | Drive parts
+config.jade.plugin_brewmaster.fangglas | Fangglas | Yeast trap

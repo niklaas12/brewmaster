@@ -1,0 +1,146 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "eisen": "minecraft:block/anvil",
+  "rand": "minecraft:block/copper_block",
+  "particle": "minecraft:block/anvil"
+ },
+ "elements": [
+  {
+   "from": [
+    7.3,
+    0,
+    7.3
+   ],
+   "to": [
+    8.7,
+    5,
+    8.7
+   ],
+   "faces": {
+    "north": {
+     "texture": "#eisen",
+     "uv": [
+      0,
+      0,
+      1.3999999999999995,
+      5
+     ]
+    },
+    "east": {
+     "texture": "#eisen",
+     "uv": [
+      0,
+      0,
+      1.3999999999999995,
+      5
+     ]
+    },
+    "south": {
+     "texture": "#eisen",
+     "uv": [
+      0,
+      0,
+      1.3999999999999995,
+      5
+     ]
+    },
+    "west": {
+     "texture": "#eisen",
+     "uv": [
+      0,
+      0,
+      1.3999999999999995,
+      5
+     ]
+    },
+    "up": {
+     "texture": "#eisen",
+     "uv": [
+      0,
+      0,
+      1.3999999999999995,
+      1.3999999999999995
+     ]
+    },
+    "down": {
+     "texture": "#eisen",
+     "uv": [
+      0,
+      0,
+      1.3999999999999995,
+      1.3999999999999995
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    6.5,
+    5,
+    6.5
+   ],
+   "to": [
+    9.5,
+    6,
+    9.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rand",
+     "uv": [
+      0,
+      0,
+      3.0,
+      1
+     ]
+    },
+    "east": {
+     "texture": "#rand",
+     "uv": [
+      0,
+      0,
+      3.0,
+      1
+     ]
+    },
+    "south": {
+     "texture": "#rand",
+     "uv": [
+      0,
+      0,
+      3.0,
+      1
+     ]
+    },
+    "west": {
+     "texture": "#rand",
+     "uv": [
+      0,
+      0,
+      3.0,
+      1
+     ]
+    },
+    "up": {
+     "texture": "#rand",
+     "uv": [
+      0,
+      0,
+      3.0,
+      3.0
+     ]
+    },
+    "down": {
+     "texture": "#rand",
+     "uv": [
+      0,
+      0,
+      3.0,
+      3.0
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "values": [
+    "minecraft:campfire",
+    "minecraft:soul_campfire",
+    "minecraft:fire",
+    "minecraft:soul_fire",
+    "minecraft:lava",
+    "minecraft:magma_block",
+    "minecraft:furnace",
+    "minecraft:smoker",
+    "minecraft:blast_furnace",
+    {
+      "id": "farm_and_charm:stove",
+      "required": false
+    },
+    {
+      "id": "brewery:brew_oven",
+      "required": false
+    },
+    {
+      "id": "herbalbrews:stove",
+      "required": false
+    },
+    {
+      "id": "#farmersdelight:heat_sources",
+      "required": false
+    },
+    {
+      "id": "#farm_and_charm:allows_cooking",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "brewmaster:block/gross_dauben",
+  "wand": "brewmaster:block/gross_dauben",
+  "kupfer": "minecraft:block/copper_block"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    13.5,
+    16,
+    9.5
+   ],
+   "faces": {
+    "south": {
+     "texture": "#wand"
+    },
+    "east": {
+     "texture": "#wand"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    0,
+    9.5
+   ],
+   "to": [
+    9.5,
+    16,
+    13.5
+   ],
+   "faces": {
+    "south": {
+     "texture": "#wand"
+    },
+    "east": {
+     "texture": "#wand"
+    }
+   }
+  },
+  {
+   "from": [
+    12,
+    8,
+    0
+   ],
+   "to": [
+    14.299999999999997,
+    10.5,
+    8
+   ],
+   "faces": {
+    "east": {
+     "texture": "#kupfer"
+    },
+    "down": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    8,
+    8,
+    8
+   ],
+   "to": [
+    14.299999999999997,
+    10.5,
+    10.299999999999997
+   ],
+   "faces": {
+    "east": {
+     "texture": "#kupfer"
+    },
+    "down": {
+     "texture": "#kupfer"
+    },
+    "south": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    8,
+    8,
+    10.299999999999997
+   ],
+   "to": [
+    10.299999999999997,
+    10.5,
+    12
+   ],
+   "faces": {
+    "east": {
+     "texture": "#kupfer"
+    },
+    "down": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    8,
+    12
+   ],
+   "to": [
+    10.299999999999997,
+    10.5,
+    14.299999999999997
+   ],
+   "faces": {
+    "south": {
+     "texture": "#kupfer"
+    },
+    "east": {
+     "texture": "#kupfer"
+    },
+    "down": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  }
+ ]
+}

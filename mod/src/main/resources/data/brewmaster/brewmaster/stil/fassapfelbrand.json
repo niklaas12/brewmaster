@@ -1,0 +1,15 @@
+{
+  "prioritaet": 9,
+  "quellen": [
+    "gruppe/holz"
+  ],
+  "haupt": [
+    "brewmaster:zutat/apfel"
+  ],
+  "arten": [
+    "schnaps"
+  ],
+  "basis": [
+    "obstwein"
+  ]
+}

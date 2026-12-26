@@ -1,0 +1,15 @@
+{
+  "eigenheit": "mond",
+  "effekte": [
+    {
+      "effekt": "fremde:mondsegen",
+      "hoechststufe": 0,
+      "dauer": 0.6
+    },
+    {
+      "effekt": "minecraft:glowing",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    }
+  ]
+}

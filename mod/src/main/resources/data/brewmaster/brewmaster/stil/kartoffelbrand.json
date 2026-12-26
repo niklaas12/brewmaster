@@ -1,0 +1,10 @@
+{
+  "prioritaet": 6,
+  "haupt": [
+    "brewmaster:zutat/kartoffel",
+    "brewmaster:zutat/suesskartoffel"
+  ],
+  "arten": [
+    "schnaps"
+  ]
+}

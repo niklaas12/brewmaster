@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "minecolonies:peas"
+  ],
+  "profil": {
+    "gruppe": "gemuese",
+    "aromen": {
+      "malzig": 0.4,
+      "suess": 0.2
+    },
+    "ebc": 3,
+    "fluechtig": 0.5,
+    "staerke": 0.5,
+    "belastung": 1
+  }
+}

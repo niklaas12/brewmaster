@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "fremde:bernsteinsplitter"
+  ],
+  "profil": {
+    "gruppe": "wild",
+    "aromen": {
+      "wuerzig": 0.7,
+      "roestig": 0.5
+    },
+    "ebc": 22,
+    "fluechtig": 0.1,
+    "belastung": 4,
+    "eigenheit": "bernstein"
+  }
+}

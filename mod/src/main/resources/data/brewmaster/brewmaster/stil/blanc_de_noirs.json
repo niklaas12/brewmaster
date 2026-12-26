@@ -1,0 +1,17 @@
+{
+  "prioritaet": 6,
+  "werte": {
+    "rot": [
+      0,
+      8
+    ]
+  },
+  "arten": [
+    "wein"
+  ],
+  "perlt": true,
+  "grund": [
+    "brewmaster:spaetburgunder",
+    "brewmaster:spaetburgunder_spaetlese"
+  ]
+}

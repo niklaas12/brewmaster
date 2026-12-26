@@ -1,0 +1,11 @@
+{
+  "art": "wein",
+  "aroma": "roestig",
+  "effekte": [
+    {
+      "effekt": "vinery:resistance_effect",
+      "hoechststufe": 1,
+      "dauer": 1.0
+    }
+  ]
+}

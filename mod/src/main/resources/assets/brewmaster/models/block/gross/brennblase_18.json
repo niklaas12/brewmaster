@@ -1,0 +1,35 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "minecraft:block/cut_copper",
+  "kupfer": "minecraft:block/cut_copper"
+ },
+ "elements": [
+  {
+   "from": [
+    8,
+    0,
+    15
+   ],
+   "to": [
+    16,
+    3.5,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#kupfer"
+    },
+    "down": {
+     "texture": "#kupfer"
+    },
+    "west": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "pflanzen": [
+    "farmersdelight:tomatoes",
+    "farm_and_charm:tomato_crop",
+    "farm_and_charm:tomato_crop_body"
+  ],
+  "name": "zutat.brewmaster.tomate"
+}

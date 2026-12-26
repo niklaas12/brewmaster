@@ -1,0 +1,15 @@
+{
+  "prioritaet": 10,
+  "werte": {
+    "malzig": [
+      24,
+      100
+    ]
+  },
+  "quellen": [
+    "gruppe/getreide"
+  ],
+  "arten": [
+    "met"
+  ]
+}

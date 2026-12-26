@@ -1,0 +1,15 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "brewmaster:item/flasche",
+  "layer1": "brewmaster:item/flasche_f"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "brewmaster:perlt": 1
+   },
+   "model": "brewmaster:item/sekt"
+  }
+ ]
+}

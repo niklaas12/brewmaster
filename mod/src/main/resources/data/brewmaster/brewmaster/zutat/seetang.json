@@ -1,0 +1,17 @@
+{
+  "gegenstaende": [
+    "minecraft:kelp",
+    "minecraft:dried_kelp"
+  ],
+  "profil": {
+    "gruppe": "wild",
+    "aromen": {
+      "wuerzig": 0.6,
+      "sauer": 0.4
+    },
+    "ebc": 8,
+    "fluechtig": 0.5,
+    "belastung": 3,
+    "eigenheit": "meer"
+  }
+}

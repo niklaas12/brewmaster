@@ -1,0 +1,12 @@
+{
+  "prioritaet": 10,
+  "werte": {
+    "alkohol": [
+      15,
+      30
+    ]
+  },
+  "arten": [
+    "wein"
+  ]
+}

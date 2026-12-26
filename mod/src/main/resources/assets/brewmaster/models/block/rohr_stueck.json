@@ -1,0 +1,211 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "rohr": "brewmaster:block/rohr_leer",
+  "rand": "minecraft:block/copper_block",
+  "knoten": "brewmaster:block/rohr_knoten",
+  "particle": "brewmaster:block/rohr_leer"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    5,
+    5
+   ],
+   "to": [
+    16,
+    11,
+    11
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rohr"
+    },
+    "east": {
+     "texture": "#rohr"
+    },
+    "south": {
+     "texture": "#rohr"
+    },
+    "west": {
+     "texture": "#rohr"
+    },
+    "up": {
+     "texture": "#rohr"
+    },
+    "down": {
+     "texture": "#rohr"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    4.6,
+    4.6
+   ],
+   "to": [
+    1,
+    11.4,
+    11.4
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    },
+    "east": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    },
+    "south": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    },
+    "west": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    },
+    "up": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    },
+    "down": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    15,
+    4.6,
+    4.6
+   ],
+   "to": [
+    16,
+    11.4,
+    11.4
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    },
+    "east": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    },
+    "south": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    },
+    "west": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    },
+    "up": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    },
+    "down": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    4.5,
+    4.5,
+    4.5
+   ],
+   "to": [
+    11.5,
+    11.5,
+    11.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#knoten"
+    },
+    "east": {
+     "texture": "#knoten"
+    },
+    "south": {
+     "texture": "#knoten"
+    },
+    "west": {
+     "texture": "#knoten"
+    },
+    "up": {
+     "texture": "#knoten"
+    },
+    "down": {
+     "texture": "#knoten"
+    }
+   }
+  }
+ ]
+}

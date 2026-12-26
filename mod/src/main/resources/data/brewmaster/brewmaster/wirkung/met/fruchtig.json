@@ -1,0 +1,11 @@
+{
+  "art": "met",
+  "aroma": "fruchtig",
+  "effekte": [
+    {
+      "effekt": "minecraft:jump_boost",
+      "hoechststufe": 1,
+      "dauer": 1.0
+    }
+  ]
+}

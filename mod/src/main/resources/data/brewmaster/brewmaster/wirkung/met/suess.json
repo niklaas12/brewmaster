@@ -1,0 +1,11 @@
+{
+  "art": "met",
+  "aroma": "suess",
+  "effekte": [
+    {
+      "effekt": "minecraft:speed",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    }
+  ]
+}

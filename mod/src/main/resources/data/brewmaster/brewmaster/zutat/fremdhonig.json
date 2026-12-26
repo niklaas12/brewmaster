@@ -1,0 +1,17 @@
+{
+  "gegenstaende": [
+    "fremde:fremdhonig"
+  ],
+  "profil": {
+    "gruppe": "honig",
+    "aromen": {
+      "suess": 0.9,
+      "blumig": 1.2
+    },
+    "ebc": 10,
+    "fluechtig": 0.6,
+    "zucker": 2.0,
+    "belastung": 1
+  },
+  "klasse": 2
+}

@@ -1,0 +1,135 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.150'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = "${mod_id}-${minecraft_version}"
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+// Automatische Tests (GameTest) - getrennt vom Mod-Code, landen nicht in der Jar
+sourceSets {
+    gametest {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+}
+configurations {
+    gametestCompileOnly.extendsFrom compileOnly
+}
+
+neoForge {
+    version = project.neo_version
+    addModdingDependenciesTo(sourceSets.gametest)
+
+    runs {
+        // Startet Mods, Registries und Datapacks, fuehrt die GameTests aus und beendet sich
+        gameTestServer {
+            type = "gameTestServer"
+            sourceSet = sourceSets.gametest
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+        // Dieselben Tests mit den uebrigen Mods, an die der Mod andockt (werkzeuge/test.sh kompat)
+        gameTestServerKompat {
+            type = "gameTestServer"
+            sourceSet = sourceSets.gametest
+            gameDirectory = file('run-kompat')
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+        // Laedt Chunks aus der Kopie einer alten Welt und meldet, was von Braumeister darin steht (werkzeuge/welt.sh)
+        weltprobe {
+            type = "server"
+            sourceSet = sourceSets.gametest
+            gameDirectory = file('run-welt')
+            systemProperty 'brewmaster.weltprobe', '1'
+            programArgument '--nogui'
+        }
+        // Unsichtbarer Client fuer Bilder von Menues und Bloecken (werkzeuge/sicht.sh)
+        client {
+            type = "client"
+            sourceSet = sourceSets.gametest
+            gameDirectory = file('run-client')
+            systemProperty 'brewmaster.sicht', providers.gradleProperty('sicht').getOrElse('')
+            programArguments.addAll '--width', '1280', '--height', '720', '--mixin.config', 'brewmaster-sicht.mixins.json'
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+            sourceSet(sourceSets.gametest)
+        }
+    }
+}
+
+// Unsere anderen Mods: die zuletzt gebauten Jars
+def neueste = { ordner, muster -> project.fileTree(ordner).files.findAll { it.name ==~ muster }.sort { it.lastModified() }.takeRight(1) }
+def botanik = neueste('../../botanik/mod/build/libs', /botanik-1\.21\.1-[0-9.]+\.jar/)
+def fremde = neueste('../../fremde/mod/build/libs', /fremde-1\.21\.1-[0-9.]+\.jar/)
+
+dependencies {
+    // Pflicht: Botanik mit Sorten, Zucht und Klima. Vorher dort "gradlew build" laufen lassen
+    implementation files(botanik)
+    // Pflicht: Let's Do Brewery, Vinery und Farm & Charm mit ihren Bibliotheken. Laufen auch im Testserver mit
+    implementation files("${modpack_mods}/architectury-13.0.12-neoforge.jar",
+            "${modpack_mods}/letsdo-foundation-neoforge-1.1.0.jar",
+            "${modpack_mods}/letsdo-farm_and_charm-neoforge-1.1.30.jar",
+            "${modpack_mods}/letsdo-brewery-neoforge-2.1.14.jar",
+            "${modpack_mods}/letsdo-vinery-neoforge-1.5.6.jar")
+    // Freiwillig: nur zum Kompilieren, der Code prueft zur Laufzeit per ModList
+    compileOnly files("${modpack_mods}/EclipticSeasons-1.21.1-neoforge-0.15.6.0.1.jar",
+            "${modpack_mods}/jei-1.21.1-neoforge-19.76.1.484.jar",
+            "${modpack_mods}/Jade-1.21.1-NeoForge-15.10.6.jar")
+}
+
+// Jars fuer den Testlauf mit weiteren Mods. Der Ordner gehoert nur diesem Lauf.
+var jarsKompat = tasks.register("jarsKompat", Sync) {
+    from(modpack_mods) {
+        // Nicht in einer Schleife: Dort gaelten die Muster fuer den ganzen Task, und die Jar aus dem anderen Ordner fehlte
+        include(['EclipticSeasons-1*', 'jei-1*', 'mezz_config-*', 'Jade-1*', 'FarmersDelight-*', 'natures_spirit-*', 'MoreSnifferFlowers-*',
+         'letsdo-herbalbrews-*', 'letsdo-wok_and_bowl-*', 'letsdo-wildernature-*', 'letsdo-bloomingnature-*', 'letsdo-beachparty-*', 'letsdo-meadow-*', 'curios-*', 'biolith-*', 'geckolib-neoforge-*'].collect { it + '.jar' })
+    }
+    // "Wesen der Fremde", unser anderer Mod: die zuletzt gebaute Jar, falls es sie gibt. Sie braucht GeckoLib
+    from fremde
+    into "run-kompat/mods"
+}
+var jarsClient = tasks.register("jarsClient", Sync) {
+    from(modpack_mods) { ['jei-1*', 'mezz_config-*', 'Jade-1*', 'natures_spirit-*', 'biolith-*', 'letsdo-bloomingnature-*', 'letsdo-alpinewhispers-*', 'letsdo-candlelight-*', 'letsdo-herbalbrews-*',
+                            'friendsandfoes-*', 'resourcefullib-*', 'YungsCaveBiomes-*', 'YungsApi-*', 'geckolib-neoforge-*', 'TerraBlender-*', 'MoreSnifferFlowers-*', 'FarmersDelight-*', 'VeggiesDelight-*'].each { include it + '.jar' } }
+    into "run-client/mods"
+}
+tasks.matching { it.name == "runClient" }.configureEach { dependsOn jarsClient }
+tasks.matching { it.name == "runGameTestServerKompat" }.configureEach { dependsOn jarsKompat }
+
+var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
+    var replaceProperties = [
+            minecraft_version: minecraft_version,
+            neo_version      : neo_version,
+            mod_id           : mod_id,
+            mod_name         : mod_name,
+            mod_version      : mod_version
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from "src/main/templates"
+    into "build/generated/sources/modMetadata"
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+// Balance-Pruefung ohne Spiel: liest die Datendateien und gibt Kennzahlen aus (wenige Sekunden)
+tasks.register("balance", JavaExec) {
+    dependsOn "gametestClasses"
+    classpath = sourceSets.gametest.runtimeClasspath
+    mainClass = "fantasyserver.brewmaster.test.Balance"
+    args = [file(project.findProperty('daten') ?: 'src/main/resources/data').absolutePath]
+}

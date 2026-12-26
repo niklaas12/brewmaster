@@ -1,0 +1,41 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "knoten": "brewmaster:block/rohr_knoten",
+  "particle": "brewmaster:block/rohr_knoten"
+ },
+ "elements": [
+  {
+   "from": [
+    4.5,
+    4.5,
+    4.5
+   ],
+   "to": [
+    11.5,
+    11.5,
+    11.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#knoten"
+    },
+    "east": {
+     "texture": "#knoten"
+    },
+    "south": {
+     "texture": "#knoten"
+    },
+    "west": {
+     "texture": "#knoten"
+    },
+    "up": {
+     "texture": "#knoten"
+    },
+    "down": {
+     "texture": "#knoten"
+    }
+   }
+  }
+ ]
+}

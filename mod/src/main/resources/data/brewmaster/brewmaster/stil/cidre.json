@@ -1,0 +1,15 @@
+{
+  "prioritaet": 6,
+  "werte": {
+    "alkohol": [
+      0.5,
+      7
+    ]
+  },
+  "haupt": [
+    "brewmaster:zutat/apfel"
+  ],
+  "arten": [
+    "obstwein"
+  ]
+}

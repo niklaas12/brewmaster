@@ -1,0 +1,41 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "alle": "brewmaster:block/kesselblech",
+  "particle": "brewmaster:block/kesselblech"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#alle"
+    },
+    "east": {
+     "texture": "#alle"
+    },
+    "south": {
+     "texture": "#alle"
+    },
+    "west": {
+     "texture": "#alle"
+    },
+    "up": {
+     "texture": "#alle"
+    },
+    "down": {
+     "texture": "#alle"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "variants": {
+  "facing=north,kruege=1": {
+   "model": "brewmaster:block/schnaps_1"
+  },
+  "facing=east,kruege=1": {
+   "model": "brewmaster:block/schnaps_1",
+   "y": 90
+  },
+  "facing=south,kruege=1": {
+   "model": "brewmaster:block/schnaps_1",
+   "y": 180
+  },
+  "facing=west,kruege=1": {
+   "model": "brewmaster:block/schnaps_1",
+   "y": 270
+  },
+  "facing=north,kruege=2": {
+   "model": "brewmaster:block/schnaps_2"
+  },
+  "facing=east,kruege=2": {
+   "model": "brewmaster:block/schnaps_2",
+   "y": 90
+  },
+  "facing=south,kruege=2": {
+   "model": "brewmaster:block/schnaps_2",
+   "y": 180
+  },
+  "facing=west,kruege=2": {
+   "model": "brewmaster:block/schnaps_2",
+   "y": 270
+  },
+  "facing=north,kruege=3": {
+   "model": "brewmaster:block/schnaps_3"
+  },
+  "facing=east,kruege=3": {
+   "model": "brewmaster:block/schnaps_3",
+   "y": 90
+  },
+  "facing=south,kruege=3": {
+   "model": "brewmaster:block/schnaps_3",
+   "y": 180
+  },
+  "facing=west,kruege=3": {
+   "model": "brewmaster:block/schnaps_3",
+   "y": 270
+  }
+ }
+}

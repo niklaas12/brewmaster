@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "minecraft:melon_slice",
+    "minecraft:melon"
+  ],
+  "profil": {
+    "gruppe": "frucht",
+    "aromen": {
+      "fruchtig": 0.7,
+      "suess": 0.6
+    },
+    "ebc": 8,
+    "fluechtig": 0.8,
+    "zucker": 0.2
+  }
+}

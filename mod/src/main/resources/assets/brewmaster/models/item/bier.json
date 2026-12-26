@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "brewmaster:item/bier",
+  "layer1": "brewmaster:item/bier_f",
+  "layer2": "brewmaster:item/bier_schaum"
+ }
+}

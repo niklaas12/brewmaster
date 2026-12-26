@@ -1,0 +1,22 @@
+{
+  "min_temperatur": 30,
+  "max_temperatur": 40,
+  "vergaerung": 0.1,
+  "alkoholgrenze": 0.5,
+  "tage": 1.5,
+  "reifung": 1.0,
+  "aromen": {
+    "sauer": 16.0
+  },
+  "farbe": 16053488,
+  "fund": {
+    "min_temperatur": 10,
+    "max_temperatur": 60,
+    "gewicht": 30,
+    "naehe": [
+      "minecraft:composter",
+      "minecraft:cauldron",
+      "meadow:wooden_cauldron"
+    ]
+  }
+}

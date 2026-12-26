@@ -1,0 +1,23 @@
+{
+  "min_temperatur": 18,
+  "max_temperatur": 24,
+  "vergaerung": 0.78,
+  "alkoholgrenze": 8.0,
+  "tage": 0.9,
+  "reifung": 0.8,
+  "aromen": {
+    "fruchtig": 2.6,
+    "wuerzig": 2.2
+  },
+  "farbe": 15784064,
+  "fund": {
+    "min_temperatur": 8,
+    "max_temperatur": 30,
+    "gewicht": 25,
+    "naehe": [
+      "minecraft:wheat",
+      "minecraft:hay_block",
+      "botanik:getreide"
+    ]
+  }
+}

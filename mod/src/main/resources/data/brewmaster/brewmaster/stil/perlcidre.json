@@ -1,0 +1,11 @@
+{
+  "prioritaet": 4,
+  "arten": [
+    "obstwein"
+  ],
+  "perlt": true,
+  "grund": [
+    "brewmaster:apfelwein",
+    "brewmaster:cidre"
+  ]
+}

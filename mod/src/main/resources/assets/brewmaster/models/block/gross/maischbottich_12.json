@@ -1,0 +1,113 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "brewmaster:block/gross_dauben",
+  "wand": "brewmaster:block/gross_dauben",
+  "rand": "minecraft:block/spruce_planks",
+  "kupfer": "minecraft:block/copper_block",
+  "eisen": "minecraft:block/anvil"
+ },
+ "elements": [
+  {
+   "from": [
+    1,
+    0,
+    0
+   ],
+   "to": [
+    4,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#wand"
+    },
+    "west": {
+     "texture": "#wand"
+    }
+   }
+  },
+  {
+   "from": [
+    0.3999999999999986,
+    11,
+    0
+   ],
+   "to": [
+    2,
+    13.5,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#kupfer"
+    },
+    "west": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    12,
+    5
+   ],
+   "to": [
+    5,
+    16,
+    11
+   ],
+   "faces": {
+    "south": {
+     "texture": "#rand"
+    },
+    "east": {
+     "texture": "#rand"
+    },
+    "north": {
+     "texture": "#rand"
+    },
+    "down": {
+     "texture": "#rand"
+    },
+    "west": {
+     "texture": "#rand"
+    }
+   }
+  },
+  {
+   "from": [
+    0.6,
+    12.5,
+    4.5
+   ],
+   "to": [
+    5.4,
+    16,
+    11.5
+   ],
+   "faces": {
+    "south": {
+     "texture": "#eisen"
+    },
+    "east": {
+     "texture": "#eisen"
+    },
+    "north": {
+     "texture": "#eisen"
+    },
+    "down": {
+     "texture": "#eisen"
+    },
+    "west": {
+     "texture": "#eisen"
+    }
+   }
+  }
+ ]
+}

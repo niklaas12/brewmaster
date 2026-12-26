@@ -1,0 +1,22 @@
+{
+  "prioritaet": 12,
+  "werte": {
+    "klar": [
+      0,
+      0
+    ],
+    "tage": [
+      0,
+      3
+    ],
+    "druck": [
+      0,
+      4
+    ]
+  },
+  "arten": [
+    "wein",
+    "obstwein"
+  ],
+  "perlt": true
+}

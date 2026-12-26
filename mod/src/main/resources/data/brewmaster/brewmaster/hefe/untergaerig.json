@@ -1,0 +1,19 @@
+{
+  "min_temperatur": 7,
+  "max_temperatur": 13,
+  "vergaerung": 0.82,
+  "alkoholgrenze": 8.5,
+  "tage": 2.0,
+  "reifung": 1.3,
+  "aromen": {
+    "malzig": 0.8
+  },
+  "farbe": 14213312,
+  "fund": {
+    "min_temperatur": -50,
+    "max_temperatur": 13,
+    "gewicht": 20,
+    "naehe": [],
+    "hoehle": true
+  }
+}

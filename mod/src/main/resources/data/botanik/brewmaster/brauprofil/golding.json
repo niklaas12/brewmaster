@@ -1,0 +1,11 @@
+{
+  "gruppe": "hopfen",
+  "aromen": {
+    "blumig": 0.6,
+    "suess": 0.5,
+    "wuerzig": 0.4
+  },
+  "ebc": 4,
+  "fluechtig": 1,
+  "bitterkraft": 6
+}

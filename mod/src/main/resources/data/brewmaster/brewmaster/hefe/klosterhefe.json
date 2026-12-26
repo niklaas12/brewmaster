@@ -1,0 +1,23 @@
+{
+  "min_temperatur": 20,
+  "max_temperatur": 28,
+  "vergaerung": 0.88,
+  "alkoholgrenze": 13.0,
+  "tage": 1.4,
+  "reifung": 1.5,
+  "aromen": {
+    "wuerzig": 3.0,
+    "fruchtig": 1.6
+  },
+  "farbe": 13146200,
+  "fund": {
+    "min_temperatur": 2,
+    "max_temperatur": 34,
+    "gewicht": 30,
+    "naehe": [
+      "minecraft:lectern",
+      "minecraft:bell",
+      "minecraft:chiseled_bookshelf"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "brewmaster:block/gross_dauben",
+  "wand": "brewmaster:block/gross_dauben",
+  "kupfer": "minecraft:block/copper_block"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    12
+   ],
+   "to": [
+    16,
+    16,
+    15
+   ],
+   "faces": {
+    "south": {
+     "texture": "#wand"
+    },
+    "north": {
+     "texture": "#wand"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    11,
+    14
+   ],
+   "to": [
+    16,
+    13.5,
+    15.600000000000001
+   ],
+   "faces": {
+    "south": {
+     "texture": "#kupfer"
+    },
+    "down": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  }
+ ]
+}

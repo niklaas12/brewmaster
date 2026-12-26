@@ -1,0 +1,15 @@
+{
+  "prioritaet": 10,
+  "leit": [
+    "blumig",
+    "fruchtig",
+    "bitter",
+    "wuerzig"
+  ],
+  "quellen": [
+    "gruppe/hopfen"
+  ],
+  "arten": [
+    "schnaps"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "minecraft:red_mushroom"
+  ],
+  "profil": {
+    "gruppe": "wild",
+    "aromen": {
+      "wuerzig": 0.7,
+      "suess": 0.2
+    },
+    "ebc": 10,
+    "fluechtig": 0.5,
+    "belastung": 5,
+    "eigenheit": "pilz"
+  }
+}

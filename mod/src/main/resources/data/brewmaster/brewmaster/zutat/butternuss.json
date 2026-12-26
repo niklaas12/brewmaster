@@ -1,0 +1,17 @@
+{
+  "gegenstaende": [
+    "minecolonies:butternut_squash"
+  ],
+  "profil": {
+    "gruppe": "gemuese",
+    "aromen": {
+      "suess": 0.9,
+      "wuerzig": 0.4
+    },
+    "ebc": 12,
+    "fluechtig": 0.5,
+    "zucker": 0.3,
+    "staerke": 0.2,
+    "belastung": 0.5
+  }
+}

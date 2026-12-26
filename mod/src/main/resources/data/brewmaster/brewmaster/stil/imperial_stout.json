@@ -1,0 +1,16 @@
+{
+  "prioritaet": 12,
+  "werte": {
+    "alkohol": [
+      8,
+      30
+    ],
+    "ebc": [
+      80,
+      250
+    ]
+  },
+  "leit": [
+    "roestig"
+  ]
+}

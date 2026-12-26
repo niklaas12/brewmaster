@@ -1,0 +1,11 @@
+{
+  "art": "schnaps",
+  "aroma": "wuerzig",
+  "effekte": [
+    {
+      "effekt": "minecraft:haste",
+      "hoechststufe": 1,
+      "dauer": 1.0
+    }
+  ]
+}

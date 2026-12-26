@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "minecraft:honey_block"
+  ],
+  "profil": {
+    "gruppe": "honig",
+    "aromen": {
+      "suess": 3.6,
+      "blumig": 3.2
+    },
+    "ebc": 32,
+    "fluechtig": 0.7,
+    "zucker": 8.8
+  },
+  "klasse": 2
+}

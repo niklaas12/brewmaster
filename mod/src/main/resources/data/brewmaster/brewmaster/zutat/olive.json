@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "natures_spirit:olives"
+  ],
+  "profil": {
+    "gruppe": "frucht",
+    "aromen": {
+      "wuerzig": 0.7,
+      "bitter": 0.4
+    },
+    "ebc": 8,
+    "fluechtig": 0.5,
+    "bitterkraft": 1.5,
+    "belastung": 3
+  }
+}

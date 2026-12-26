@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "minecraft:apple"
+  ],
+  "profil": {
+    "gruppe": "frucht",
+    "aromen": {
+      "fruchtig": 0.9,
+      "sauer": 0.4,
+      "suess": 0.3
+    },
+    "ebc": 6,
+    "fluechtig": 0.6,
+    "zucker": 0.5
+  }
+}

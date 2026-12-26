@@ -1,0 +1,409 @@
+{
+ "variants": {
+  "facing=north,teil=0": {
+   "model": "brewmaster:block/gross/gaerbottich_0"
+  },
+  "facing=east,teil=0": {
+   "model": "brewmaster:block/gross/gaerbottich_0",
+   "y": 90
+  },
+  "facing=south,teil=0": {
+   "model": "brewmaster:block/gross/gaerbottich_0",
+   "y": 180
+  },
+  "facing=west,teil=0": {
+   "model": "brewmaster:block/gross/gaerbottich_0",
+   "y": 270
+  },
+  "facing=north,teil=1": {
+   "model": "brewmaster:block/gross/gaerbottich_1"
+  },
+  "facing=east,teil=1": {
+   "model": "brewmaster:block/gross/gaerbottich_1",
+   "y": 90
+  },
+  "facing=south,teil=1": {
+   "model": "brewmaster:block/gross/gaerbottich_1",
+   "y": 180
+  },
+  "facing=west,teil=1": {
+   "model": "brewmaster:block/gross/gaerbottich_1",
+   "y": 270
+  },
+  "facing=north,teil=2": {
+   "model": "brewmaster:block/gross/gaerbottich_2"
+  },
+  "facing=east,teil=2": {
+   "model": "brewmaster:block/gross/gaerbottich_2",
+   "y": 90
+  },
+  "facing=south,teil=2": {
+   "model": "brewmaster:block/gross/gaerbottich_2",
+   "y": 180
+  },
+  "facing=west,teil=2": {
+   "model": "brewmaster:block/gross/gaerbottich_2",
+   "y": 270
+  },
+  "facing=north,teil=3": {
+   "model": "brewmaster:block/gross/gaerbottich_3"
+  },
+  "facing=east,teil=3": {
+   "model": "brewmaster:block/gross/gaerbottich_3",
+   "y": 90
+  },
+  "facing=south,teil=3": {
+   "model": "brewmaster:block/gross/gaerbottich_3",
+   "y": 180
+  },
+  "facing=west,teil=3": {
+   "model": "brewmaster:block/gross/gaerbottich_3",
+   "y": 270
+  },
+  "facing=north,teil=4": {
+   "model": "brewmaster:block/gross/gaerbottich_4"
+  },
+  "facing=east,teil=4": {
+   "model": "brewmaster:block/gross/gaerbottich_4",
+   "y": 90
+  },
+  "facing=south,teil=4": {
+   "model": "brewmaster:block/gross/gaerbottich_4",
+   "y": 180
+  },
+  "facing=west,teil=4": {
+   "model": "brewmaster:block/gross/gaerbottich_4",
+   "y": 270
+  },
+  "facing=north,teil=5": {
+   "model": "brewmaster:block/gross/gaerbottich_5"
+  },
+  "facing=east,teil=5": {
+   "model": "brewmaster:block/gross/gaerbottich_5",
+   "y": 90
+  },
+  "facing=south,teil=5": {
+   "model": "brewmaster:block/gross/gaerbottich_5",
+   "y": 180
+  },
+  "facing=west,teil=5": {
+   "model": "brewmaster:block/gross/gaerbottich_5",
+   "y": 270
+  },
+  "facing=north,teil=6": {
+   "model": "brewmaster:block/gross/gaerbottich_6"
+  },
+  "facing=east,teil=6": {
+   "model": "brewmaster:block/gross/gaerbottich_6",
+   "y": 90
+  },
+  "facing=south,teil=6": {
+   "model": "brewmaster:block/gross/gaerbottich_6",
+   "y": 180
+  },
+  "facing=west,teil=6": {
+   "model": "brewmaster:block/gross/gaerbottich_6",
+   "y": 270
+  },
+  "facing=north,teil=7": {
+   "model": "brewmaster:block/gross/gaerbottich_7"
+  },
+  "facing=east,teil=7": {
+   "model": "brewmaster:block/gross/gaerbottich_7",
+   "y": 90
+  },
+  "facing=south,teil=7": {
+   "model": "brewmaster:block/gross/gaerbottich_7",
+   "y": 180
+  },
+  "facing=west,teil=7": {
+   "model": "brewmaster:block/gross/gaerbottich_7",
+   "y": 270
+  },
+  "facing=north,teil=8": {
+   "model": "brewmaster:block/gross/gaerbottich_8"
+  },
+  "facing=east,teil=8": {
+   "model": "brewmaster:block/gross/gaerbottich_8",
+   "y": 90
+  },
+  "facing=south,teil=8": {
+   "model": "brewmaster:block/gross/gaerbottich_8",
+   "y": 180
+  },
+  "facing=west,teil=8": {
+   "model": "brewmaster:block/gross/gaerbottich_8",
+   "y": 270
+  },
+  "facing=north,teil=9": {
+   "model": "brewmaster:block/gross/gaerbottich_9"
+  },
+  "facing=east,teil=9": {
+   "model": "brewmaster:block/gross/gaerbottich_9",
+   "y": 90
+  },
+  "facing=south,teil=9": {
+   "model": "brewmaster:block/gross/gaerbottich_9",
+   "y": 180
+  },
+  "facing=west,teil=9": {
+   "model": "brewmaster:block/gross/gaerbottich_9",
+   "y": 270
+  },
+  "facing=north,teil=10": {
+   "model": "brewmaster:block/gross/gaerbottich_10"
+  },
+  "facing=east,teil=10": {
+   "model": "brewmaster:block/gross/gaerbottich_10",
+   "y": 90
+  },
+  "facing=south,teil=10": {
+   "model": "brewmaster:block/gross/gaerbottich_10",
+   "y": 180
+  },
+  "facing=west,teil=10": {
+   "model": "brewmaster:block/gross/gaerbottich_10",
+   "y": 270
+  },
+  "facing=north,teil=11": {
+   "model": "brewmaster:block/gross/gaerbottich_11"
+  },
+  "facing=east,teil=11": {
+   "model": "brewmaster:block/gross/gaerbottich_11",
+   "y": 90
+  },
+  "facing=south,teil=11": {
+   "model": "brewmaster:block/gross/gaerbottich_11",
+   "y": 180
+  },
+  "facing=west,teil=11": {
+   "model": "brewmaster:block/gross/gaerbottich_11",
+   "y": 270
+  },
+  "facing=north,teil=12": {
+   "model": "brewmaster:block/gross/gaerbottich_12"
+  },
+  "facing=east,teil=12": {
+   "model": "brewmaster:block/gross/gaerbottich_12",
+   "y": 90
+  },
+  "facing=south,teil=12": {
+   "model": "brewmaster:block/gross/gaerbottich_12",
+   "y": 180
+  },
+  "facing=west,teil=12": {
+   "model": "brewmaster:block/gross/gaerbottich_12",
+   "y": 270
+  },
+  "facing=north,teil=13": {
+   "model": "brewmaster:block/gross/gaerbottich_13"
+  },
+  "facing=east,teil=13": {
+   "model": "brewmaster:block/gross/gaerbottich_13",
+   "y": 90
+  },
+  "facing=south,teil=13": {
+   "model": "brewmaster:block/gross/gaerbottich_13",
+   "y": 180
+  },
+  "facing=west,teil=13": {
+   "model": "brewmaster:block/gross/gaerbottich_13",
+   "y": 270
+  },
+  "facing=north,teil=14": {
+   "model": "brewmaster:block/gross/gaerbottich_14"
+  },
+  "facing=east,teil=14": {
+   "model": "brewmaster:block/gross/gaerbottich_14",
+   "y": 90
+  },
+  "facing=south,teil=14": {
+   "model": "brewmaster:block/gross/gaerbottich_14",
+   "y": 180
+  },
+  "facing=west,teil=14": {
+   "model": "brewmaster:block/gross/gaerbottich_14",
+   "y": 270
+  },
+  "facing=north,teil=15": {
+   "model": "brewmaster:block/gross/gaerbottich_15"
+  },
+  "facing=east,teil=15": {
+   "model": "brewmaster:block/gross/gaerbottich_15",
+   "y": 90
+  },
+  "facing=south,teil=15": {
+   "model": "brewmaster:block/gross/gaerbottich_15",
+   "y": 180
+  },
+  "facing=west,teil=15": {
+   "model": "brewmaster:block/gross/gaerbottich_15",
+   "y": 270
+  },
+  "facing=north,teil=16": {
+   "model": "brewmaster:block/gross/gaerbottich_16"
+  },
+  "facing=east,teil=16": {
+   "model": "brewmaster:block/gross/gaerbottich_16",
+   "y": 90
+  },
+  "facing=south,teil=16": {
+   "model": "brewmaster:block/gross/gaerbottich_16",
+   "y": 180
+  },
+  "facing=west,teil=16": {
+   "model": "brewmaster:block/gross/gaerbottich_16",
+   "y": 270
+  },
+  "facing=north,teil=17": {
+   "model": "brewmaster:block/gross/gaerbottich_17"
+  },
+  "facing=east,teil=17": {
+   "model": "brewmaster:block/gross/gaerbottich_17",
+   "y": 90
+  },
+  "facing=south,teil=17": {
+   "model": "brewmaster:block/gross/gaerbottich_17",
+   "y": 180
+  },
+  "facing=west,teil=17": {
+   "model": "brewmaster:block/gross/gaerbottich_17",
+   "y": 270
+  },
+  "facing=north,teil=18": {
+   "model": "brewmaster:block/gross/gaerbottich_18"
+  },
+  "facing=east,teil=18": {
+   "model": "brewmaster:block/gross/gaerbottich_18",
+   "y": 90
+  },
+  "facing=south,teil=18": {
+   "model": "brewmaster:block/gross/gaerbottich_18",
+   "y": 180
+  },
+  "facing=west,teil=18": {
+   "model": "brewmaster:block/gross/gaerbottich_18",
+   "y": 270
+  },
+  "facing=north,teil=19": {
+   "model": "brewmaster:block/gross/gaerbottich_19"
+  },
+  "facing=east,teil=19": {
+   "model": "brewmaster:block/gross/gaerbottich_19",
+   "y": 90
+  },
+  "facing=south,teil=19": {
+   "model": "brewmaster:block/gross/gaerbottich_19",
+   "y": 180
+  },
+  "facing=west,teil=19": {
+   "model": "brewmaster:block/gross/gaerbottich_19",
+   "y": 270
+  },
+  "facing=north,teil=20": {
+   "model": "brewmaster:block/gross/gaerbottich_20"
+  },
+  "facing=east,teil=20": {
+   "model": "brewmaster:block/gross/gaerbottich_20",
+   "y": 90
+  },
+  "facing=south,teil=20": {
+   "model": "brewmaster:block/gross/gaerbottich_20",
+   "y": 180
+  },
+  "facing=west,teil=20": {
+   "model": "brewmaster:block/gross/gaerbottich_20",
+   "y": 270
+  },
+  "facing=north,teil=21": {
+   "model": "brewmaster:block/gross/gaerbottich_21"
+  },
+  "facing=east,teil=21": {
+   "model": "brewmaster:block/gross/gaerbottich_21",
+   "y": 90
+  },
+  "facing=south,teil=21": {
+   "model": "brewmaster:block/gross/gaerbottich_21",
+   "y": 180
+  },
+  "facing=west,teil=21": {
+   "model": "brewmaster:block/gross/gaerbottich_21",
+   "y": 270
+  },
+  "facing=north,teil=22": {
+   "model": "brewmaster:block/gross/gaerbottich_22"
+  },
+  "facing=east,teil=22": {
+   "model": "brewmaster:block/gross/gaerbottich_22",
+   "y": 90
+  },
+  "facing=south,teil=22": {
+   "model": "brewmaster:block/gross/gaerbottich_22",
+   "y": 180
+  },
+  "facing=west,teil=22": {
+   "model": "brewmaster:block/gross/gaerbottich_22",
+   "y": 270
+  },
+  "facing=north,teil=23": {
+   "model": "brewmaster:block/gross/gaerbottich_23"
+  },
+  "facing=east,teil=23": {
+   "model": "brewmaster:block/gross/gaerbottich_23",
+   "y": 90
+  },
+  "facing=south,teil=23": {
+   "model": "brewmaster:block/gross/gaerbottich_23",
+   "y": 180
+  },
+  "facing=west,teil=23": {
+   "model": "brewmaster:block/gross/gaerbottich_23",
+   "y": 270
+  },
+  "facing=north,teil=24": {
+   "model": "brewmaster:block/gross/gaerbottich_24"
+  },
+  "facing=east,teil=24": {
+   "model": "brewmaster:block/gross/gaerbottich_24",
+   "y": 90
+  },
+  "facing=south,teil=24": {
+   "model": "brewmaster:block/gross/gaerbottich_24",
+   "y": 180
+  },
+  "facing=west,teil=24": {
+   "model": "brewmaster:block/gross/gaerbottich_24",
+   "y": 270
+  },
+  "facing=north,teil=25": {
+   "model": "brewmaster:block/gross/gaerbottich_25"
+  },
+  "facing=east,teil=25": {
+   "model": "brewmaster:block/gross/gaerbottich_25",
+   "y": 90
+  },
+  "facing=south,teil=25": {
+   "model": "brewmaster:block/gross/gaerbottich_25",
+   "y": 180
+  },
+  "facing=west,teil=25": {
+   "model": "brewmaster:block/gross/gaerbottich_25",
+   "y": 270
+  },
+  "facing=north,teil=26": {
+   "model": "brewmaster:block/gross/gaerbottich_26"
+  },
+  "facing=east,teil=26": {
+   "model": "brewmaster:block/gross/gaerbottich_26",
+   "y": 90
+  },
+  "facing=south,teil=26": {
+   "model": "brewmaster:block/gross/gaerbottich_26",
+   "y": 180
+  },
+  "facing=west,teil=26": {
+   "model": "brewmaster:block/gross/gaerbottich_26",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "brewmaster:block/pumpe"
+  },
+  "facing=east": {
+   "model": "brewmaster:block/pumpe",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "brewmaster:block/pumpe",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "brewmaster:block/pumpe",
+   "y": 270
+  },
+  "facing=up": {
+   "model": "brewmaster:block/pumpe",
+   "x": 270
+  },
+  "facing=down": {
+   "model": "brewmaster:block/pumpe",
+   "x": 90
+  }
+ }
+}

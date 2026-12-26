@@ -1,0 +1,16 @@
+{
+  "prioritaet": 7,
+  "arten": [
+    "wein"
+  ],
+  "perlt": true,
+  "grund": [
+    "brewmaster:eiswein",
+    "brewmaster:muskateller_eiswein",
+    "brewmaster:riesling_eiswein",
+    "brewmaster:spaetburgunder_eiswein",
+    "brewmaster:dornfelder_eiswein",
+    "brewmaster:traminer_eiswein",
+    "brewmaster:mitternachtsrebe_eiswein"
+  ]
+}

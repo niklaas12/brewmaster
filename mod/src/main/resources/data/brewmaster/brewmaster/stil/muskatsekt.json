@@ -1,0 +1,11 @@
+{
+  "prioritaet": 5,
+  "arten": [
+    "wein"
+  ],
+  "perlt": true,
+  "grund": [
+    "brewmaster:muskateller",
+    "brewmaster:muskateller_spaetlese"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "gegenstaende": [
+    "natures_spirit:coconut",
+    "natures_spirit:coconut_half",
+    "beachparty:coconut",
+    "beachparty:coconut_open"
+  ],
+  "profil": {
+    "gruppe": "frucht",
+    "aromen": {
+      "suess": 1.0,
+      "fruchtig": 0.4
+    },
+    "ebc": 2,
+    "fluechtig": 0.3,
+    "zucker": 0.25
+  }
+}

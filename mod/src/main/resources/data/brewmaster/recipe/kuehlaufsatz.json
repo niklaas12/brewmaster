@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CEC",
+    "E E",
+    "CEC"
+  ],
+  "key": {
+    "C": {
+      "tag": "c:ingots/copper"
+    },
+    "E": {
+      "item": "minecraft:ice"
+    }
+  },
+  "result": {
+    "id": "brewmaster:kuehlaufsatz",
+    "count": 1
+  }
+}

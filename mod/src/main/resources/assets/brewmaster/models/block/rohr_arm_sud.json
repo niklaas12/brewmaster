@@ -1,0 +1,113 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "rohr": "brewmaster:block/rohr_sud",
+  "particle": "brewmaster:block/rohr_sud",
+  "rand": "minecraft:block/copper_block"
+ },
+ "elements": [
+  {
+   "from": [
+    5,
+    5,
+    0
+   ],
+   "to": [
+    11,
+    11,
+    5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rohr",
+     "uv": [
+      5,
+      5,
+      11,
+      11
+     ]
+    },
+    "east": {
+     "texture": "#rohr"
+    },
+    "west": {
+     "texture": "#rohr"
+    },
+    "up": {
+     "texture": "#rohr"
+    },
+    "down": {
+     "texture": "#rohr"
+    }
+   }
+  },
+  {
+   "from": [
+    4.6,
+    4.6,
+    0
+   ],
+   "to": [
+    11.4,
+    11.4,
+    1
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    },
+    "east": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    },
+    "south": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    },
+    "west": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    },
+    "up": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    },
+    "down": {
+     "texture": "#rand",
+     "uv": [
+      4,
+      4,
+      11,
+      5
+     ]
+    }
+   }
+  }
+ ]
+}

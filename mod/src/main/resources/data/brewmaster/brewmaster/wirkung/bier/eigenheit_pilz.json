@@ -1,0 +1,15 @@
+{
+  "eigenheit": "pilz",
+  "effekte": [
+    {
+      "effekt": "minecraft:slow_falling",
+      "hoechststufe": 0,
+      "dauer": 0.4
+    },
+    {
+      "effekt": "minecraft:nausea",
+      "hoechststufe": 0,
+      "dauer": 0.05
+    }
+  ]
+}

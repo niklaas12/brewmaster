@@ -1,0 +1,16 @@
+{
+  "bloecke": [
+    "brewmaster:malztenne",
+    "brewmaster:darre",
+    "brewmaster:maischbottich",
+    "brewmaster:sudkessel",
+    "brewmaster:gaerbottich",
+    "brewmaster:reifefass",
+    "brewmaster:kelter",
+    "brewmaster:brennblase",
+    "brewmaster:ruettelpult"
+  ],
+  "gewicht": 3,
+  "kategorie": "werkstatt",
+  "deckel_pro_chunk": 8
+}

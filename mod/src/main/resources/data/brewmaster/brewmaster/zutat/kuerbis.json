@@ -1,0 +1,19 @@
+{
+  "gegenstaende": [
+    "minecraft:pumpkin",
+    "minecraft:carved_pumpkin",
+    "#c:crops/pumpkin"
+  ],
+  "profil": {
+    "gruppe": "gemuese",
+    "aromen": {
+      "suess": 0.8,
+      "wuerzig": 0.7
+    },
+    "ebc": 14,
+    "fluechtig": 0.5,
+    "zucker": 0.3,
+    "staerke": 0.3,
+    "belastung": 0.5
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "prioritaet": 6,
+  "werte": {
+    "ebc": [
+      50,
+      250
+    ],
+    "alkohol": [
+      3,
+      8
+    ]
+  },
+  "hefen": [
+    "brewmaster:obergaerig",
+    "brewmaster:kveik",
+    "brewmaster:backhefe"
+  ],
+  "leit": [
+    "malzig",
+    "suess",
+    "roestig"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "welle": "brewmaster:block/welle",
+  "particle": "brewmaster:block/welle"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    6,
+    6
+   ],
+   "to": [
+    16,
+    10,
+    10
+   ],
+   "faces": {
+    "north": {
+     "texture": "#welle",
+     "uv": [
+      0,
+      6,
+      16,
+      10
+     ]
+    },
+    "east": {
+     "texture": "#welle",
+     "uv": [
+      0,
+      6,
+      16,
+      10
+     ]
+    },
+    "south": {
+     "texture": "#welle",
+     "uv": [
+      0,
+      6,
+      16,
+      10
+     ]
+    },
+    "west": {
+     "texture": "#welle",
+     "uv": [
+      0,
+      6,
+      16,
+      10
+     ]
+    },
+    "up": {
+     "texture": "#welle",
+     "uv": [
+      0,
+      6,
+      16,
+      10
+     ]
+    },
+    "down": {
+     "texture": "#welle",
+     "uv": [
+      0,
+      6,
+      16,
+      10
+     ]
+    }
+   }
+  }
+ ]
+}

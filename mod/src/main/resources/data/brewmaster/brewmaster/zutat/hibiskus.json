@@ -1,0 +1,14 @@
+{
+  "gegenstaende": [
+    "herbalbrews:hibiscus"
+  ],
+  "profil": {
+    "gruppe": "kraut",
+    "aromen": {
+      "blumig": 0.9,
+      "sauer": 0.9
+    },
+    "ebc": 24,
+    "fluechtig": 0.5
+  }
+}

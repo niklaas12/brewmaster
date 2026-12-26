@@ -1,0 +1,11 @@
+{
+  "art": "schnaps",
+  "aroma": "rauchig",
+  "effekte": [
+    {
+      "effekt": "minecraft:invisibility",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    }
+  ]
+}

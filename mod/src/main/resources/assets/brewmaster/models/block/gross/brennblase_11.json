@@ -1,0 +1,135 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "minecraft:block/cut_copper",
+  "eisen": "minecraft:block/anvil",
+  "blatt": "brewmaster:block/zifferblatt",
+  "messing": "brewmaster:block/messing"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    10.5,
+    12.2
+   ],
+   "to": [
+    0.7999999999999972,
+    13,
+    14
+   ],
+   "faces": {
+    "up": {
+     "texture": "#messing"
+    },
+    "east": {
+     "texture": "#messing"
+    },
+    "down": {
+     "texture": "#messing"
+    },
+    "north": {
+     "texture": "#messing"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    10.5,
+    14
+   ],
+   "to": [
+    0.7999999999999972,
+    13,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#messing"
+    },
+    "down": {
+     "texture": "#messing"
+    },
+    "up": {
+     "texture": "#messing"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    11,
+    15.3
+   ],
+   "to": [
+    15.700000000000003,
+    13.5,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#eisen"
+    },
+    "north": {
+     "texture": "#eisen"
+    },
+    "down": {
+     "texture": "#eisen"
+    },
+    "up": {
+     "texture": "#eisen"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    0,
+    14.6
+   ],
+   "to": [
+    12,
+    7,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#messing"
+    },
+    "north": {
+     "texture": "#messing"
+    },
+    "west": {
+     "texture": "#messing"
+    },
+    "up": {
+     "texture": "#messing"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    0,
+    14.2
+   ],
+   "to": [
+    11,
+    6,
+    14.6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#blatt",
+     "uv": [
+      0,
+      0,
+      8,
+      8
+     ]
+    }
+   }
+  }
+ ]
+}

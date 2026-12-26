@@ -1,0 +1,14 @@
+{
+  "gegenstaende": [
+    "#minecraft:oak_logs"
+  ],
+  "profil": {
+    "gruppe": "holz",
+    "aromen": {
+      "suess": 0.6,
+      "wuerzig": 0.4
+    },
+    "ebc": 3,
+    "fluechtig": 0
+  }
+}

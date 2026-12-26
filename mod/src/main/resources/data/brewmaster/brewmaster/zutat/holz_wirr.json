@@ -1,0 +1,14 @@
+{
+  "gegenstaende": [
+    "#minecraft:warped_stems"
+  ],
+  "profil": {
+    "gruppe": "holz",
+    "aromen": {
+      "blumig": 0.7,
+      "sauer": 0.5
+    },
+    "ebc": 3,
+    "fluechtig": 0
+  }
+}

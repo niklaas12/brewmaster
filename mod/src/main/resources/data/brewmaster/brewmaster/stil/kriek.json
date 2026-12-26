@@ -1,0 +1,11 @@
+{
+  "prioritaet": 17,
+  "hefen": [
+    "brewmaster:wildhefe"
+  ],
+  "quellen": [
+    "gruppe/beere",
+    "gruppe/frucht",
+    "gruppe/traube"
+  ]
+}

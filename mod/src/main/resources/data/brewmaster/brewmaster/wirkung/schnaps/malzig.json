@@ -1,0 +1,11 @@
+{
+  "art": "schnaps",
+  "aroma": "malzig",
+  "effekte": [
+    {
+      "effekt": "minecraft:strength",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    }
+  ]
+}

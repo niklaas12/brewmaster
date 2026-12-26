@@ -1,0 +1,331 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "eisen": "minecraft:block/anvil",
+  "kupfer": "minecraft:block/copper_block",
+  "rand": "minecraft:block/copper_block",
+  "particle": "minecraft:block/anvil"
+ },
+ "elements": [
+  {
+   "from": [
+    1,
+    0,
+    1
+   ],
+   "to": [
+    15,
+    2,
+    15
+   ],
+   "faces": {
+    "north": {
+     "texture": "#eisen"
+    },
+    "east": {
+     "texture": "#eisen"
+    },
+    "south": {
+     "texture": "#eisen"
+    },
+    "west": {
+     "texture": "#eisen"
+    },
+    "up": {
+     "texture": "#eisen"
+    },
+    "down": {
+     "texture": "#eisen"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    2,
+    3
+   ],
+   "to": [
+    6,
+    11,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#kupfer"
+    },
+    "east": {
+     "texture": "#kupfer"
+    },
+    "south": {
+     "texture": "#kupfer"
+    },
+    "west": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    },
+    "down": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    1.5,
+    9.5,
+    2.5
+   ],
+   "to": [
+    6.5,
+    11,
+    9.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rand"
+    },
+    "east": {
+     "texture": "#rand"
+    },
+    "south": {
+     "texture": "#rand"
+    },
+    "west": {
+     "texture": "#rand"
+    },
+    "up": {
+     "texture": "#rand"
+    },
+    "down": {
+     "texture": "#rand"
+    }
+   }
+  },
+  {
+   "from": [
+    10,
+    2,
+    3
+   ],
+   "to": [
+    14,
+    11,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#eisen"
+    },
+    "east": {
+     "texture": "#eisen"
+    },
+    "south": {
+     "texture": "#eisen"
+    },
+    "west": {
+     "texture": "#eisen"
+    },
+    "up": {
+     "texture": "#eisen"
+    },
+    "down": {
+     "texture": "#eisen"
+    }
+   }
+  },
+  {
+   "from": [
+    9.4,
+    3,
+    2.4
+   ],
+   "to": [
+    14.6,
+    3.8,
+    9.6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#eisen"
+    },
+    "east": {
+     "texture": "#eisen"
+    },
+    "south": {
+     "texture": "#eisen"
+    },
+    "west": {
+     "texture": "#eisen"
+    },
+    "up": {
+     "texture": "#eisen"
+    },
+    "down": {
+     "texture": "#eisen"
+    }
+   }
+  },
+  {
+   "from": [
+    9.4,
+    5,
+    2.4
+   ],
+   "to": [
+    14.6,
+    5.8,
+    9.6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#eisen"
+    },
+    "east": {
+     "texture": "#eisen"
+    },
+    "south": {
+     "texture": "#eisen"
+    },
+    "west": {
+     "texture": "#eisen"
+    },
+    "up": {
+     "texture": "#eisen"
+    },
+    "down": {
+     "texture": "#eisen"
+    }
+   }
+  },
+  {
+   "from": [
+    9.4,
+    7,
+    2.4
+   ],
+   "to": [
+    14.6,
+    7.8,
+    9.6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#eisen"
+    },
+    "east": {
+     "texture": "#eisen"
+    },
+    "south": {
+     "texture": "#eisen"
+    },
+    "west": {
+     "texture": "#eisen"
+    },
+    "up": {
+     "texture": "#eisen"
+    },
+    "down": {
+     "texture": "#eisen"
+    }
+   }
+  },
+  {
+   "from": [
+    9.4,
+    9,
+    2.4
+   ],
+   "to": [
+    14.6,
+    9.8,
+    9.6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#eisen"
+    },
+    "east": {
+     "texture": "#eisen"
+    },
+    "south": {
+     "texture": "#eisen"
+    },
+    "west": {
+     "texture": "#eisen"
+    },
+    "up": {
+     "texture": "#eisen"
+    },
+    "down": {
+     "texture": "#eisen"
+    }
+   }
+  },
+  {
+   "from": [
+    5.5,
+    2,
+    1.6
+   ],
+   "to": [
+    10.5,
+    10.5,
+    3.2
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rand"
+    },
+    "east": {
+     "texture": "#rand"
+    },
+    "south": {
+     "texture": "#rand"
+    },
+    "west": {
+     "texture": "#rand"
+    },
+    "up": {
+     "texture": "#rand"
+    },
+    "down": {
+     "texture": "#rand"
+    }
+   }
+  },
+  {
+   "from": [
+    5.5,
+    2,
+    10.4
+   ],
+   "to": [
+    10.5,
+    10.5,
+    12.0
+   ],
+   "faces": {
+    "north": {
+     "texture": "#rand"
+    },
+    "east": {
+     "texture": "#rand"
+    },
+    "south": {
+     "texture": "#rand"
+    },
+    "west": {
+     "texture": "#rand"
+    },
+    "up": {
+     "texture": "#rand"
+    },
+    "down": {
+     "texture": "#rand"
+    }
+   }
+  }
+ ]
+}

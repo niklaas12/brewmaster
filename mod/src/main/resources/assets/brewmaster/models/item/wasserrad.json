@@ -1,0 +1,60 @@
+{
+ "parent": "brewmaster:block/teil/rad",
+ "display": {
+  "gui": {
+   "rotation": [
+    20,
+    60,
+    0
+   ],
+   "scale": [
+    0.36,
+    0.36,
+    0.36
+   ]
+  },
+  "ground": {
+   "scale": [
+    0.216,
+    0.216,
+    0.216
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    90,
+    0
+   ],
+   "scale": [
+    0.36,
+    0.36,
+    0.36
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    75,
+    45,
+    0
+   ],
+   "scale": [
+    0.216,
+    0.216,
+    0.216
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "scale": [
+    0.216,
+    0.216,
+    0.216
+   ]
+  }
+ }
+}

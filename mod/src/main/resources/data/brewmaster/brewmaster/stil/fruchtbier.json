@@ -1,0 +1,12 @@
+{
+  "prioritaet": 10,
+  "leit": [
+    "fruchtig",
+    "sauer"
+  ],
+  "quellen": [
+    "gruppe/beere",
+    "gruppe/frucht",
+    "gruppe/traube"
+  ]
+}

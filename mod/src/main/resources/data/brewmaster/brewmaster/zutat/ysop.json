@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "bloomingnature:hyssop"
+  ],
+  "profil": {
+    "gruppe": "kraut",
+    "aromen": {
+      "wuerzig": 0.8,
+      "blumig": 0.6
+    },
+    "ebc": 3,
+    "fluechtig": 0.5,
+    "bitterkraft": 3,
+    "hitze": 0.2
+  }
+}

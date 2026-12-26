@@ -1,0 +1,172 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "minecraft:block/cut_copper",
+  "kupfer": "minecraft:block/cut_copper",
+  "rand": "minecraft:block/copper_block",
+  "eisen": "minecraft:block/anvil"
+ },
+ "elements": [
+  {
+   "from": [
+    4,
+    0,
+    0
+   ],
+   "to": [
+    7,
+    3,
+    1
+   ],
+   "faces": {
+    "south": {
+     "texture": "#eisen"
+    },
+    "east": {
+     "texture": "#eisen"
+    },
+    "west": {
+     "texture": "#eisen"
+    },
+    "up": {
+     "texture": "#eisen"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    0,
+    15
+   ],
+   "to": [
+    7,
+    3,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#eisen"
+    },
+    "north": {
+     "texture": "#eisen"
+    },
+    "west": {
+     "texture": "#eisen"
+    },
+    "up": {
+     "texture": "#eisen"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    2,
+    0
+   ],
+   "to": [
+    6,
+    4.5,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#rand"
+    },
+    "down": {
+     "texture": "#rand"
+    },
+    "west": {
+     "texture": "#rand"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    6.5,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#kupfer"
+    },
+    "west": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    6.5,
+    6.5,
+    0
+   ],
+   "to": [
+    16,
+    8.5,
+    16
+   ],
+   "faces": {
+    "west": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    11,
+    8.5,
+    0
+   ],
+   "to": [
+    16,
+    10.5,
+    16
+   ],
+   "faces": {
+    "west": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    15,
+    10.5,
+    0
+   ],
+   "to": [
+    16,
+    12,
+    16
+   ],
+   "faces": {
+    "west": {
+     "texture": "#rand"
+    },
+    "up": {
+     "texture": "#rand"
+    }
+   }
+  }
+ ]
+}

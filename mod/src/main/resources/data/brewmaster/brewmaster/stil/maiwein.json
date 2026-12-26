@@ -1,0 +1,15 @@
+{
+  "prioritaet": 11,
+  "werte": {
+    "rot": [
+      0,
+      8
+    ]
+  },
+  "quellen": [
+    "botanik:sorte/waldmeister"
+  ],
+  "arten": [
+    "wein"
+  ]
+}

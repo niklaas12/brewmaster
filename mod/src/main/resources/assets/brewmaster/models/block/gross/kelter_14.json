@@ -1,0 +1,103 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "brewmaster:block/gross_dauben",
+  "rand": "minecraft:block/spruce_planks",
+  "korb": "brewmaster:block/korb",
+  "eisen": "minecraft:block/anvil"
+ },
+ "elements": [
+  {
+   "from": [
+    7,
+    0,
+    0
+   ],
+   "to": [
+    9,
+    13,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#korb"
+    },
+    "west": {
+     "texture": "#korb"
+    },
+    "up": {
+     "texture": "#rand"
+    }
+   }
+  },
+  {
+   "from": [
+    8,
+    0,
+    0
+   ],
+   "to": [
+    9.700000000000003,
+    1,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#eisen"
+    },
+    "up": {
+     "texture": "#eisen"
+    }
+   }
+  },
+  {
+   "from": [
+    8,
+    9,
+    0
+   ],
+   "to": [
+    9.700000000000003,
+    11,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#eisen"
+    },
+    "down": {
+     "texture": "#eisen"
+    },
+    "up": {
+     "texture": "#eisen"
+    }
+   }
+  },
+  {
+   "from": [
+    10,
+    0,
+    5
+   ],
+   "to": [
+    15,
+    16,
+    11
+   ],
+   "faces": {
+    "east": {
+     "texture": "#rand"
+    },
+    "south": {
+     "texture": "#rand"
+    },
+    "north": {
+     "texture": "#rand"
+    },
+    "west": {
+     "texture": "#rand"
+    }
+   }
+  }
+ ]
+}

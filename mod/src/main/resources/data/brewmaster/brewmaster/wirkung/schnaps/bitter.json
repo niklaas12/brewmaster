@@ -1,0 +1,11 @@
+{
+  "art": "schnaps",
+  "aroma": "bitter",
+  "effekte": [
+    {
+      "effekt": "brewmaster:magenputzer",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    }
+  ]
+}

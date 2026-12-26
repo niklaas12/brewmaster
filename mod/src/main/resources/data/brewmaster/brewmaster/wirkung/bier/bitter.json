@@ -1,0 +1,10 @@
+{
+  "aroma": "bitter",
+  "effekte": [
+    {
+      "effekt": "brewery:stoutheart",
+      "hoechststufe": 2,
+      "dauer": 1.0
+    }
+  ]
+}

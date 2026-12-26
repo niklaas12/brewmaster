@@ -1,0 +1,10 @@
+{
+  "aroma": "sauer",
+  "effekte": [
+    {
+      "effekt": "farm_and_charm:rested",
+      "hoechststufe": 2,
+      "dauer": 1.0
+    }
+  ]
+}

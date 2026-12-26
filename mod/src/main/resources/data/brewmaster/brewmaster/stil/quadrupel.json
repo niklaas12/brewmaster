@@ -1,0 +1,16 @@
+{
+  "prioritaet": 8,
+  "werte": {
+    "ebc": [
+      26,
+      250
+    ],
+    "alkohol": [
+      9,
+      30
+    ]
+  },
+  "hefen": [
+    "brewmaster:klosterhefe"
+  ]
+}

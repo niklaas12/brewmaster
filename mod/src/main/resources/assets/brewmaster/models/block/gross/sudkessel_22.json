@@ -1,0 +1,186 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "minecraft:block/cut_copper",
+  "kupfer": "minecraft:block/cut_copper",
+  "rand": "minecraft:block/copper_block",
+  "messing": "brewmaster:block/messing"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    6.5,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    6.5,
+    0
+   ],
+   "to": [
+    16,
+    8.5,
+    16
+   ],
+   "faces": {
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    8.5,
+    0
+   ],
+   "to": [
+    16,
+    10.5,
+    16
+   ],
+   "faces": {
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    10.5,
+    0
+   ],
+   "to": [
+    16,
+    12,
+    16
+   ],
+   "faces": {
+    "up": {
+     "texture": "#rand"
+    }
+   }
+  },
+  {
+   "from": [
+    2.5,
+    12,
+    2.5
+   ],
+   "to": [
+    13.5,
+    16,
+    4.5
+   ],
+   "faces": {
+    "south": {
+     "texture": "#messing"
+    },
+    "east": {
+     "texture": "#messing"
+    },
+    "north": {
+     "texture": "#messing"
+    },
+    "west": {
+     "texture": "#messing"
+    },
+    "up": {
+     "texture": "#messing"
+    }
+   }
+  },
+  {
+   "from": [
+    2.5,
+    12,
+    4.5
+   ],
+   "to": [
+    4.5,
+    16,
+    11.5
+   ],
+   "faces": {
+    "east": {
+     "texture": "#messing"
+    },
+    "west": {
+     "texture": "#messing"
+    },
+    "up": {
+     "texture": "#messing"
+    }
+   }
+  },
+  {
+   "from": [
+    11.5,
+    12,
+    4.5
+   ],
+   "to": [
+    13.5,
+    16,
+    11.5
+   ],
+   "faces": {
+    "east": {
+     "texture": "#messing"
+    },
+    "west": {
+     "texture": "#messing"
+    },
+    "up": {
+     "texture": "#messing"
+    }
+   }
+  },
+  {
+   "from": [
+    2.5,
+    12,
+    11.5
+   ],
+   "to": [
+    13.5,
+    16,
+    13.5
+   ],
+   "faces": {
+    "south": {
+     "texture": "#messing"
+    },
+    "east": {
+     "texture": "#messing"
+    },
+    "north": {
+     "texture": "#messing"
+    },
+    "west": {
+     "texture": "#messing"
+    },
+    "up": {
+     "texture": "#messing"
+    }
+   }
+  }
+ ]
+}

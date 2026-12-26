@@ -1,0 +1,7 @@
+{
+  "pflanzen": [
+    "minecraft:beetroots",
+    "farm_and_charm:wild_beetroots"
+  ],
+  "name": "zutat.brewmaster.rote_bete"
+}

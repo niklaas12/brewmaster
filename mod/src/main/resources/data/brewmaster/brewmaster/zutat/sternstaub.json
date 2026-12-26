@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "fremde:sternstaub"
+  ],
+  "profil": {
+    "gruppe": "wild",
+    "aromen": {
+      "blumig": 0.9,
+      "suess": 0.4
+    },
+    "ebc": 3,
+    "fluechtig": 0.5,
+    "belastung": 4,
+    "eigenheit": "leuchten"
+  }
+}

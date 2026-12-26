@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "fremde:wolkenflaum"
+  ],
+  "profil": {
+    "gruppe": "wild",
+    "aromen": {
+      "suess": 0.7,
+      "blumig": 0.5
+    },
+    "ebc": 1,
+    "fluechtig": 0.7,
+    "belastung": 4,
+    "eigenheit": "wolke"
+  }
+}

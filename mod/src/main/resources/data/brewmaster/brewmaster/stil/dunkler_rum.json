@@ -1,0 +1,15 @@
+{
+  "prioritaet": 9,
+  "quellen": [
+    "gruppe/holz"
+  ],
+  "haupt": [
+    "gruppe/suess"
+  ],
+  "arten": [
+    "schnaps"
+  ],
+  "basis": [
+    "obstwein"
+  ]
+}

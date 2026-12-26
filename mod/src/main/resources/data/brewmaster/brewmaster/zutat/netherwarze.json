@@ -1,0 +1,17 @@
+{
+  "gegenstaende": [
+    "minecraft:nether_wart"
+  ],
+  "profil": {
+    "gruppe": "wild",
+    "aromen": {
+      "wuerzig": 0.8,
+      "bitter": 0.5
+    },
+    "ebc": 40,
+    "fluechtig": 0.5,
+    "bitterkraft": 5,
+    "belastung": 5,
+    "eigenheit": "nether"
+  }
+}

@@ -1,0 +1,314 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "minecraft:block/cut_copper",
+  "kupfer": "minecraft:block/cut_copper",
+  "rand": "minecraft:block/copper_block",
+  "eisen": "minecraft:block/anvil"
+ },
+ "elements": [
+  {
+   "from": [
+    9,
+    0,
+    14
+   ],
+   "to": [
+    12,
+    3,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#eisen"
+    },
+    "north": {
+     "texture": "#eisen"
+    },
+    "west": {
+     "texture": "#eisen"
+    },
+    "up": {
+     "texture": "#eisen"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    2,
+    1
+   ],
+   "to": [
+    11,
+    4.5,
+    5
+   ],
+   "faces": {
+    "east": {
+     "texture": "#rand"
+    },
+    "north": {
+     "texture": "#rand"
+    },
+    "down": {
+     "texture": "#rand"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    2,
+    5
+   ],
+   "to": [
+    15,
+    4.5,
+    6
+   ],
+   "faces": {
+    "south": {
+     "texture": "#rand"
+    },
+    "east": {
+     "texture": "#rand"
+    },
+    "north": {
+     "texture": "#rand"
+    },
+    "down": {
+     "texture": "#rand"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    2,
+    6
+   ],
+   "to": [
+    15,
+    4.5,
+    10
+   ],
+   "faces": {
+    "south": {
+     "texture": "#rand"
+    },
+    "east": {
+     "texture": "#rand"
+    },
+    "down": {
+     "texture": "#rand"
+    },
+    "west": {
+     "texture": "#rand"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    10,
+    2,
+    10
+   ],
+   "to": [
+    15,
+    4.5,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#rand"
+    },
+    "down": {
+     "texture": "#rand"
+    },
+    "west": {
+     "texture": "#rand"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    4,
+    3
+   ],
+   "to": [
+    9,
+    6.5,
+    7
+   ],
+   "faces": {
+    "east": {
+     "texture": "#kupfer"
+    },
+    "north": {
+     "texture": "#kupfer"
+    },
+    "down": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    4,
+    7
+   ],
+   "to": [
+    13,
+    6.5,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#kupfer"
+    },
+    "north": {
+     "texture": "#kupfer"
+    },
+    "down": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    6.5,
+    6.5
+   ],
+   "to": [
+    5.5,
+    8.5,
+    10.5
+   ],
+   "faces": {
+    "up": {
+     "texture": "#kupfer"
+    },
+    "east": {
+     "texture": "#kupfer"
+    },
+    "north": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    6.5,
+    10.5
+   ],
+   "to": [
+    9.5,
+    8.5,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#kupfer"
+    },
+    "north": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    8.5,
+    11
+   ],
+   "to": [
+    1,
+    10.5,
+    15
+   ],
+   "faces": {
+    "up": {
+     "texture": "#kupfer"
+    },
+    "east": {
+     "texture": "#kupfer"
+    },
+    "north": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    8.5,
+    15
+   ],
+   "to": [
+    5,
+    10.5,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#kupfer"
+    },
+    "north": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    10.5,
+    15
+   ],
+   "to": [
+    1,
+    12,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#rand"
+    },
+    "north": {
+     "texture": "#rand"
+    },
+    "up": {
+     "texture": "#rand"
+    }
+   }
+  }
+ ]
+}

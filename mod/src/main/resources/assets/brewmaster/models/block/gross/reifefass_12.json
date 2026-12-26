@@ -1,0 +1,104 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "brewmaster:block/gross_dauben",
+  "wand": "brewmaster:block/gross_dauben",
+  "eisen": "minecraft:block/anvil"
+ },
+ "elements": [
+  {
+   "from": [
+    3.5,
+    0,
+    0
+   ],
+   "to": [
+    5.800000000000001,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#wand",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "rotation": 90
+    },
+    "west": {
+     "texture": "#wand",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "rotation": 90
+    }
+   }
+  },
+  {
+   "from": [
+    2.8000000000000007,
+    0,
+    0.5
+   ],
+   "to": [
+    4.5,
+    16,
+    3.0
+   ],
+   "faces": {
+    "south": {
+     "texture": "#eisen"
+    },
+    "north": {
+     "texture": "#eisen"
+    },
+    "west": {
+     "texture": "#eisen",
+     "uv": [
+      0,
+      0.5,
+      16,
+      3.0
+     ],
+     "rotation": 90
+    }
+   }
+  },
+  {
+   "from": [
+    2.8000000000000007,
+    0,
+    13
+   ],
+   "to": [
+    4.5,
+    16,
+    15.5
+   ],
+   "faces": {
+    "south": {
+     "texture": "#eisen"
+    },
+    "north": {
+     "texture": "#eisen"
+    },
+    "west": {
+     "texture": "#eisen",
+     "uv": [
+      0,
+      13,
+      16,
+      15.5
+     ],
+     "rotation": 90
+    }
+   }
+  }
+ ]
+}

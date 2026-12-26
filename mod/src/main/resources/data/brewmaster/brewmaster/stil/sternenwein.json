@@ -1,0 +1,12 @@
+{
+  "prioritaet": 20,
+  "quellen": [
+    "brewmaster:zutat/leuchtstein",
+    "brewmaster:zutat/sternstaub"
+  ],
+  "arten": [
+    "wein",
+    "obstwein",
+    "met"
+  ]
+}

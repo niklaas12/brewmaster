@@ -1,0 +1,11 @@
+{
+  "art": "wein",
+  "aroma": "rauchig",
+  "effekte": [
+    {
+      "effekt": "minecraft:night_vision",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    }
+  ]
+}

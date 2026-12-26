@@ -1,0 +1,10 @@
+{
+  "aroma": "roestig",
+  "effekte": [
+    {
+      "effekt": "brewery:mining",
+      "hoechststufe": 2,
+      "dauer": 1.0
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "fremde:dornenbluete"
+  ],
+  "profil": {
+    "gruppe": "kraut",
+    "aromen": {
+      "blumig": 1.4,
+      "wuerzig": 0.4
+    },
+    "ebc": 3,
+    "fluechtig": 0.7,
+    "bitterkraft": 2,
+    "belastung": 1
+  }
+}

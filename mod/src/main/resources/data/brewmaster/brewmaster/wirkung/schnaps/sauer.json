@@ -1,0 +1,11 @@
+{
+  "art": "schnaps",
+  "aroma": "sauer",
+  "effekte": [
+    {
+      "effekt": "minecraft:regeneration",
+      "hoechststufe": 0,
+      "dauer": 0.25
+    }
+  ]
+}

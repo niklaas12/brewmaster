@@ -1,0 +1,14 @@
+{
+  "min_temperatur": 20,
+  "max_temperatur": 30,
+  "vergaerung": 0.72,
+  "alkoholgrenze": 5.5,
+  "tage": 1.0,
+  "reifung": 0.9,
+  "aromen": {
+    "malzig": 0.8,
+    "wuerzig": 0.6
+  },
+  "farbe": 15260080,
+  "gegenstand": "farm_and_charm:yeast"
+}

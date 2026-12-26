@@ -1,0 +1,7 @@
+{
+  "pflanzen": [
+    "minecraft:chorus_plant",
+    "minecraft:chorus_flower"
+  ],
+  "name": "zutat.brewmaster.chorus"
+}

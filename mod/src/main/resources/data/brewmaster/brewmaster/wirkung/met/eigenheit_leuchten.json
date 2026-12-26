@@ -1,0 +1,16 @@
+{
+  "art": "met",
+  "eigenheit": "leuchten",
+  "effekte": [
+    {
+      "effekt": "minecraft:night_vision",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    },
+    {
+      "effekt": "minecraft:glowing",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    }
+  ]
+}

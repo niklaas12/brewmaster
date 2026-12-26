@@ -1,0 +1,18 @@
+{
+  "gegenstaende": [
+    "minecraft:beetroot",
+    "#c:crops/beetroot"
+  ],
+  "profil": {
+    "gruppe": "gemuese",
+    "aromen": {
+      "suess": 0.6,
+      "wuerzig": 0.3
+    },
+    "ebc": 30,
+    "fluechtig": 0.5,
+    "zucker": 0.35,
+    "belastung": 0.5,
+    "rot": 0.9
+  }
+}

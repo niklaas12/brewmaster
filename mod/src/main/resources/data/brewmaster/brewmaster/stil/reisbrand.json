@@ -1,0 +1,13 @@
+{
+  "prioritaet": 4,
+  "haupt": [
+    "botanik:sorte/reis",
+    "botanik:sorte/klebreis"
+  ],
+  "arten": [
+    "schnaps"
+  ],
+  "basis": [
+    "bier"
+  ]
+}

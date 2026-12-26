@@ -1,0 +1,14 @@
+{
+  "gegenstaende": [
+    "#minecraft:spruce_logs"
+  ],
+  "profil": {
+    "gruppe": "holz",
+    "aromen": {
+      "wuerzig": 0.9,
+      "bitter": 0.2
+    },
+    "ebc": 3,
+    "fluechtig": 0
+  }
+}

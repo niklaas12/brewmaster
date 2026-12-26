@@ -1,0 +1,13 @@
+{
+  "prioritaet": 3,
+  "werte": {
+    "rot": [
+      8,
+      40
+    ]
+  },
+  "arten": [
+    "wein"
+  ],
+  "perlt": true
+}

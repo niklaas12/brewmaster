@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "herbalbrews:yerba_mate_leaf"
+  ],
+  "profil": {
+    "gruppe": "kraut",
+    "aromen": {
+      "wuerzig": 0.6,
+      "bitter": 0.4,
+      "rauchig": 0.3
+    },
+    "ebc": 12,
+    "fluechtig": 0.3,
+    "bitterkraft": 3
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "art": "met",
+  "eigenheit": "perlage",
+  "effekte": [
+    {
+      "effekt": "brewery:partystarter",
+      "hoechststufe": 0,
+      "dauer": 0.4
+    }
+  ]
+}

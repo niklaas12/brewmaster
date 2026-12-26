@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "fremde:frostessenz"
+  ],
+  "profil": {
+    "gruppe": "wild",
+    "aromen": {
+      "sauer": 0.8,
+      "blumig": 0.5
+    },
+    "ebc": 1,
+    "fluechtig": 0.7,
+    "belastung": 5,
+    "eigenheit": "frost"
+  }
+}

@@ -1,0 +1,17 @@
+{
+ "parent": "brewmaster:block/ventil_leer_auf",
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "scale": [
+    0.75,
+    0.75,
+    0.75
+   ]
+  }
+ }
+}

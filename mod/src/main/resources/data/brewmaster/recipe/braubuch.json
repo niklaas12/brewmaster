@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "brewery:beer_mug"
+    }
+  ],
+  "result": {
+    "id": "brewmaster:braubuch",
+    "count": 1
+  }
+}

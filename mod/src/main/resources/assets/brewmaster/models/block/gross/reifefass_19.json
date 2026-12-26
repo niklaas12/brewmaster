@@ -1,0 +1,189 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "brewmaster:block/gross_dauben",
+  "wand": "brewmaster:block/gross_dauben",
+  "boden": "brewmaster:block/gross_boden",
+  "eisen": "minecraft:block/anvil",
+  "holz": "minecraft:block/spruce_planks"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    4
+   ],
+   "to": [
+    16,
+    7.799999999999997,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#boden",
+     "uv": [
+      5.3333,
+      2.7333,
+      10.6667,
+      5.3333
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    7.799999999999997,
+    4
+   ],
+   "to": [
+    16,
+    11.799999999999997,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#boden",
+     "uv": [
+      5.3333,
+      1.4,
+      10.6667,
+      2.7333
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    10.700000000000003,
+    2
+   ],
+   "to": [
+    16,
+    13,
+    9
+   ],
+   "faces": {
+    "south": {
+     "texture": "#holz"
+    },
+    "north": {
+     "texture": "#holz"
+    },
+    "down": {
+     "texture": "#wand",
+     "uv": [
+      0,
+      2,
+      16,
+      9
+     ]
+    },
+    "up": {
+     "texture": "#wand",
+     "uv": [
+      0,
+      2,
+      16,
+      9
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    12.200000000000003,
+    9
+   ],
+   "to": [
+    16,
+    14.5,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#holz"
+    },
+    "down": {
+     "texture": "#wand",
+     "uv": [
+      0,
+      9,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#wand",
+     "uv": [
+      0,
+      9,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    12,
+    2.8
+   ],
+   "to": [
+    16,
+    13.700000000000003,
+    5.3
+   ],
+   "faces": {
+    "south": {
+     "texture": "#eisen"
+    },
+    "north": {
+     "texture": "#eisen"
+    },
+    "up": {
+     "texture": "#eisen",
+     "uv": [
+      0,
+      2.8,
+      16,
+      5.3
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    13.5,
+    10
+   ],
+   "to": [
+    16,
+    15.200000000000003,
+    12.5
+   ],
+   "faces": {
+    "south": {
+     "texture": "#eisen"
+    },
+    "north": {
+     "texture": "#eisen"
+    },
+    "up": {
+     "texture": "#eisen",
+     "uv": [
+      0,
+      10,
+      16,
+      12.5
+     ]
+    }
+   }
+  }
+ ]
+}

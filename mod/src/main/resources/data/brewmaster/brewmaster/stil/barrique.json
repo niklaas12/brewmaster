@@ -1,0 +1,19 @@
+{
+  "prioritaet": 7,
+  "werte": {
+    "rot": [
+      40,
+      100
+    ]
+  },
+  "hefen": [
+    "brewmaster:weinhefe",
+    "brewmaster:sekthefe"
+  ],
+  "quellen": [
+    "gruppe/holz"
+  ],
+  "arten": [
+    "wein"
+  ]
+}

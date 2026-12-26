@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "brewmaster:block/stirlingmotor"
+  },
+  "facing=east": {
+   "model": "brewmaster:block/stirlingmotor",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "brewmaster:block/stirlingmotor",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "brewmaster:block/stirlingmotor",
+   "y": 270
+  }
+ }
+}

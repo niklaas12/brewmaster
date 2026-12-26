@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "herbalbrews:green_tea_leaf",
+    "herbalbrews:tea_blossom"
+  ],
+  "profil": {
+    "gruppe": "kraut",
+    "aromen": {
+      "blumig": 0.7,
+      "bitter": 0.3
+    },
+    "ebc": 6,
+    "fluechtig": 0.6,
+    "bitterkraft": 2
+  }
+}

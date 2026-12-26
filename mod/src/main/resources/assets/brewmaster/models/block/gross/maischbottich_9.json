@@ -1,0 +1,197 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "brewmaster:block/gross_dauben",
+  "wand": "brewmaster:block/gross_dauben",
+  "kupfer": "minecraft:block/copper_block"
+ },
+ "elements": [
+  {
+   "from": [
+    5,
+    0,
+    1
+   ],
+   "to": [
+    16,
+    16,
+    4
+   ],
+   "faces": {
+    "south": {
+     "texture": "#wand"
+    },
+    "north": {
+     "texture": "#wand"
+    },
+    "west": {
+     "texture": "#wand"
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    0,
+    4
+   ],
+   "to": [
+    8,
+    16,
+    5
+   ],
+   "faces": {
+    "east": {
+     "texture": "#wand"
+    },
+    "west": {
+     "texture": "#wand"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    0,
+    5
+   ],
+   "to": [
+    8,
+    16,
+    8
+   ],
+   "faces": {
+    "south": {
+     "texture": "#wand"
+    },
+    "east": {
+     "texture": "#wand"
+    },
+    "north": {
+     "texture": "#wand"
+    },
+    "west": {
+     "texture": "#wand"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    0,
+    8
+   ],
+   "to": [
+    4,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#wand"
+    },
+    "west": {
+     "texture": "#wand"
+    }
+   }
+  },
+  {
+   "from": [
+    4.399999999999999,
+    11,
+    0.3999999999999986
+   ],
+   "to": [
+    16,
+    13.5,
+    2
+   ],
+   "faces": {
+    "north": {
+     "texture": "#kupfer"
+    },
+    "down": {
+     "texture": "#kupfer"
+    },
+    "west": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    4.399999999999999,
+    11,
+    2
+   ],
+   "to": [
+    6,
+    13.5,
+    4.399999999999999
+   ],
+   "faces": {
+    "down": {
+     "texture": "#kupfer"
+    },
+    "west": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    0.3999999999999986,
+    11,
+    4.399999999999999
+   ],
+   "to": [
+    6,
+    13.5,
+    6
+   ],
+   "faces": {
+    "up": {
+     "texture": "#kupfer"
+    },
+    "down": {
+     "texture": "#kupfer"
+    },
+    "west": {
+     "texture": "#kupfer"
+    },
+    "north": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    0.3999999999999986,
+    11,
+    6
+   ],
+   "to": [
+    2,
+    13.5,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#kupfer"
+    },
+    "west": {
+     "texture": "#kupfer"
+    },
+    "up": {
+     "texture": "#kupfer"
+    }
+   }
+  }
+ ]
+}

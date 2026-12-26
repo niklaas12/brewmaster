@@ -1,0 +1,10 @@
+{
+  "gruppe": "kraut",
+  "aromen": {
+    "wuerzig": 1.5,
+    "fruchtig": 0.3
+  },
+  "ebc": 3,
+  "fluechtig": 0.3,
+  "hitze": 0.3
+}

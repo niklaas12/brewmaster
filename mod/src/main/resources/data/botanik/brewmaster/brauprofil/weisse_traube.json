@@ -1,0 +1,11 @@
+{
+  "gruppe": "traube",
+  "aromen": {
+    "fruchtig": 0.9,
+    "blumig": 0.4,
+    "sauer": 0.3
+  },
+  "ebc": 4,
+  "fluechtig": 0.6,
+  "zucker": 0.55
+}

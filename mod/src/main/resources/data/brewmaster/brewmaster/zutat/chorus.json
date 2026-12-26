@@ -1,0 +1,19 @@
+{
+  "gegenstaende": [
+    "minecraft:chorus_fruit",
+    "minecraft:popped_chorus_fruit"
+  ],
+  "profil": {
+    "gruppe": "wild",
+    "aromen": {
+      "fruchtig": 1.0,
+      "sauer": 0.5,
+      "blumig": 0.3
+    },
+    "ebc": 12,
+    "fluechtig": 0.5,
+    "zucker": 0.2,
+    "belastung": 5,
+    "eigenheit": "chorus"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "prioritaet": 7,
+  "werte": {
+    "wuerzig": [
+      12,
+      100
+    ]
+  },
+  "quellen": [
+    "gruppe/holz"
+  ],
+  "arten": [
+    "met"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "gegenstaende": [
+    "minecolonies:nether_pepper"
+  ],
+  "profil": {
+    "gruppe": "wild",
+    "aromen": {
+      "wuerzig": 1.8,
+      "rauchig": 0.4
+    },
+    "ebc": 14,
+    "fluechtig": 0.1,
+    "hitze": 0.3,
+    "belastung": 4,
+    "eigenheit": "scharf"
+  }
+}

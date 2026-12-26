@@ -1,0 +1,21 @@
+{
+  "prioritaet": 9,
+  "werte": {
+    "ebc": [
+      60,
+      250
+    ]
+  },
+  "hefen": [
+    "brewmaster:obergaerig",
+    "brewmaster:kveik",
+    "brewmaster:backhefe"
+  ],
+  "leit": [
+    "roestig"
+  ],
+  "quellen": [
+    "botanik:sorte/hafer",
+    "botanik:sorte/nackthafer"
+  ]
+}

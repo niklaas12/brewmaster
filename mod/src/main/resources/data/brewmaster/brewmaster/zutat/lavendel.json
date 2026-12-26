@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "herbalbrews:lavender",
+    "herbalbrews:lavender_blossom"
+  ],
+  "profil": {
+    "gruppe": "kraut",
+    "aromen": {
+      "blumig": 1.7
+    },
+    "ebc": 3,
+    "fluechtig": 0.8,
+    "bitterkraft": 0.8,
+    "belastung": 0.5
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "gegenstaende": [
+    "cornexpansion:corn_syrup"
+  ],
+  "profil": {
+    "gruppe": "suess",
+    "aromen": {
+      "suess": 0.8
+    },
+    "ebc": 6,
+    "fluechtig": 0.1,
+    "zucker": 1.2
+  }
+}

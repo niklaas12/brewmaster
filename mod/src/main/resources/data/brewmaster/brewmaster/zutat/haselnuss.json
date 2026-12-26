@@ -1,0 +1,15 @@
+{
+  "gegenstaende": [
+    "wildernature:hazelnut"
+  ],
+  "profil": {
+    "gruppe": "nuss",
+    "aromen": {
+      "malzig": 0.5,
+      "suess": 0.5,
+      "roestig": 0.3
+    },
+    "ebc": 12,
+    "fluechtig": 0.1
+  }
+}

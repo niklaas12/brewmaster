@@ -1,0 +1,7 @@
+{
+  "pflanzen": [
+    "minecraft:carrots",
+    "farm_and_charm:wild_carrots"
+  ],
+  "name": "zutat.brewmaster.karotte"
+}

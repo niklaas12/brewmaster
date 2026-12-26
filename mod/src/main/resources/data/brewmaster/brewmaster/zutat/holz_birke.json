@@ -1,0 +1,15 @@
+{
+  "gegenstaende": [
+    "#minecraft:birch_logs",
+    "meadow:alpine_birch_log"
+  ],
+  "profil": {
+    "gruppe": "holz",
+    "aromen": {
+      "blumig": 0.6,
+      "suess": 0.3
+    },
+    "ebc": 3,
+    "fluechtig": 0
+  }
+}

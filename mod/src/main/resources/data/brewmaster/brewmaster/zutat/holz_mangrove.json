@@ -1,0 +1,14 @@
+{
+  "gegenstaende": [
+    "#minecraft:mangrove_logs"
+  ],
+  "profil": {
+    "gruppe": "holz",
+    "aromen": {
+      "rauchig": 0.6,
+      "sauer": 0.4
+    },
+    "ebc": 3,
+    "fluechtig": 0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "min_temperatur": 10,
+  "max_temperatur": 18,
+  "vergaerung": 1.0,
+  "alkoholgrenze": 17.0,
+  "tage": 2.4,
+  "reifung": 1.6,
+  "aromen": {
+    "malzig": 0.5,
+    "sauer": 0.3
+  },
+  "farbe": 15261880,
+  "fund": {
+    "min_temperatur": -50,
+    "max_temperatur": 14,
+    "gewicht": 45,
+    "naehe": [
+      "minecraft:calcite",
+      "minecraft:dripstone_block",
+      "minecraft:pointed_dripstone"
+    ],
+    "hoehle": true
+  }
+}

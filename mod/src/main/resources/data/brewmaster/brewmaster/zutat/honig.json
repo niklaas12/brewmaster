@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "minecraft:honey_bottle"
+  ],
+  "profil": {
+    "gruppe": "honig",
+    "aromen": {
+      "suess": 0.9,
+      "blumig": 0.8
+    },
+    "ebc": 8,
+    "fluechtig": 0.7,
+    "zucker": 2.2
+  },
+  "klasse": 2
+}

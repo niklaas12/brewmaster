@@ -1,0 +1,18 @@
+{
+  "gegenstaende": [
+    "veggiesdelight:bellpepper",
+    "minecolonies:bell_pepper",
+    "#c:crops/bell_pepper"
+  ],
+  "profil": {
+    "gruppe": "gemuese",
+    "aromen": {
+      "wuerzig": 0.8,
+      "fruchtig": 0.5
+    },
+    "ebc": 10,
+    "fluechtig": 0.5,
+    "zucker": 0.1,
+    "belastung": 1
+  }
+}

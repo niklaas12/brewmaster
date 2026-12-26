@@ -1,0 +1,8 @@
+{
+  "pflanzen": [
+    "minecraft:melon",
+    "minecraft:melon_stem",
+    "minecraft:attached_melon_stem"
+  ],
+  "name": "zutat.brewmaster.melone"
+}

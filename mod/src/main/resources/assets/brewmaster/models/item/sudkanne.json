@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "brewmaster:item/sudkanne",
+  "layer1": "brewmaster:item/sudkanne_f"
+ }
+}

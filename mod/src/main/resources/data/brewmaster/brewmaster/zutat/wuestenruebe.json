@@ -1,0 +1,17 @@
+{
+  "gegenstaende": [
+    "natures_spirit:desert_turnip"
+  ],
+  "profil": {
+    "gruppe": "gemuese",
+    "aromen": {
+      "wuerzig": 0.7,
+      "suess": 0.3
+    },
+    "ebc": 8,
+    "fluechtig": 0.5,
+    "zucker": 0.2,
+    "staerke": 0.2,
+    "belastung": 0.5
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "gegenstaende": [
+    "natures_spirit:shiitake_mushroom"
+  ],
+  "profil": {
+    "gruppe": "gemuese",
+    "aromen": {
+      "wuerzig": 1.0,
+      "malzig": 0.4
+    },
+    "ebc": 16,
+    "fluechtig": 0.5,
+    "belastung": 2
+  }
+}

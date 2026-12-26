@@ -1,0 +1,14 @@
+{
+  "prioritaet": 4,
+  "arten": [
+    "obstwein"
+  ],
+  "perlt": true,
+  "grund": [
+    "brewmaster:kirschwein",
+    "brewmaster:beerenwein",
+    "brewmaster:erdbeerwein",
+    "brewmaster:holunderwein",
+    "brewmaster:leuchtbeerenwein"
+  ]
+}

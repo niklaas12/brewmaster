@@ -1,0 +1,17 @@
+{
+  "gegenstaende": [
+    "veggiesdelight:turnip",
+    "#c:crops/turnip"
+  ],
+  "profil": {
+    "gruppe": "gemuese",
+    "aromen": {
+      "suess": 0.5,
+      "wuerzig": 0.4
+    },
+    "ebc": 3,
+    "fluechtig": 0.5,
+    "zucker": 0.25,
+    "belastung": 0.5
+  }
+}

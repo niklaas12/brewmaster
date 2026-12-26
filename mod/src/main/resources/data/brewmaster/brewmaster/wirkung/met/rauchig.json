@@ -1,0 +1,11 @@
+{
+  "art": "met",
+  "aroma": "rauchig",
+  "effekte": [
+    {
+      "effekt": "minecraft:fire_resistance",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    }
+  ]
+}

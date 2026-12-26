@@ -1,0 +1,186 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "minecraft:block/cut_copper",
+  "kupfer": "minecraft:block/cut_copper",
+  "rand": "minecraft:block/copper_block",
+  "ziegel": "minecraft:block/bricks"
+ },
+ "elements": [
+  {
+   "from": [
+    1,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    7,
+    4
+   ],
+   "faces": {
+    "south": {
+     "texture": "#ziegel"
+    },
+    "down": {
+     "texture": "#ziegel"
+    },
+    "west": {
+     "texture": "#ziegel"
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    0,
+    4
+   ],
+   "to": [
+    16,
+    7,
+    8
+   ],
+   "faces": {
+    "south": {
+     "texture": "#ziegel"
+    },
+    "down": {
+     "texture": "#ziegel"
+    },
+    "west": {
+     "texture": "#ziegel"
+    },
+    "up": {
+     "texture": "#ziegel"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    7,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    3
+   ],
+   "faces": {
+    "south": {
+     "texture": "#kupfer"
+    },
+    "west": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    7,
+    3
+   ],
+   "to": [
+    16,
+    16,
+    7
+   ],
+   "faces": {
+    "south": {
+     "texture": "#kupfer"
+    },
+    "west": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    1.1999999999999993,
+    7,
+    0
+   ],
+   "to": [
+    3,
+    9,
+    2
+   ],
+   "faces": {
+    "west": {
+     "texture": "#rand"
+    },
+    "up": {
+     "texture": "#rand"
+    }
+   }
+  },
+  {
+   "from": [
+    1.1999999999999993,
+    7,
+    2
+   ],
+   "to": [
+    7,
+    9,
+    3.799999999999997
+   ],
+   "faces": {
+    "south": {
+     "texture": "#rand"
+    },
+    "up": {
+     "texture": "#rand"
+    },
+    "west": {
+     "texture": "#rand"
+    }
+   }
+  },
+  {
+   "from": [
+    5.199999999999999,
+    7,
+    3.799999999999997
+   ],
+   "to": [
+    7,
+    9,
+    6
+   ],
+   "faces": {
+    "west": {
+     "texture": "#rand"
+    },
+    "up": {
+     "texture": "#rand"
+    }
+   }
+  },
+  {
+   "from": [
+    5.199999999999999,
+    7,
+    6
+   ],
+   "to": [
+    16,
+    9,
+    7.799999999999997
+   ],
+   "faces": {
+    "south": {
+     "texture": "#rand"
+    },
+    "up": {
+     "texture": "#rand"
+    },
+    "west": {
+     "texture": "#rand"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "gegenstaende": [
+    "meadow:enzian"
+  ],
+  "profil": {
+    "gruppe": "kraut",
+    "aromen": {
+      "bitter": 0.8,
+      "blumig": 0.4
+    },
+    "ebc": 5,
+    "fluechtig": 0.4,
+    "bitterkraft": 11
+  }
+}

@@ -1,0 +1,43 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "sud": "brewmaster:block/sud_f",
+  "particle": "brewmaster:block/sud_f"
+ },
+ "elements": [
+  {
+   "from": [
+    6,
+    0,
+    0
+   ],
+   "to": [
+    10,
+    16,
+    0.4
+   ],
+   "faces": {
+    "north": {
+     "texture": "#sud",
+     "uv": [
+      6,
+      0,
+      10,
+      16
+     ],
+     "tintindex": 0
+    },
+    "up": {
+     "texture": "#sud",
+     "uv": [
+      6,
+      0,
+      10,
+      1
+     ],
+     "tintindex": 0
+    }
+   }
+  }
+ ]
+}

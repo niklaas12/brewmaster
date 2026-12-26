@@ -1,0 +1,13 @@
+{
+  "values": {
+    "brewmaster:gruenmalz": {
+      "chance": 0.65
+    },
+    "brewmaster:malz": {
+      "chance": 0.65
+    },
+    "brewmaster:roestgut": {
+      "chance": 0.5
+    }
+  }
+}

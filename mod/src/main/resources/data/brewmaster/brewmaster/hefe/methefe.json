@@ -1,0 +1,22 @@
+{
+  "min_temperatur": 16,
+  "max_temperatur": 24,
+  "vergaerung": 0.96,
+  "alkoholgrenze": 15.0,
+  "tage": 3.0,
+  "reifung": 1.4,
+  "aromen": {
+    "blumig": 1.8,
+    "wuerzig": 0.4
+  },
+  "farbe": 15249472,
+  "fund": {
+    "min_temperatur": 4,
+    "max_temperatur": 34,
+    "gewicht": 35,
+    "naehe": [
+      "minecraft:bee_nest",
+      "minecraft:beehive"
+    ]
+  }
+}

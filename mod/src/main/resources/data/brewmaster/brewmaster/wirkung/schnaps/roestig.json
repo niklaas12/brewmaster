@@ -1,0 +1,11 @@
+{
+  "art": "schnaps",
+  "aroma": "roestig",
+  "effekte": [
+    {
+      "effekt": "minecraft:resistance",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "prioritaet": 11,
+  "werte": {
+    "fruchtig": [
+      22,
+      100
+    ]
+  },
+  "quellen": [
+    "brewmaster:zutat/apfel"
+  ],
+  "arten": [
+    "met"
+  ]
+}

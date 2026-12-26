@@ -1,0 +1,15 @@
+{
+  "prioritaet": 13,
+  "werte": {
+    "eiswein": [
+      60,
+      100
+    ]
+  },
+  "haupt": [
+    "botanik:sorte/traminer"
+  ],
+  "arten": [
+    "wein"
+  ]
+}

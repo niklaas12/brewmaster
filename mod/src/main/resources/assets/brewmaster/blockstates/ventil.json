@@ -1,0 +1,70 @@
+{
+ "variants": {
+  "axis=z,fluss=leer,open=true": {
+   "model": "brewmaster:block/ventil_leer_auf"
+  },
+  "axis=x,fluss=leer,open=true": {
+   "model": "brewmaster:block/ventil_leer_auf",
+   "y": 90
+  },
+  "axis=y,fluss=leer,open=true": {
+   "model": "brewmaster:block/ventil_leer_auf",
+   "x": 90
+  },
+  "axis=z,fluss=leer,open=false": {
+   "model": "brewmaster:block/ventil_leer_zu"
+  },
+  "axis=x,fluss=leer,open=false": {
+   "model": "brewmaster:block/ventil_leer_zu",
+   "y": 90
+  },
+  "axis=y,fluss=leer,open=false": {
+   "model": "brewmaster:block/ventil_leer_zu",
+   "x": 90
+  },
+  "axis=z,fluss=sud,open=true": {
+   "model": "brewmaster:block/ventil_sud_auf"
+  },
+  "axis=x,fluss=sud,open=true": {
+   "model": "brewmaster:block/ventil_sud_auf",
+   "y": 90
+  },
+  "axis=y,fluss=sud,open=true": {
+   "model": "brewmaster:block/ventil_sud_auf",
+   "x": 90
+  },
+  "axis=z,fluss=sud,open=false": {
+   "model": "brewmaster:block/ventil_sud_zu"
+  },
+  "axis=x,fluss=sud,open=false": {
+   "model": "brewmaster:block/ventil_sud_zu",
+   "y": 90
+  },
+  "axis=y,fluss=sud,open=false": {
+   "model": "brewmaster:block/ventil_sud_zu",
+   "x": 90
+  },
+  "axis=z,fluss=wasser,open=true": {
+   "model": "brewmaster:block/ventil_wasser_auf"
+  },
+  "axis=x,fluss=wasser,open=true": {
+   "model": "brewmaster:block/ventil_wasser_auf",
+   "y": 90
+  },
+  "axis=y,fluss=wasser,open=true": {
+   "model": "brewmaster:block/ventil_wasser_auf",
+   "x": 90
+  },
+  "axis=z,fluss=wasser,open=false": {
+   "model": "brewmaster:block/ventil_wasser_zu"
+  },
+  "axis=x,fluss=wasser,open=false": {
+   "model": "brewmaster:block/ventil_wasser_zu",
+   "y": 90
+  },
+  "axis=y,fluss=wasser,open=false": {
+   "model": "brewmaster:block/ventil_wasser_zu",
+   "x": 90
+  }
+ }
+}

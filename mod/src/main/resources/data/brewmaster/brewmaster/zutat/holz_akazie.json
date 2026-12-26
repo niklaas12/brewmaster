@@ -1,0 +1,14 @@
+{
+  "gegenstaende": [
+    "#minecraft:acacia_logs"
+  ],
+  "profil": {
+    "gruppe": "holz",
+    "aromen": {
+      "wuerzig": 0.5,
+      "rauchig": 0.5
+    },
+    "ebc": 3,
+    "fluechtig": 0
+  }
+}

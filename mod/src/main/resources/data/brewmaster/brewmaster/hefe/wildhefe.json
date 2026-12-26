@@ -1,0 +1,31 @@
+{
+  "min_temperatur": 15,
+  "max_temperatur": 25,
+  "vergaerung": 0.95,
+  "alkoholgrenze": 11.0,
+  "tage": 2.5,
+  "reifung": 2.2,
+  "aromen": {
+    "wuerzig": 2.0,
+    "sauer": 1.6,
+    "fruchtig": 0.8
+  },
+  "farbe": 12099696,
+  "fund": {
+    "min_temperatur": 2,
+    "max_temperatur": 34,
+    "gewicht": 25,
+    "naehe": [
+      "minecraft:sweet_berry_bush",
+      "minecraft:cherry_leaves",
+      "minecraft:bee_nest",
+      "minecraft:beehive",
+      "botanik:strauch",
+      "botanik:wild_holunder",
+      "vinery:apple_leaves",
+      "vinery:dark_cherry_leaves",
+      "vinery:red_grape_bush",
+      "vinery:white_grape_bush"
+    ]
+  }
+}

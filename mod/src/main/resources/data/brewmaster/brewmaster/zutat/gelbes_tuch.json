@@ -1,0 +1,17 @@
+{
+  "gegenstaende": [
+    "fremde:gelbes_tuch"
+  ],
+  "profil": {
+    "gruppe": "wild",
+    "aromen": {
+      "bitter": 0.8,
+      "blumig": 0.7
+    },
+    "ebc": 6,
+    "fluechtig": 0.4,
+    "bitterkraft": 6,
+    "belastung": 6,
+    "eigenheit": "gelb"
+  }
+}

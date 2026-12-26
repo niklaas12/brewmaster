@@ -1,0 +1,11 @@
+{
+  "art": "met",
+  "aroma": "malzig",
+  "effekte": [
+    {
+      "effekt": "farm_and_charm:satiation",
+      "hoechststufe": 2,
+      "dauer": 1.0
+    }
+  ]
+}

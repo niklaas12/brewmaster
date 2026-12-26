@@ -1,0 +1,14 @@
+{
+  "gegenstaende": [
+    "#minecraft:crimson_stems"
+  ],
+  "profil": {
+    "gruppe": "holz",
+    "aromen": {
+      "wuerzig": 1.1,
+      "roestig": 0.2
+    },
+    "ebc": 3,
+    "fluechtig": 0
+  }
+}

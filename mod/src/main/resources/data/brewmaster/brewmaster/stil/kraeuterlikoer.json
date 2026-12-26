@@ -1,0 +1,21 @@
+{
+  "prioritaet": 15,
+  "werte": {
+    "rest": [
+      8,
+      100
+    ]
+  },
+  "leit": [
+    "blumig",
+    "wuerzig",
+    "suess",
+    "bitter"
+  ],
+  "quellen": [
+    "gruppe/kraut"
+  ],
+  "arten": [
+    "schnaps"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "prioritaet": 13,
+  "quellen": [
+    "brewmaster:zutat/fliegenpilz",
+    "brewmaster:zutat/brauner_pilz",
+    "brewmaster:zutat/shiitake",
+    "brewmaster:zutat/sporenbeutel"
+  ]
+}

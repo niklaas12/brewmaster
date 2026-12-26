@@ -1,0 +1,17 @@
+{
+  "gegenstaende": [
+    "minecraft:cactus"
+  ],
+  "profil": {
+    "gruppe": "gemuese",
+    "aromen": {
+      "sauer": 0.7,
+      "wuerzig": 0.3,
+      "fruchtig": 0.2
+    },
+    "ebc": 5,
+    "fluechtig": 0.5,
+    "bitterkraft": 1,
+    "belastung": 2
+  }
+}

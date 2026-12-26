@@ -1,0 +1,11 @@
+{
+  "art": "met",
+  "aroma": "blumig",
+  "effekte": [
+    {
+      "effekt": "brewmaster:bienenfreund",
+      "hoechststufe": 1,
+      "dauer": 1.0
+    }
+  ]
+}

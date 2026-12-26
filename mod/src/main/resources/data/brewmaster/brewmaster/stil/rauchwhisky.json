@@ -1,0 +1,15 @@
+{
+  "prioritaet": 10,
+  "leit": [
+    "rauchig"
+  ],
+  "quellen": [
+    "gruppe/holz"
+  ],
+  "arten": [
+    "schnaps"
+  ],
+  "basis": [
+    "bier"
+  ]
+}

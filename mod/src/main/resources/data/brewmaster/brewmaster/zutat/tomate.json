@@ -1,0 +1,19 @@
+{
+  "gegenstaende": [
+    "farmersdelight:tomato",
+    "farm_and_charm:tomato",
+    "#c:crops/tomato"
+  ],
+  "profil": {
+    "gruppe": "gemuese",
+    "aromen": {
+      "fruchtig": 0.6,
+      "sauer": 0.7,
+      "wuerzig": 0.2
+    },
+    "ebc": 16,
+    "fluechtig": 0.5,
+    "zucker": 0.15,
+    "belastung": 1.5
+  }
+}

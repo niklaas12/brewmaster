@@ -1,0 +1,10 @@
+{
+  "aroma": "fruchtig",
+  "effekte": [
+    {
+      "effekt": "brewery:pintcharisma",
+      "hoechststufe": 2,
+      "dauer": 1.0
+    }
+  ]
+}

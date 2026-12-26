@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "farm_and_charm:wild_nettle"
+  ],
+  "profil": {
+    "gruppe": "kraut",
+    "aromen": {
+      "wuerzig": 0.5,
+      "malzig": 0.3,
+      "sauer": 0.2
+    },
+    "ebc": 6,
+    "fluechtig": 0.5,
+    "bitterkraft": 2
+  }
+}

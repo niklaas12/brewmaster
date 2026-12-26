@@ -1,0 +1,11 @@
+{
+  "art": "schnaps",
+  "aroma": "suess",
+  "effekte": [
+    {
+      "effekt": "minecraft:absorption",
+      "hoechststufe": 1,
+      "dauer": 1.0
+    }
+  ]
+}

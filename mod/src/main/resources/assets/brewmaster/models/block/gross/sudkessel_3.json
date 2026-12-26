@@ -1,0 +1,179 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "minecraft:block/cut_copper",
+  "kupfer": "minecraft:block/cut_copper",
+  "rand": "minecraft:block/copper_block",
+  "ziegel": "minecraft:block/bricks",
+  "stutzen": "minecraft:block/copper_block"
+ },
+ "elements": [
+  {
+   "from": [
+    0.5,
+    0,
+    0
+   ],
+   "to": [
+    11,
+    4,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#ziegel"
+    },
+    "down": {
+     "texture": "#ziegel"
+    },
+    "west": {
+     "texture": "#ziegel"
+    },
+    "up": {
+     "texture": "#ziegel"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    4,
+    0
+   ],
+   "to": [
+    5,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "texture": "#kupfer"
+    },
+    "down": {
+     "texture": "#kupfer"
+    },
+    "west": {
+     "texture": "#kupfer"
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    4,
+    0
+   ],
+   "to": [
+    16,
+    6,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#rand"
+    },
+    "up": {
+     "texture": "#rand"
+    }
+   }
+  },
+  {
+   "from": [
+    1.1999999999999993,
+    4,
+    0
+   ],
+   "to": [
+    3,
+    6,
+    16
+   ],
+   "faces": {
+    "west": {
+     "texture": "#rand"
+    },
+    "up": {
+     "texture": "#rand"
+    }
+   }
+  },
+  {
+   "from": [
+    1.1999999999999993,
+    14.5,
+    0
+   ],
+   "to": [
+    3,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#rand"
+    },
+    "west": {
+     "texture": "#rand"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    5,
+    5
+   ],
+   "to": [
+    5,
+    11,
+    11
+   ],
+   "faces": {
+    "south": {
+     "texture": "#stutzen"
+    },
+    "east": {
+     "texture": "#stutzen"
+    },
+    "north": {
+     "texture": "#stutzen"
+    },
+    "down": {
+     "texture": "#stutzen"
+    },
+    "west": {
+     "texture": "#stutzen"
+    },
+    "up": {
+     "texture": "#stutzen"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    3.5,
+    3.5
+   ],
+   "to": [
+    2.5,
+    12.5,
+    12.5
+   ],
+   "faces": {
+    "up": {
+     "texture": "#stutzen"
+    },
+    "south": {
+     "texture": "#stutzen"
+    },
+    "north": {
+     "texture": "#stutzen"
+    },
+    "west": {
+     "texture": "#stutzen"
+    }
+   }
+  }
+ ]
+}

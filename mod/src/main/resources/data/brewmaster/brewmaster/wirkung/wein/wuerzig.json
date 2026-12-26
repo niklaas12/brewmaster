@@ -1,0 +1,11 @@
+{
+  "art": "wein",
+  "aroma": "wuerzig",
+  "effekte": [
+    {
+      "effekt": "vinery:climbing_effect",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    }
+  ]
+}

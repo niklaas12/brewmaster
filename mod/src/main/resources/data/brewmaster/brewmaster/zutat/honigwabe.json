@@ -1,0 +1,17 @@
+{
+  "gegenstaende": [
+    "minecraft:honeycomb"
+  ],
+  "profil": {
+    "gruppe": "honig",
+    "aromen": {
+      "suess": 0.4,
+      "blumig": 0.7
+    },
+    "ebc": 8,
+    "fluechtig": 0.6,
+    "zucker": 0.5,
+    "nahrung": 1
+  },
+  "klasse": 2
+}

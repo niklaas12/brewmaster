@@ -1,0 +1,16 @@
+{
+  "art": "wein",
+  "eigenheit": "theriak",
+  "effekte": [
+    {
+      "effekt": "fremde:giftfest",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    },
+    {
+      "effekt": "minecraft:nausea",
+      "hoechststufe": 0,
+      "dauer": 0.05
+    }
+  ]
+}

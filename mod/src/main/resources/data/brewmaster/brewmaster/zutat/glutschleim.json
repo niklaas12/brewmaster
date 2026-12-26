@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "fremde:glutschleim"
+  ],
+  "profil": {
+    "gruppe": "wild",
+    "aromen": {
+      "rauchig": 1.0,
+      "suess": 0.4
+    },
+    "ebc": 18,
+    "fluechtig": 0.1,
+    "belastung": 5,
+    "eigenheit": "waerme"
+  }
+}

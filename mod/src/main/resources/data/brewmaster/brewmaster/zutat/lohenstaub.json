@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "minecraft:blaze_powder"
+  ],
+  "profil": {
+    "gruppe": "wild",
+    "aromen": {
+      "rauchig": 1.2,
+      "wuerzig": 0.8
+    },
+    "ebc": 20,
+    "fluechtig": 0,
+    "belastung": 5,
+    "eigenheit": "glut"
+  }
+}

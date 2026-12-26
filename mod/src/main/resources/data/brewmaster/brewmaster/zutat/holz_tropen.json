@@ -1,0 +1,15 @@
+{
+  "gegenstaende": [
+    "#minecraft:jungle_logs",
+    "natures_spirit:coconut_log"
+  ],
+  "profil": {
+    "gruppe": "holz",
+    "aromen": {
+      "fruchtig": 0.5,
+      "suess": 0.5
+    },
+    "ebc": 3,
+    "fluechtig": 0
+  }
+}

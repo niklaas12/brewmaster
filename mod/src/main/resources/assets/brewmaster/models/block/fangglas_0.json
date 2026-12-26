@@ -1,0 +1,110 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "glas": "minecraft:block/glass",
+  "wuerze": "brewmaster:block/wuerze",
+  "schaum": "brewmaster:block/hefeschaum",
+  "tuch": "minecraft:block/white_wool",
+  "particle": "minecraft:block/glass"
+ },
+ "elements": [
+  {
+   "from": [
+    5,
+    0,
+    5
+   ],
+   "to": [
+    11,
+    8,
+    11
+   ],
+   "faces": {
+    "north": {
+     "texture": "#glas",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#glas",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#glas",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#glas",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#glas",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#glas",
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    5.5,
+    8,
+    5.5
+   ],
+   "to": [
+    10.5,
+    9,
+    10.5
+   ],
+   "faces": {
+    "north": {
+     "texture": "#tuch"
+    },
+    "east": {
+     "texture": "#tuch"
+    },
+    "south": {
+     "texture": "#tuch"
+    },
+    "west": {
+     "texture": "#tuch"
+    },
+    "up": {
+     "texture": "#tuch"
+    }
+   }
+  }
+ ],
+ "render_type": "minecraft:cutout"
+}

@@ -1,0 +1,11 @@
+{
+  "art": "wein",
+  "aroma": "suess",
+  "effekte": [
+    {
+      "effekt": "vinery:health_effect",
+      "hoechststufe": 1,
+      "dauer": 1.0
+    }
+  ]
+}

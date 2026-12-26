@@ -1,0 +1,15 @@
+{
+  "prioritaet": 14,
+  "werte": {
+    "alkohol": [
+      0.5,
+      5
+    ]
+  },
+  "hefen": [
+    "brewmaster:milchsaeure"
+  ],
+  "leit": [
+    "sauer"
+  ]
+}

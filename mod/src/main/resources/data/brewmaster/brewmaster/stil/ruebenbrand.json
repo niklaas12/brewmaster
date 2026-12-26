@@ -1,0 +1,15 @@
+{
+  "prioritaet": 6,
+  "haupt": [
+    "brewmaster:zutat/rote_bete",
+    "brewmaster:zutat/ruebe",
+    "brewmaster:zutat/wuestenruebe",
+    "brewmaster:zutat/karotte"
+  ],
+  "arten": [
+    "schnaps"
+  ],
+  "basis": [
+    "obstwein"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "art": "met",
+  "aroma": "wuerzig",
+  "effekte": [
+    {
+      "effekt": "brewery:pacify",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    }
+  ]
+}

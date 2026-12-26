@@ -1,0 +1,10 @@
+{
+  "gruppe": "getreide",
+  "aromen": {
+    "suess": 0.6,
+    "malzig": 0.3
+  },
+  "ebc": 3,
+  "fluechtig": 0.1,
+  "staerke": 0.9
+}

@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "stand=0": {
+   "model": "brewmaster:block/fangglas_0"
+  },
+  "stand=1": {
+   "model": "brewmaster:block/fangglas_1"
+  },
+  "stand=2": {
+   "model": "brewmaster:block/fangglas_2"
+  },
+  "stand=3": {
+   "model": "brewmaster:block/fangglas_3"
+  }
+ }
+}

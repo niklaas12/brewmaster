@@ -1,0 +1,17 @@
+{
+  "gegenstaende": [
+    "minecolonies:chickpea",
+    "#c:crops/chickpea"
+  ],
+  "profil": {
+    "gruppe": "gemuese",
+    "aromen": {
+      "malzig": 0.5,
+      "wuerzig": 0.1
+    },
+    "ebc": 3,
+    "fluechtig": 0.5,
+    "staerke": 0.6,
+    "belastung": 1
+  }
+}

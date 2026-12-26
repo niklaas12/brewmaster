@@ -1,0 +1,10 @@
+{
+  "aroma": "blumig",
+  "effekte": [
+    {
+      "effekt": "brewery:snowwhite",
+      "hoechststufe": 2,
+      "dauer": 1.0
+    }
+  ]
+}

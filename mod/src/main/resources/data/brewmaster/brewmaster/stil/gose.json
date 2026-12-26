@@ -1,0 +1,10 @@
+{
+  "prioritaet": 16,
+  "hefen": [
+    "brewmaster:milchsaeure"
+  ],
+  "quellen": [
+    "botanik:sorte/koriander",
+    "brewmaster:zutat/seetang"
+  ]
+}

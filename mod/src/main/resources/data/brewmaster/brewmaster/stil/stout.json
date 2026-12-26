@@ -1,0 +1,17 @@
+{
+  "prioritaet": 8,
+  "werte": {
+    "ebc": [
+      60,
+      250
+    ]
+  },
+  "hefen": [
+    "brewmaster:obergaerig",
+    "brewmaster:kveik",
+    "brewmaster:backhefe"
+  ],
+  "leit": [
+    "roestig"
+  ]
+}

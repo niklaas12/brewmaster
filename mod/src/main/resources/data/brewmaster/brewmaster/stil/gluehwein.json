@@ -1,0 +1,23 @@
+{
+  "prioritaet": 11,
+  "werte": {
+    "rot": [
+      40,
+      100
+    ]
+  },
+  "leit": [
+    "wuerzig",
+    "suess",
+    "fruchtig",
+    "bitter"
+  ],
+  "quellen": [
+    "botanik:sorte/ingwer",
+    "botanik:sorte/koriander",
+    "botanik:sorte/wacholder"
+  ],
+  "arten": [
+    "wein"
+  ]
+}

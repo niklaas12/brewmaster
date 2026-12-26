@@ -1,0 +1,15 @@
+{
+  "prioritaet": 10,
+  "werte": {
+    "wuerzig": [
+      22,
+      100
+    ]
+  },
+  "quellen": [
+    "gruppe/kraut"
+  ],
+  "arten": [
+    "met"
+  ]
+}

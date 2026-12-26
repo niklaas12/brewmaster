@@ -1,0 +1,15 @@
+{
+  "gegenstaende": [
+    "minecraft:brown_mushroom"
+  ],
+  "profil": {
+    "gruppe": "gemuese",
+    "aromen": {
+      "malzig": 0.5,
+      "wuerzig": 0.6
+    },
+    "ebc": 14,
+    "fluechtig": 0.5,
+    "belastung": 2
+  }
+}

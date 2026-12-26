@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "herbalbrews:coffee_beans"
+  ],
+  "profil": {
+    "gruppe": "nuss",
+    "aromen": {
+      "roestig": 1.2,
+      "bitter": 0.5,
+      "fruchtig": 0.2
+    },
+    "ebc": 80,
+    "fluechtig": 0.3,
+    "bitterkraft": 2.5
+  }
+}

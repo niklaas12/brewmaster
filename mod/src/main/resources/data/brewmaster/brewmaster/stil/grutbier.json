@@ -1,0 +1,11 @@
+{
+  "prioritaet": 12,
+  "quellen": [
+    "botanik:sorte/gagel",
+    "botanik:sorte/schafgarbe",
+    "botanik:sorte/wacholder"
+  ],
+  "ohne": [
+    "gruppe/hopfen"
+  ]
+}

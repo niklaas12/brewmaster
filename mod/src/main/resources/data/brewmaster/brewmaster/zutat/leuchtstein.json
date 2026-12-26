@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "minecraft:glowstone_dust"
+  ],
+  "profil": {
+    "gruppe": "wild",
+    "aromen": {
+      "blumig": 0.5,
+      "suess": 0.4
+    },
+    "ebc": 4,
+    "fluechtig": 0.2,
+    "belastung": 5,
+    "eigenheit": "leuchten"
+  }
+}

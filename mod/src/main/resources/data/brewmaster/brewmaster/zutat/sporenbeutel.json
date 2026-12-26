@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "fremde:sporenbeutel"
+  ],
+  "profil": {
+    "gruppe": "wild",
+    "aromen": {
+      "wuerzig": 0.9,
+      "malzig": 0.4
+    },
+    "ebc": 12,
+    "fluechtig": 0.5,
+    "belastung": 5,
+    "eigenheit": "pilz"
+  }
+}

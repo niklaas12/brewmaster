@@ -1,0 +1,15 @@
+{
+  "prioritaet": 9,
+  "werte": {
+    "spaetlese": [
+      60,
+      100
+    ]
+  },
+  "haupt": [
+    "botanik:sorte/muskateller"
+  ],
+  "arten": [
+    "wein"
+  ]
+}

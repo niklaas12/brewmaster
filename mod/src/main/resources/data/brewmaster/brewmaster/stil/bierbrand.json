@@ -1,0 +1,12 @@
+{
+  "prioritaet": 2,
+  "quellen": [
+    "gruppe/hopfen"
+  ],
+  "arten": [
+    "schnaps"
+  ],
+  "basis": [
+    "bier"
+  ]
+}

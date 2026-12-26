@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " R ",
+    "OIO"
+  ],
+  "key": {
+    "R": {
+      "tag": "c:dyes/red"
+    },
+    "O": {
+      "item": "brewmaster:rohr"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "result": {
+    "id": "brewmaster:ventil",
+    "count": 2
+  }
+}

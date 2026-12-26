@@ -1,0 +1,14 @@
+{
+  "gegenstaende": [
+    "minecraft:sugar"
+  ],
+  "profil": {
+    "gruppe": "suess",
+    "aromen": {
+      "suess": 0.15
+    },
+    "ebc": 1,
+    "fluechtig": 0,
+    "zucker": 1.0
+  }
+}

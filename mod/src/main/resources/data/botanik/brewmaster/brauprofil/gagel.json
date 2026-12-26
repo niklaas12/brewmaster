@@ -1,0 +1,11 @@
+{
+  "gruppe": "kraut",
+  "aromen": {
+    "wuerzig": 0.9,
+    "blumig": 0.4
+  },
+  "ebc": 3,
+  "fluechtig": 0.7,
+  "bitterkraft": 5.5,
+  "hitze": 0.2
+}

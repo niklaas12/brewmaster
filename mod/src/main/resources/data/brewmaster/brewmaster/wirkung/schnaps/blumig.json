@@ -1,0 +1,11 @@
+{
+  "art": "schnaps",
+  "aroma": "blumig",
+  "effekte": [
+    {
+      "effekt": "minecraft:slow_falling",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    }
+  ]
+}

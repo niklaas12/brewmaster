@@ -1,0 +1,186 @@
+{
+ "multipart": [
+  {
+   "apply": {
+    "model": "brewmaster:block/rohr_knoten"
+   }
+  },
+  {
+   "when": {
+    "north": "true",
+    "fluss": "leer"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_leer"
+   }
+  },
+  {
+   "when": {
+    "east": "true",
+    "fluss": "leer"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_leer",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "south": "true",
+    "fluss": "leer"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_leer",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "west": "true",
+    "fluss": "leer"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_leer",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "up": "true",
+    "fluss": "leer"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_leer",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "down": "true",
+    "fluss": "leer"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_leer",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "north": "true",
+    "fluss": "sud"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_sud"
+   }
+  },
+  {
+   "when": {
+    "east": "true",
+    "fluss": "sud"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_sud",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "south": "true",
+    "fluss": "sud"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_sud",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "west": "true",
+    "fluss": "sud"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_sud",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "up": "true",
+    "fluss": "sud"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_sud",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "down": "true",
+    "fluss": "sud"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_sud",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "north": "true",
+    "fluss": "wasser"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_wasser"
+   }
+  },
+  {
+   "when": {
+    "east": "true",
+    "fluss": "wasser"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_wasser",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "south": "true",
+    "fluss": "wasser"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_wasser",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "west": "true",
+    "fluss": "wasser"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_wasser",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "up": "true",
+    "fluss": "wasser"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_wasser",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "down": "true",
+    "fluss": "wasser"
+   },
+   "apply": {
+    "model": "brewmaster:block/rohr_arm_wasser",
+    "x": 90
+   }
+  }
+ ]
+}

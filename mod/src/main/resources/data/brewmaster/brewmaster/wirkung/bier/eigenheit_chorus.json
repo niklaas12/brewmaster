@@ -1,0 +1,10 @@
+{
+  "eigenheit": "chorus",
+  "effekte": [
+    {
+      "effekt": "brewmaster:sprunghaft",
+      "hoechststufe": 0,
+      "dauer": 0.5
+    }
+  ]
+}

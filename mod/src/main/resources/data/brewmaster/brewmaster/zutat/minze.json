@@ -1,0 +1,15 @@
+{
+  "gegenstaende": [
+    "minecolonies:mint",
+    "#c:crops/mint"
+  ],
+  "profil": {
+    "gruppe": "kraut",
+    "aromen": {
+      "wuerzig": 0.8,
+      "blumig": 0.7
+    },
+    "ebc": 3,
+    "fluechtig": 0.8
+  }
+}

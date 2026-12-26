@@ -1,0 +1,12 @@
+{
+  "prioritaet": 6,
+  "haupt": [
+    "brewmaster:zutat/kirsche"
+  ],
+  "arten": [
+    "schnaps"
+  ],
+  "basis": [
+    "obstwein"
+  ]
+}

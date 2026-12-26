@@ -1,0 +1,11 @@
+{
+  "art": "obstwein",
+  "aroma": "sauer",
+  "effekte": [
+    {
+      "effekt": "vinery:water_walker",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    }
+  ]
+}

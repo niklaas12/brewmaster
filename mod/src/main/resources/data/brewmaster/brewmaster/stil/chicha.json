@@ -1,0 +1,10 @@
+{
+  "prioritaet": 6,
+  "hefen": [
+    "brewmaster:wildhefe",
+    "brewmaster:backhefe"
+  ],
+  "quellen": [
+    "botanik:sorte/mais"
+  ]
+}

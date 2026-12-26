@@ -1,0 +1,17 @@
+{
+  "prioritaet": 8,
+  "werte": {
+    "ebc": [
+      22,
+      250
+    ]
+  },
+  "hefen": [
+    "brewmaster:weizenhefe"
+  ],
+  "quellen": [
+    "botanik:sorte/weizen",
+    "botanik:sorte/dinkel",
+    "botanik:sorte/hartweizen"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "gegenstaende": [
+    "fremde:mondsplitter"
+  ],
+  "profil": {
+    "gruppe": "wild",
+    "aromen": {
+      "blumig": 0.8,
+      "bitter": 0.4
+    },
+    "ebc": 1,
+    "fluechtig": 0.3,
+    "bitterkraft": 2,
+    "belastung": 5,
+    "eigenheit": "mond"
+  }
+}

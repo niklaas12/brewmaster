@@ -1,0 +1,12 @@
+{
+  "prioritaet": 12,
+  "werte": {
+    "eiswein": [
+      60,
+      100
+    ]
+  },
+  "arten": [
+    "wein"
+  ]
+}

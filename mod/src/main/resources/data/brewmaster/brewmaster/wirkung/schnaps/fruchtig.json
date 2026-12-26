@@ -1,0 +1,11 @@
+{
+  "art": "schnaps",
+  "aroma": "fruchtig",
+  "effekte": [
+    {
+      "effekt": "minecraft:hero_of_the_village",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    }
+  ]
+}

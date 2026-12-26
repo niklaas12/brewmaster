@@ -1,0 +1,343 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "fass": "minecraft:block/barrel_side",
+  "holz": "minecraft:block/spruce_planks",
+  "messing": "brewmaster:block/messing",
+  "sud": "brewmaster:block/sud_f",
+  "particle": "minecraft:block/barrel_side"
+ },
+ "elements": [
+  {
+   "from": [
+    1,
+    0,
+    1
+   ],
+   "to": [
+    15,
+    15,
+    3
+   ],
+   "faces": {
+    "north": {
+     "texture": "#fass"
+    },
+    "east": {
+     "texture": "#fass"
+    },
+    "south": {
+     "texture": "#fass"
+    },
+    "west": {
+     "texture": "#fass"
+    },
+    "up": {
+     "texture": "#holz"
+    },
+    "down": {
+     "texture": "#fass"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    0,
+    13
+   ],
+   "to": [
+    15,
+    15,
+    15
+   ],
+   "faces": {
+    "north": {
+     "texture": "#fass"
+    },
+    "east": {
+     "texture": "#fass"
+    },
+    "south": {
+     "texture": "#fass"
+    },
+    "west": {
+     "texture": "#fass"
+    },
+    "up": {
+     "texture": "#holz"
+    },
+    "down": {
+     "texture": "#fass"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    0,
+    3
+   ],
+   "to": [
+    3,
+    15,
+    13
+   ],
+   "faces": {
+    "east": {
+     "texture": "#fass"
+    },
+    "west": {
+     "texture": "#fass"
+    },
+    "up": {
+     "texture": "#holz"
+    },
+    "down": {
+     "texture": "#fass"
+    }
+   }
+  },
+  {
+   "from": [
+    13,
+    0,
+    3
+   ],
+   "to": [
+    15,
+    15,
+    13
+   ],
+   "faces": {
+    "east": {
+     "texture": "#fass"
+    },
+    "west": {
+     "texture": "#fass"
+    },
+    "up": {
+     "texture": "#holz"
+    },
+    "down": {
+     "texture": "#fass"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    0,
+    3
+   ],
+   "to": [
+    13,
+    11,
+    13
+   ],
+   "faces": {
+    "up": {
+     "texture": "#sud",
+     "tintindex": 0
+    },
+    "down": {
+     "texture": "#holz"
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    3,
+    0
+   ],
+   "to": [
+    9,
+    4,
+    1
+   ],
+   "faces": {
+    "north": {
+     "texture": "#messing"
+    },
+    "east": {
+     "texture": "#messing"
+    },
+    "west": {
+     "texture": "#messing"
+    },
+    "up": {
+     "texture": "#messing"
+    },
+    "down": {
+     "texture": "#messing"
+    }
+   }
+  },
+  {
+   "from": [
+    7.5,
+    2,
+    0
+   ],
+   "to": [
+    8.5,
+    3,
+    1
+   ],
+   "faces": {
+    "north": {
+     "texture": "#messing"
+    },
+    "east": {
+     "texture": "#messing"
+    },
+    "south": {
+     "texture": "#messing"
+    },
+    "west": {
+     "texture": "#messing"
+    },
+    "up": {
+     "texture": "#messing"
+    },
+    "down": {
+     "texture": "#messing"
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    10,
+    5
+   ],
+   "to": [
+    9,
+    22,
+    7
+   ],
+   "faces": {
+    "north": {
+     "texture": "#holz",
+     "uv": [
+      2,
+      0,
+      4,
+      12
+     ]
+    },
+    "east": {
+     "texture": "#holz",
+     "uv": [
+      2,
+      0,
+      4,
+      12
+     ]
+    },
+    "south": {
+     "texture": "#holz",
+     "uv": [
+      2,
+      0,
+      4,
+      12
+     ]
+    },
+    "west": {
+     "texture": "#holz",
+     "uv": [
+      2,
+      0,
+      4,
+      12
+     ]
+    },
+    "up": {
+     "texture": "#holz",
+     "uv": [
+      2,
+      0,
+      4,
+      12
+     ]
+    }
+   },
+   "rotation": {
+    "origin": [
+     8,
+     12,
+     8
+    ],
+    "axis": "x",
+    "angle": 22.5
+   }
+  },
+  {
+   "from": [
+    5,
+    22,
+    5
+   ],
+   "to": [
+    11,
+    24,
+    7
+   ],
+   "faces": {
+    "north": {
+     "texture": "#holz",
+     "uv": [
+      0,
+      0,
+      6,
+      2
+     ]
+    },
+    "east": {
+     "texture": "#holz",
+     "uv": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    "south": {
+     "texture": "#holz",
+     "uv": [
+      0,
+      0,
+      6,
+      2
+     ]
+    },
+    "west": {
+     "texture": "#holz",
+     "uv": [
+      0,
+      0,
+      2,
+      2
+     ]
+    },
+    "up": {
+     "texture": "#holz"
+    },
+    "down": {
+     "texture": "#holz"
+    }
+   },
+   "rotation": {
+    "origin": [
+     8,
+     12,
+     8
+    ],
+    "axis": "x",
+    "angle": 22.5
+   }
+  }
+ ]
+}

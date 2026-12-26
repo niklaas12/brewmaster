@@ -1,0 +1,11 @@
+{
+  "prioritaet": 5,
+  "arten": [
+    "wein"
+  ],
+  "perlt": true,
+  "grund": [
+    "brewmaster:riesling",
+    "brewmaster:riesling_spaetlese"
+  ]
+}

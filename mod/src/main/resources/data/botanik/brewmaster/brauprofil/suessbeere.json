@@ -1,0 +1,11 @@
+{
+  "gruppe": "beere",
+  "aromen": {
+    "fruchtig": 1.0,
+    "suess": 0.5
+  },
+  "ebc": 10,
+  "fluechtig": 0.7,
+  "zucker": 0.35,
+  "rot": 0.7
+}

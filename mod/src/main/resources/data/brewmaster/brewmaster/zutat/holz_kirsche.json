@@ -1,0 +1,15 @@
+{
+  "gegenstaende": [
+    "#minecraft:cherry_logs",
+    "vinery:dark_cherry_log"
+  ],
+  "profil": {
+    "gruppe": "holz",
+    "aromen": {
+      "fruchtig": 0.8,
+      "suess": 0.3
+    },
+    "ebc": 3,
+    "fluechtig": 0
+  }
+}

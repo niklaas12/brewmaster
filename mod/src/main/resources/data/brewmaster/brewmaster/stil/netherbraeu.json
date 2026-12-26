@@ -1,0 +1,8 @@
+{
+  "prioritaet": 20,
+  "quellen": [
+    "brewmaster:zutat/netherwarze",
+    "brewmaster:zutat/netherpfeffer",
+    "brewmaster:zutat/lohenstaub"
+  ]
+}

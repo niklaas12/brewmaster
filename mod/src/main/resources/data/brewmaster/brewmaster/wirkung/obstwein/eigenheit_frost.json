@@ -1,0 +1,16 @@
+{
+  "art": "obstwein",
+  "eigenheit": "frost",
+  "effekte": [
+    {
+      "effekt": "fremde:hitzeschutz",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    },
+    {
+      "effekt": "minecraft:slowness",
+      "hoechststufe": 0,
+      "dauer": 0.2
+    }
+  ]
+}

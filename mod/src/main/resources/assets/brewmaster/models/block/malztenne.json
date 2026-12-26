@@ -1,0 +1,345 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "holz": "minecraft:block/spruce_planks",
+  "eisen": "minecraft:block/anvil",
+  "bett": "brewmaster:block/malzbett",
+  "particle": "minecraft:block/spruce_planks"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    2,
+    0
+   ],
+   "to": [
+    16,
+    8,
+    2
+   ],
+   "faces": {
+    "north": {
+     "texture": "#holz"
+    },
+    "east": {
+     "texture": "#holz"
+    },
+    "south": {
+     "texture": "#holz"
+    },
+    "west": {
+     "texture": "#holz"
+    },
+    "up": {
+     "texture": "#holz"
+    },
+    "down": {
+     "texture": "#holz"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    2,
+    14
+   ],
+   "to": [
+    16,
+    8,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#holz"
+    },
+    "east": {
+     "texture": "#holz"
+    },
+    "south": {
+     "texture": "#holz"
+    },
+    "west": {
+     "texture": "#holz"
+    },
+    "up": {
+     "texture": "#holz"
+    },
+    "down": {
+     "texture": "#holz"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    2,
+    2
+   ],
+   "to": [
+    2,
+    8,
+    14
+   ],
+   "faces": {
+    "east": {
+     "texture": "#holz"
+    },
+    "west": {
+     "texture": "#holz"
+    },
+    "up": {
+     "texture": "#holz"
+    },
+    "down": {
+     "texture": "#holz"
+    }
+   }
+  },
+  {
+   "from": [
+    14,
+    2,
+    2
+   ],
+   "to": [
+    16,
+    8,
+    14
+   ],
+   "faces": {
+    "east": {
+     "texture": "#holz"
+    },
+    "west": {
+     "texture": "#holz"
+    },
+    "up": {
+     "texture": "#holz"
+    },
+    "down": {
+     "texture": "#holz"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    2,
+    2
+   ],
+   "to": [
+    14,
+    6,
+    14
+   ],
+   "faces": {
+    "up": {
+     "texture": "#bett"
+    },
+    "down": {
+     "texture": "#holz"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    0,
+    1
+   ],
+   "to": [
+    4,
+    2,
+    4
+   ],
+   "faces": {
+    "north": {
+     "texture": "#holz"
+    },
+    "east": {
+     "texture": "#holz"
+    },
+    "south": {
+     "texture": "#holz"
+    },
+    "west": {
+     "texture": "#holz"
+    },
+    "down": {
+     "texture": "#holz"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    0,
+    12
+   ],
+   "to": [
+    4,
+    2,
+    15
+   ],
+   "faces": {
+    "north": {
+     "texture": "#holz"
+    },
+    "east": {
+     "texture": "#holz"
+    },
+    "south": {
+     "texture": "#holz"
+    },
+    "west": {
+     "texture": "#holz"
+    },
+    "down": {
+     "texture": "#holz"
+    }
+   }
+  },
+  {
+   "from": [
+    12,
+    0,
+    1
+   ],
+   "to": [
+    15,
+    2,
+    4
+   ],
+   "faces": {
+    "north": {
+     "texture": "#holz"
+    },
+    "east": {
+     "texture": "#holz"
+    },
+    "south": {
+     "texture": "#holz"
+    },
+    "west": {
+     "texture": "#holz"
+    },
+    "down": {
+     "texture": "#holz"
+    }
+   }
+  },
+  {
+   "from": [
+    12,
+    0,
+    12
+   ],
+   "to": [
+    15,
+    2,
+    15
+   ],
+   "faces": {
+    "north": {
+     "texture": "#holz"
+    },
+    "east": {
+     "texture": "#holz"
+    },
+    "south": {
+     "texture": "#holz"
+    },
+    "west": {
+     "texture": "#holz"
+    },
+    "down": {
+     "texture": "#holz"
+    }
+   }
+  },
+  {
+   "from": [
+    10,
+    7,
+    6
+   ],
+   "to": [
+    11,
+    8,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#holz"
+    },
+    "east": {
+     "texture": "#holz"
+    },
+    "south": {
+     "texture": "#holz"
+    },
+    "west": {
+     "texture": "#holz"
+    },
+    "up": {
+     "texture": "#holz"
+    },
+    "down": {
+     "texture": "#holz"
+    }
+   },
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "x",
+    "angle": -22.5
+   }
+  },
+  {
+   "from": [
+    9,
+    7,
+    3
+   ],
+   "to": [
+    12,
+    8,
+    6
+   ],
+   "faces": {
+    "north": {
+     "texture": "#eisen"
+    },
+    "east": {
+     "texture": "#eisen"
+    },
+    "south": {
+     "texture": "#eisen"
+    },
+    "west": {
+     "texture": "#eisen"
+    },
+    "up": {
+     "texture": "#eisen"
+    },
+    "down": {
+     "texture": "#eisen"
+    }
+   },
+   "rotation": {
+    "origin": [
+     8,
+     8,
+     8
+    ],
+    "axis": "x",
+    "angle": -22.5
+   }
+  }
+ ]
+}

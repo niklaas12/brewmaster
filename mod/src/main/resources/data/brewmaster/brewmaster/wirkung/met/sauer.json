@@ -1,0 +1,11 @@
+{
+  "art": "met",
+  "aroma": "sauer",
+  "effekte": [
+    {
+      "effekt": "minecraft:dolphins_grace",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    }
+  ]
+}

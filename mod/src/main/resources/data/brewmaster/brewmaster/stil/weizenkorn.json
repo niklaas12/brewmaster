@@ -1,0 +1,14 @@
+{
+  "prioritaet": 3,
+  "haupt": [
+    "botanik:sorte/weizen",
+    "botanik:sorte/dinkel",
+    "botanik:sorte/hartweizen"
+  ],
+  "arten": [
+    "schnaps"
+  ],
+  "basis": [
+    "bier"
+  ]
+}

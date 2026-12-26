@@ -1,0 +1,12 @@
+{
+  "prioritaet": 6,
+  "haupt": [
+    "brewmaster:zutat/apfel"
+  ],
+  "arten": [
+    "schnaps"
+  ],
+  "basis": [
+    "obstwein"
+  ]
+}

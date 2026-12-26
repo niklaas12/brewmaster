@@ -1,0 +1,507 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "flaschen": "1|2|3|4|5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_0"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "flaschen": "2|3|4|5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_1"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "flaschen": "3|4|5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_2"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "flaschen": "4|5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_3"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "flaschen": "5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_4"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "flaschen": "6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_5"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "flaschen": "7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_6"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "flaschen": "8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_7"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "flaschen": "9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_8"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "flaschen": "10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_9"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "flaschen": "11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_10"
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "flaschen": "12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_11"
+   }
+  },
+  {
+   "when": {
+    "facing": "east"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "flaschen": "1|2|3|4|5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_0",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "flaschen": "2|3|4|5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_1",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "flaschen": "3|4|5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "flaschen": "4|5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_3",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "flaschen": "5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_4",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "flaschen": "6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_5",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "flaschen": "7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_6",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "flaschen": "8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_7",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "flaschen": "9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_8",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "flaschen": "10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_9",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "flaschen": "11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_10",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "flaschen": "12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_11",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "flaschen": "1|2|3|4|5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_0",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "flaschen": "2|3|4|5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_1",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "flaschen": "3|4|5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "flaschen": "4|5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_3",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "flaschen": "5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_4",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "flaschen": "6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_5",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "flaschen": "7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_6",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "flaschen": "8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_7",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "flaschen": "9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_8",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "flaschen": "10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_9",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "flaschen": "11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_10",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "flaschen": "12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_11",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "flaschen": "1|2|3|4|5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_0",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "flaschen": "2|3|4|5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_1",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "flaschen": "3|4|5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_2",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "flaschen": "4|5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_3",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "flaschen": "5|6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_4",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "flaschen": "6|7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_5",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "flaschen": "7|8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_6",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "flaschen": "8|9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_7",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "flaschen": "9|10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_8",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "flaschen": "10|11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_9",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "flaschen": "11|12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_10",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "flaschen": "12"
+   },
+   "apply": {
+    "model": "brewmaster:block/ruettelpult_11",
+    "y": 270
+   }
+  }
+ ]
+}

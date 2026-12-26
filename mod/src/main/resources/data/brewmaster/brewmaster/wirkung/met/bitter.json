@@ -1,0 +1,11 @@
+{
+  "art": "met",
+  "aroma": "bitter",
+  "effekte": [
+    {
+      "effekt": "minecraft:water_breathing",
+      "hoechststufe": 0,
+      "dauer": 1.0
+    }
+  ]
+}

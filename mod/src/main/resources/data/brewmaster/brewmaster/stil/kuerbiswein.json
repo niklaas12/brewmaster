@@ -1,0 +1,10 @@
+{
+  "prioritaet": 5,
+  "haupt": [
+    "brewmaster:zutat/kuerbis",
+    "brewmaster:zutat/butternuss"
+  ],
+  "arten": [
+    "obstwein"
+  ]
+}

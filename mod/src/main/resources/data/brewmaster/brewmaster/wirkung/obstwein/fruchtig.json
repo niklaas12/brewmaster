@@ -1,0 +1,11 @@
+{
+  "art": "obstwein",
+  "aroma": "fruchtig",
+  "effekte": [
+    {
+      "effekt": "vinery:luck_effect",
+      "hoechststufe": 1,
+      "dauer": 1.0
+    }
+  ]
+}

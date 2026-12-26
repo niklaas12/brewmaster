@@ -1,0 +1,11 @@
+{
+  "art": "obstwein",
+  "aroma": "blumig",
+  "effekte": [
+    {
+      "effekt": "vinery:experience_effect",
+      "hoechststufe": 1,
+      "dauer": 1.0
+    }
+  ]
+}

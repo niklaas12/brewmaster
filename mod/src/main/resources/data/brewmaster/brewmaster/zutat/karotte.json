@@ -1,0 +1,17 @@
+{
+  "gegenstaende": [
+    "minecraft:carrot",
+    "#c:crops/carrot"
+  ],
+  "profil": {
+    "gruppe": "gemuese",
+    "aromen": {
+      "suess": 0.6,
+      "fruchtig": 0.3
+    },
+    "ebc": 12,
+    "fluechtig": 0.5,
+    "zucker": 0.3,
+    "belastung": 0.5
+  }
+}

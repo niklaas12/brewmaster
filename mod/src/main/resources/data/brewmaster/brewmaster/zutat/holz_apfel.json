@@ -1,0 +1,14 @@
+{
+  "gegenstaende": [
+    "vinery:apple_log"
+  ],
+  "profil": {
+    "gruppe": "holz",
+    "aromen": {
+      "fruchtig": 0.7,
+      "sauer": 0.3
+    },
+    "ebc": 3,
+    "fluechtig": 0
+  }
+}

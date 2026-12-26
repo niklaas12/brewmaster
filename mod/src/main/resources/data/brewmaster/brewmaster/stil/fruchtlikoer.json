@@ -1,0 +1,22 @@
+{
+  "prioritaet": 14,
+  "werte": {
+    "rest": [
+      8,
+      100
+    ]
+  },
+  "leit": [
+    "fruchtig",
+    "sauer",
+    "suess"
+  ],
+  "quellen": [
+    "gruppe/beere",
+    "gruppe/frucht",
+    "gruppe/traube"
+  ],
+  "arten": [
+    "schnaps"
+  ]
+}

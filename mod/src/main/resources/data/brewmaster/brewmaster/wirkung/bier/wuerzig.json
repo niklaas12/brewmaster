@@ -1,0 +1,10 @@
+{
+  "aroma": "wuerzig",
+  "effekte": [
+    {
+      "effekt": "brewery:repulsion",
+      "hoechststufe": 2,
+      "dauer": 1.0
+    }
+  ]
+}

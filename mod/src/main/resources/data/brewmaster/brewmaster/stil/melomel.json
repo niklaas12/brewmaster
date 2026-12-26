@@ -1,0 +1,16 @@
+{
+  "prioritaet": 9,
+  "werte": {
+    "fruchtig": [
+      26,
+      100
+    ]
+  },
+  "quellen": [
+    "gruppe/beere",
+    "gruppe/frucht"
+  ],
+  "arten": [
+    "met"
+  ]
+}

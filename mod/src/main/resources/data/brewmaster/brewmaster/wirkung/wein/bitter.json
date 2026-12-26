@@ -1,0 +1,11 @@
+{
+  "art": "wein",
+  "aroma": "bitter",
+  "effekte": [
+    {
+      "effekt": "vinery:armor_effect",
+      "hoechststufe": 1,
+      "dauer": 1.0
+    }
+  ]
+}

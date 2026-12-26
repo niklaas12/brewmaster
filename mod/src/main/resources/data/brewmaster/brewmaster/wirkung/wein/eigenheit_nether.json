@@ -1,0 +1,16 @@
+{
+  "art": "wein",
+  "eigenheit": "nether",
+  "effekte": [
+    {
+      "effekt": "minecraft:absorption",
+      "hoechststufe": 0,
+      "dauer": 0.6
+    },
+    {
+      "effekt": "minecraft:slowness",
+      "hoechststufe": 0,
+      "dauer": 0.6
+    }
+  ]
+}

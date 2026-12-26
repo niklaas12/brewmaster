@@ -1,0 +1,16 @@
+{
+  "gegenstaende": [
+    "herbalbrews:rooibos_leaf"
+  ],
+  "profil": {
+    "gruppe": "kraut",
+    "aromen": {
+      "suess": 0.6,
+      "wuerzig": 0.5,
+      "blumig": 0.2
+    },
+    "ebc": 26,
+    "fluechtig": 0.2,
+    "hitze": 0.3
+  }
+}

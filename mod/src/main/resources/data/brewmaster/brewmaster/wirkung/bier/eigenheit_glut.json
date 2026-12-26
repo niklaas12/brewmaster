@@ -1,0 +1,15 @@
+{
+  "eigenheit": "glut",
+  "effekte": [
+    {
+      "effekt": "minecraft:speed",
+      "hoechststufe": 0,
+      "dauer": 0.6
+    },
+    {
+      "effekt": "minecraft:hunger",
+      "hoechststufe": 0,
+      "dauer": 0.3
+    }
+  ]
+}

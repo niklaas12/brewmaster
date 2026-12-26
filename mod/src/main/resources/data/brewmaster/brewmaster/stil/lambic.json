@@ -1,0 +1,13 @@
+{
+  "prioritaet": 15,
+  "hefen": [
+    "brewmaster:wildhefe"
+  ],
+  "leit": [
+    "sauer",
+    "wuerzig"
+  ],
+  "quellen": [
+    "botanik:sorte/weizen"
+  ]
+}

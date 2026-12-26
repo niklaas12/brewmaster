@@ -1,0 +1,12 @@
+{
+  "prioritaet": 20,
+  "arten": [
+    "wein",
+    "obstwein",
+    "met"
+  ],
+  "perlt": true,
+  "grund": [
+    "brewmaster:enderwein"
+  ]
+}
